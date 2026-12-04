@@ -1,8 +1,47 @@
 {
-  "generated_at": "2026-12-04T08:04:35Z",
-  "catalog_version": "2026.12.03",
-  "catalog_count": 1811,
+  "generated_at": "2026-12-04T21:01:37Z",
+  "catalog_version": "2026.12.04",
+  "catalog_count": 1814,
   "entries": [
+    {
+      "cve": "CVE-2026-139934",
+      "vendor": "Microsoft",
+      "product": "Azure API Management (APIM)",
+      "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "date_added": "2026-12-04",
+      "due_date": "2026-12-07",
+      "ransomware": false,
+      "description": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management o",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
+      "epss": 0.01499,
+      "epss_percentile": 0.75151
+    },
+    {
+      "cve": "CVE-2026-80325",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "date_added": "2026-12-04",
+      "due_date": "2026-12-07",
+      "ransomware": false,
+      "description": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the ap",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
+      "epss": 0.00697,
+      "epss_percentile": 0.54434
+    },
+    {
+      "cve": "CVE-2026-80326",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "date_added": "2026-12-04",
+      "due_date": "2026-12-07",
+      "ransomware": false,
+      "description": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over t",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
+      "epss": 0.00605,
+      "epss_percentile": 0.5041
+    },
     {
       "cve": "CVE-2026-87887",
       "vendor": "Acronis",
@@ -13,8 +52,8 @@
       "ransomware": false,
       "description": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
-      "epss": null,
-      "epss_percentile": null
+      "epss": 0.01841,
+      "epss_percentile": 0.79733
     },
     {
       "cve": "CVE-2026-125160",
@@ -2563,45 +2602,6 @@
       "required_action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
       "epss": 0.25323,
       "epss_percentile": 0.97888
-    },
-    {
-      "cve": "CVE-2026-42271",
-      "vendor": "BerriAI",
-      "product": "LiteLLM",
-      "name": "BerriAI LiteLLM Command Injection Vulnerability",
-      "date_added": "2026-06-08",
-      "due_date": "2026-06-22",
-      "ransomware": false,
-      "description": "BerriAI LiteLLM contains a command injection vulnerability that could allow any authenticated user, including holders of low-privilege internal-user keys, to run arbitrary commands on the host.",
-      "required_action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
-      "epss": 0.9257,
-      "epss_percentile": 0.99825
-    },
-    {
-      "cve": "CVE-2026-50751",
-      "vendor": "Check Point",
-      "product": "Security Gateway",
-      "name": "Check Point Security Gateway Improper Authentication Vulnerability",
-      "date_added": "2026-06-08",
-      "due_date": "2026-06-11",
-      "ransomware": true,
-      "description": "Check Point Security Gateway contains an improper authentication vulnerability in IKEv1 key exchange that could allow an unauthenticated remote attacker to bypass user authentication and establish a remote access VPN connection without a valid user password.",
-      "required_action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
-      "epss": 0.06301,
-      "epss_percentile": 0.93401
-    },
-    {
-      "cve": "CVE-2026-28318",
-      "vendor": "SolarWinds",
-      "product": "Serv-U",
-      "name": "SolarWinds Serv-U Uncontrolled Resource Consumption Vulnerability",
-      "date_added": "2026-06-05",
-      "due_date": "2026-06-19",
-      "ransomware": false,
-      "description": "SolarWinds Serv-U contains an uncontrolled resource consumption vulnerability that allows specially crafted POST requests using the Content-Encoding: deflate header to crash the Serv-U service without authentication.",
-      "required_action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
-      "epss": 0.01942,
-      "epss_percentile": 0.79442
     }
   ]
 }
