@@ -304,10 +304,10 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
       <span>THREAT<span class="accent">INTEL</span> // PIPELINE</span>
     </a>
     <span class="header-meta">
-      <span><span class="status-dot" aria-hidden="true"></span>68639 indicators</span>
-      <span>1529 new / 26198 updated last run &middot; 14970 new / 7d</span>
+      <span><span class="status-dot" aria-hidden="true"></span>68223 indicators</span>
+      <span>1473 new / 26573 updated last run &middot; 14710 new / 7d</span>
       <span>11/11 feeds &middot; 4 optional &middot; 20d retention</span>
-      <span>sync 2026-12-10T03:23:22Z</span>
+      <span>sync 2026-12-10T23:11:59Z</span>
     </span>
     <nav aria-label="Sections">
       <a href="index.html">Overview</a>
@@ -342,7 +342,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
 <div class="chip-list small" style="margin-bottom: var(--space-xl)">
 <span class="chip">Cobalt Strike</span></div>
 <div class="env-banner">
-  <strong>Assessment:</strong> risk <span class="risk risk-high">high</span> &middot; <strong>KEV:</strong> CVE-2026-142748 &middot; 5 indicator(s)</div>
+  <strong>Assessment:</strong> risk <span class="risk risk-high">high</span> &middot; <strong>KEV:</strong> CVE-2026-142748 &middot; 43 indicator(s)</div>
 
 <section>
   <h2><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="3.5" cy="6" r="1"/><circle cx="3.5" cy="12" r="1"/><circle cx="3.5" cy="18" r="1"/></svg>Details</h2>
@@ -361,23 +361,61 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
 
 <section>
   <h2><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg>Excerpt</h2>
-  <p class="detail-text">Cisco Talos is tracking two of the vulnerabilities that were disclosed and patched by Microsoft on December 8 th 2026. CVE-2026-142748 , dubbed “NemesIIS” is a critical pre-authentication remote code execution (RCE) flaw in ASP.NET on .NET Framework, and CVE-2026-145705 dubbed “IIS2Bleed&#34;, is an unauthenticated information disclosure and denial-of-service flaw in HTTP.sys. However, sensitive information disclosed may be used for unauthorized code execution. Overview Microsoft disclosed these vulnerabilities on Dec. 8 th 2026, shortly after publication reports of Proof of Concept (PoC) code had emerged for CVE-2026-142748 (NemesIIS). Reports of active exploitation followed quickly. Users are encouraged to install the available patches immediately to mitigate any ongoing activity. Alternatively, Microsoft has provided some mitigation guidance via Azure WAF for specific environments. Organizations should prioritize internet-facing IIS servers, install applicable updates, and investigate potentially affected systems for signs of compromise. Details of CVE-2026-142748 NemesIIS (CVSS v3.1 score of 9.8) is a critical code-injection vulnerability in ASP.NET’s dynamic compilation pipeline. An unauthenticated attacker can send a crafted HTTP request to an affected application and execute code with the permissions of its web application pool. The flaw affects the platform rather than one specific application; third-party applications and frameworks that use the affected runtime compilation pipeline may also be exposed. .NET Core and .NET 5 or later are not affected. Details of CVE-2026-145705 IIS2Bleed is an out-of-bounds read in HTTP.sys, the Windows driver that handles HTTP traffic. Microsoft rates the vulnerability as an information disclosure flaw with a CVSS v3.1 score of 7.5. Crafted multipart byte-range requests over HTTP/2 or HTTP/3 can cause HTTP.sys to return memory beyond the requested file. A request can also trigger a system crash. Because HTTP.sys is used by more than IIS, other Windows services that serve HTTP/2 or HTTP/3 may also be affected. Impact NemesIIS can give an unauthenticated attacker code execution in the context of the affected application pool. The potential exposure includes ASP.NET-based services and portals such as Exchange, SharePoint, RD Web Access, WSUS, and Citrix portals when running on affected configurations and reachable by an attacker. The consequences of successful exploitation depend in part on the application pool’s privile</p>
+  <p class="detail-text">Update 12/10/2026: Cisco Talos is tracking the ongoing exploitation. Sections have been added related to observed payloads and associated Indicators of Compromise (IoCs) Cisco Talos is tracking the reported ongoing exploitation of a vulnerability that Microsoft disclosed and patched on Dec. 8, 2026. CVE-2026-142748 , dubbed “NemesIIS” is a critical pre-authentication remote code execution (RCE) flaw in ASP.NET on .NET Framework, and CVE-2026-145705 dubbed “IIS2Bleed&#34;, is an unauthenticated information disclosure and denial-of-service flaw in HTTP.sys. However, sensitive information disclosed may be used for unauthorized code execution. Overview Microsoft disclosed these vulnerabilities on Dec. 8, 2026, shortly after publication reports of Proof of Concept (PoC) code had emerged for CVE-2026-142748 (NemesIIS). Reports of active exploitation followed quickly. Users are encouraged to install the available patches immediately to mitigate any ongoing activity. Alternatively, Microsoft has provided some mitigation guidance via Azure WAF for specific environments. Organizations should prioritize internet-facing IIS servers, install applicable updates, and investigate potentially affected systems for signs of compromise. Details of CVE-2026-142748 NemesIIS (CVSS v3.1 score of 9.8) is a critical code-injection vulnerability in ASP.NET’s dynamic compilation pipeline. An unauthenticated attacker can send a crafted HTTP request to an affected application and execute code with the permissions of its web application pool. The flaw affects the platform rather than one specific application; third-party applications and frameworks that use the affected runtime compilation pipeline may also be exposed. .NET Core and .NET 5 or later are not affected. Details of CVE-2026-145705 IIS2Bleed is an out-of-bounds read in HTTP.sys, the Windows driver that handles HTTP traffic. Microsoft rates the vulnerability as an information disclosure flaw with a CVSS v3.1 score of 7.5. Crafted multipart byte-range requests over HTTP/2 or HTTP/3 can cause HTTP.sys to return memory beyond the requested file. A request can also trigger a system crash. Because HTTP.sys is used by more than IIS, other Windows services that serve HTTP/2 or HTTP/3 may also be affected. Impact NemesIIS can give an unauthenticated attacker code execution in the context of the affected application pool. The potential exposure includes ASP.NET-based services and portals such as Exchange, SharePoint, RD Web Access, WSUS, a</p>
   <p class="muted">Excerpted from <a href="https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/" rel="noopener">Cisco Talos</a>; follow the source for full context.</p>
 </section>
 
 <section id="iocs">
-  <h2><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l9.5 16.5H2.5z"/><path d="M12 10v5"/><path d="M12 18h.01"/></svg>Indicators (5)</h2>
+  <h2><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l9.5 16.5H2.5z"/><path d="M12 10v5"/><path d="M12 18h.01"/></svg>Indicators (43)</h2>
   <div class="table-wrap">
     <table>
       <thead>
         <tr><th scope="col">Type</th><th scope="col">Indicator (defanged &mdash; click to look up)</th></tr>
       </thead>
       <tbody>
+        <tr><td>md5</td><td><a href="https://www.virustotal.com/gui/file/04998b481f41ea8121aea8fc2a7fbafc" target="_blank" rel="noopener"><code>04998b481f41ea8121aea8fc2a7fbafc</code></a></td></tr>
+        <tr><td>sha256</td><td><a href="https://www.virustotal.com/gui/file/252e15d1ecbe64f51a634a0ce8903021c7c46ac0cae695f6dd86f298da064541" target="_blank" rel="noopener"><code>252e15d1ecbe64f51a634a0ce8903021c7c46ac0cae695f6dd86f298da064541</code></a></td></tr>
+        <tr><td>sha256</td><td><a href="https://www.virustotal.com/gui/file/2d21e9a8eb5c3ce00c1e24486c2553aedc05797c79b63dd7be259a5f1aa063ef" target="_blank" rel="noopener"><code>2d21e9a8eb5c3ce00c1e24486c2553aedc05797c79b63dd7be259a5f1aa063ef</code></a></td></tr>
+        <tr><td>sha256</td><td><a href="https://www.virustotal.com/gui/file/74e4899e69fefb32e1655dc637601fbd5b9902cc8e302d437e872017d8ddff09" target="_blank" rel="noopener"><code>74e4899e69fefb32e1655dc637601fbd5b9902cc8e302d437e872017d8ddff09</code></a></td></tr>
+        <tr><td>sha256</td><td><a href="https://www.virustotal.com/gui/file/8f88e784da8eb0a402c5f4ff9acd384803ed9b6de124f859ffb34863d486c1e4" target="_blank" rel="noopener"><code>8f88e784da8eb0a402c5f4ff9acd384803ed9b6de124f859ffb34863d486c1e4</code></a></td></tr>
+        <tr><td>sha256</td><td><a href="https://www.virustotal.com/gui/file/b67e9477a0abebe0d9eafdb295c6f085dd8f003f368c138e5529f9e3e728ec6a" target="_blank" rel="noopener"><code>b67e9477a0abebe0d9eafdb295c6f085dd8f003f368c138e5529f9e3e728ec6a</code></a></td></tr>
+        <tr><td>sha256</td><td><a href="https://www.virustotal.com/gui/file/dffb8d9dabf39a4c7acde03b7874cd697293aaa0526be7363fe3c68e1e72b764" target="_blank" rel="noopener"><code>dffb8d9dabf39a4c7acde03b7874cd697293aaa0526be7363fe3c68e1e72b764</code></a></td></tr>
+        <tr><td>url</td><td><a href="https://www.virustotal.com/gui/search/http%3A%2F%2F149.104.83.63%2Fx.ps1" target="_blank" rel="noopener"><code>hxxp://149[.]104[.]83[.]63/x[.]ps1</code></a></td></tr>
+        <tr><td>url</td><td><a href="https://www.virustotal.com/gui/search/http%3A%2F%2F182.255.88.100%2Finstall-1.bat" target="_blank" rel="noopener"><code>hxxp://182[.]255[.]88[.]100/install-1[.]bat</code></a></td></tr>
         <tr><td>url</td><td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fequixly.com%2Fblog%2F2026%2F12%2F08%2Fiis2bleed-cve-2026-145705-how-an-http-sys-crash-became-rce-on-iis%2F" target="_blank" rel="noopener"><code>hxxps://equixly[.]com/blog/2026/12/08/iis2bleed-cve-2026-145705-how-an-http-sys-crash-became-rce-on-iis/</code></a></td></tr>
         <tr><td>url</td><td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.huntress.com%2Fblog%2Fnemesiis-exploitation-iis-aspnet" target="_blank" rel="noopener"><code>hxxps://www[.]huntress[.]com/blog/nemesiis-exploitation-iis-aspnet</code></a></td></tr>
         <tr><td>url</td><td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.rapid7.com%2Fblog%2Fpost%2Fetr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework%2F" target="_blank" rel="noopener"><code>hxxps://www[.]rapid7[.]com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework/</code></a></td></tr>
         <tr><td>url</td><td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fcert.europa.eu%2Fpublications%2Fsecurity-advisories%2F2026-024%2F" target="_blank" rel="noopener"><code>hxxps://cert[.]europa[.]eu/publications/security-advisories/2026-024/</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/149.104.83.63" target="_blank" rel="noopener"><code>149[.]104[.]83[.]63</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/182.255.88.100" target="_blank" rel="noopener"><code>182[.]255[.]88[.]100</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/106.54.13.23" target="_blank" rel="noopener"><code>106[.]54[.]13[.]23</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/114.66.36.40" target="_blank" rel="noopener"><code>114[.]66[.]36[.]40</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/120.199.9.131" target="_blank" rel="noopener"><code>120[.]199[.]9[.]131</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/130.94.109.54" target="_blank" rel="noopener"><code>130[.]94[.]109[.]54</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/132.243.175.158" target="_blank" rel="noopener"><code>132[.]243[.]175[.]158</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/154.66.106.155" target="_blank" rel="noopener"><code>154[.]66[.]106[.]155</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/162.35.108.23" target="_blank" rel="noopener"><code>162[.]35[.]108[.]23</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/179.43.175.22" target="_blank" rel="noopener"><code>179[.]43[.]175[.]22</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/189.105.65.64" target="_blank" rel="noopener"><code>189[.]105[.]65[.]64</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/198.200.58.21" target="_blank" rel="noopener"><code>198[.]200[.]58[.]21</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/39.109.109.18" target="_blank" rel="noopener"><code>39[.]109[.]109[.]18</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/45.39.198.18" target="_blank" rel="noopener"><code>45[.]39[.]198[.]18</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/45.86.68.64" target="_blank" rel="noopener"><code>45[.]86[.]68[.]64</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/47.97.197.89" target="_blank" rel="noopener"><code>47[.]97[.]197[.]89</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/58.87.96.44" target="_blank" rel="noopener"><code>58[.]87[.]96[.]44</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/70.34.206.199" target="_blank" rel="noopener"><code>70[.]34[.]206[.]199</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/91.92.43.233" target="_blank" rel="noopener"><code>91[.]92[.]43[.]233</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/113.44.130.39" target="_blank" rel="noopener"><code>113[.]44[.]130[.]39</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/115.231.176.128" target="_blank" rel="noopener"><code>115[.]231[.]176[.]128</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/130.12.182.25" target="_blank" rel="noopener"><code>130[.]12[.]182[.]25</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/200.125.32.10" target="_blank" rel="noopener"><code>200[.]125[.]32[.]10</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/203.91.76.102" target="_blank" rel="noopener"><code>203[.]91[.]76[.]102</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/200.125.32.102" target="_blank" rel="noopener"><code>200[.]125[.]32[.]102</code></a></td></tr>
         <tr><td>domain</td><td><a href="https://www.virustotal.com/gui/domain/asp.net" target="_blank" rel="noopener"><code>asp[.]net</code></a></td></tr>
+        <tr><td>domain</td><td><a href="https://www.virustotal.com/gui/domain/179.43.175.22.nip.io" target="_blank" rel="noopener"><code>179[.]43[.]175[.]22[.]nip[.]io</code></a></td></tr>
+        <tr><td>domain</td><td><a href="https://www.virustotal.com/gui/domain/ai4education.me" target="_blank" rel="noopener"><code>ai4education[.]me</code></a></td></tr>
+        <tr><td>domain</td><td><a href="https://www.virustotal.com/gui/domain/filebin.net" target="_blank" rel="noopener"><code>filebin[.]net</code></a></td></tr>
+        <tr><td>domain</td><td><a href="https://www.virustotal.com/gui/domain/tmpfiles.org" target="_blank" rel="noopener"><code>tmpfiles[.]org</code></a></td></tr>
       </tbody>
     </table>
   </div>
@@ -394,13 +432,13 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
 <section id="recommendations">
   <h2><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3"/></svg>Recommendations</h2>
   <ol class="rec-list">
-<li>Assess exposure and patch affected systems: CVE-2026-142748, CVE-2026-145705</li><li>Block or hunt the 5 extracted indicator(s) above; machine-readable feeds are in dist/iocs.csv.</li><li>Upgrade the affected IOS XE / IOS XR / ASA / Firepower / Nexus devices to the fixed release.</li><li>Ship device logs to a central collector (syslog / NetFlow) and alert on the listed indicators.</li><li>Remove management-plane exposure to the internet and enforce control-plane ACLs.</li>  </ol>
+<li>Assess exposure and patch affected systems: CVE-2026-142748, CVE-2026-145705</li><li>Block or hunt the 43 extracted indicator(s) above; machine-readable feeds are in dist/iocs.csv.</li><li>Upgrade the affected IOS XE / IOS XR / ASA / Firepower / Nexus devices to the fixed release.</li><li>Ship device logs to a central collector (syslog / NetFlow) and alert on the listed indicators.</li><li>Remove management-plane exposure to the internet and enforce control-plane ACLs.</li>  </ol>
   <p class="muted">Baseline guidance from <code>intel/recommendations.yaml</code> plus automatic rules; curated notes can be added per report ID.</p>
 </section>
 </main>
 <footer>
   <p>Active sources: Feodo Tracker &middot; OpenPhish &middot; CIRCL MISP &middot; Tor Project &middot; blocklist.de &middot; Binary Defense &middot; GreenSnow &middot; Phishing Army &middot; ET Compromised Hosts &middot; URLhaus mirror &middot; TweetFeed &middot; Optional (no key): URLhaus, ThreatFox, MalwareBazaar, AlienVault OTX</p>
-  <p>Retention: indicators not re-seen for 20 days are purged on every sync (1307 in the last run) &middot; Vulnerability data: CISA KEV + FIRST EPSS &middot; Indicators are defanged; lookups open third-party services (VirusTotal/NVD) &middot; Generated by <a href="https://github.com/Enendugodwin/Threat-Intelligence-Platform" rel="noopener">threat-intel-pipeline</a> at <span class="mono">2026-12-10T03:23:22Z UTC</span></p>
+  <p>Retention: indicators not re-seen for 20 days are purged on every sync (1889 in the last run) &middot; Vulnerability data: CISA KEV + FIRST EPSS &middot; Indicators are defanged; lookups open third-party services (VirusTotal/NVD) &middot; Generated by <a href="https://github.com/Enendugodwin/Threat-Intelligence-Platform" rel="noopener">threat-intel-pipeline</a> at <span class="mono">2026-12-10T23:11:59Z UTC</span></p>
 </footer>
 <script>
 (function () {

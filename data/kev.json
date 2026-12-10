@@ -1,8 +1,60 @@
 {
-  "generated_at": "2026-12-10T03:23:14Z",
-  "catalog_version": "2026.12.09",
-  "catalog_count": 1821,
+  "generated_at": "2026-12-10T23:11:53Z",
+  "catalog_version": "2026.12.10",
+  "catalog_count": 1825,
   "entries": [
+    {
+      "cve": "CVE-2026-136858",
+      "vendor": "JetBrains",
+      "product": "TeamCity",
+      "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+      "date_added": "2026-12-10",
+      "due_date": "2026-12-13",
+      "ransomware": false,
+      "description": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attack",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
+      "epss": 0.01662,
+      "epss_percentile": 0.77767
+    },
+    {
+      "cve": "CVE-2026-147577",
+      "vendor": "Fortinet",
+      "product": "FortiAnalyzer and FortiManager",
+      "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+      "date_added": "2026-12-10",
+      "due_date": "2026-12-13",
+      "ransomware": false,
+      "description": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
+      "epss": 0.00991,
+      "epss_percentile": 0.64033
+    },
+    {
+      "cve": "CVE-2026-0342",
+      "vendor": "Palo Alto Networks",
+      "product": "PAN-OS",
+      "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+      "date_added": "2026-12-10",
+      "due_date": "2026-12-24",
+      "ransomware": false,
+      "description": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
+      "epss": 0.00426,
+      "epss_percentile": 0.38758
+    },
+    {
+      "cve": "CVE-2026-105519",
+      "vendor": "Microsoft",
+      "product": "Windows",
+      "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+      "date_added": "2026-12-10",
+      "due_date": "2026-12-13",
+      "ransomware": false,
+      "description": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentica",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
+      "epss": null,
+      "epss_percentile": null
+    },
     {
       "cve": "CVE-2026-23871",
       "vendor": "Meta Platforms",
@@ -36,7 +88,7 @@
       "name": "Microsoft .NET Framework Code Injection Vulnerability",
       "date_added": "2026-12-09",
       "due_date": "2026-12-12",
-      "ransomware": false,
+      "ransomware": true,
       "description": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
       "epss": 0.09176,
@@ -52,8 +104,8 @@
       "ransomware": false,
       "description": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted reques",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
-      "epss": null,
-      "epss_percentile": null
+      "epss": 0.04357,
+      "epss_percentile": 0.91608
     },
     {
       "cve": "CVE-2026-144435",
@@ -65,8 +117,8 @@
       "ransomware": false,
       "description": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system t",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
-      "epss": null,
-      "epss_percentile": null
+      "epss": 0.0249,
+      "epss_percentile": 0.85346
     },
     {
       "cve": "CVE-2026-131530",
@@ -78,8 +130,8 @@
       "ransomware": false,
       "description": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitra",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
-      "epss": null,
-      "epss_percentile": null
+      "epss": 0.02379,
+      "epss_percentile": 0.84616
     },
     {
       "cve": "CVE-2026-145693",
@@ -2550,58 +2602,6 @@
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
       "epss": 0.45768,
       "epss_percentile": 0.98767
-    },
-    {
-      "cve": "CVE-2026-34909",
-      "vendor": "Ubiquiti",
-      "product": "UniFi OS",
-      "name": "Ubiquiti UniFi OS Path Traversal Vulnerability",
-      "date_added": "2026-06-23",
-      "due_date": "2026-06-26",
-      "ransomware": false,
-      "description": "Ubiquiti UniFi OS contains a path traversal vulnerability which could allow a malicious actor with access to the network to access files on the underlying system that could be manipulated to access an underlying account.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
-      "epss": 0.01793,
-      "epss_percentile": 0.77653
-    },
-    {
-      "cve": "CVE-2026-34908",
-      "vendor": "Ubiquiti",
-      "product": "UniFi OS",
-      "name": "Ubiquiti UniFi OS Improper Access Control Vulnerability",
-      "date_added": "2026-06-23",
-      "due_date": "2026-06-26",
-      "ransomware": false,
-      "description": "Ubiquiti UniFi OS contains an improper access control vulnerability which could allow a malicious actor with access to the network to make unauthorized changes to the system.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
-      "epss": 0.15207,
-      "epss_percentile": 0.96661
-    },
-    {
-      "cve": "CVE-2026-20253",
-      "vendor": "Splunk",
-      "product": "Enterprise",
-      "name": "Splunk Enterprise Missing Authentication for Critical Function Vulnerability",
-      "date_added": "2026-06-18",
-      "due_date": "2026-06-21",
-      "ransomware": false,
-      "description": "Splunk Enterprise contains a missing authentication for critical function vulnerability which could allow an unauthenticated user to create or truncate arbitrary files through a PostgreSQL sidecar service endpoint.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
-      "epss": 0.96939,
-      "epss_percentile": 0.99889
-    },
-    {
-      "cve": "CVE-2026-48907",
-      "vendor": "Widget Factory",
-      "product": "Joomla Content Editor",
-      "name": "Widget Factory Joomla Content Editor Improper Access Control Vulnerability",
-      "date_added": "2026-06-16",
-      "due_date": "2026-06-19",
-      "ransomware": false,
-      "description": "Widget Factory Joomla Content Editor contains an improper access control vulnerability which could allow for upload and execution of PHP code via the creation of new editor profiles for unauthenticated users.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
-      "epss": 0.1619,
-      "epss_percentile": 0.96849
     }
   ]
 }
