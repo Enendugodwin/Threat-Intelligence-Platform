@@ -304,10 +304,10 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
       <span>THREAT<span class="accent">INTEL</span> // PIPELINE</span>
     </a>
     <span class="header-meta">
-      <span><span class="status-dot" aria-hidden="true"></span>68223 indicators</span>
-      <span>1473 new / 26573 updated last run &middot; 14710 new / 7d</span>
+      <span><span class="status-dot" aria-hidden="true"></span>69414 indicators</span>
+      <span>1866 new / 26235 updated last run &middot; 14410 new / 7d</span>
       <span>11/11 feeds &middot; 4 optional &middot; 20d retention</span>
-      <span>sync 2026-12-10T23:11:59Z</span>
+      <span>sync 2026-12-11T15:27:18Z</span>
     </span>
     <nav aria-label="Sections">
       <a href="index.html">Overview</a>
@@ -342,7 +342,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
 <div class="chip-list small" style="margin-bottom: var(--space-xl)">
 <span class="chip">Cobalt Strike</span></div>
 <div class="env-banner">
-  <strong>Assessment:</strong> risk <span class="risk risk-high">high</span> &middot; <strong>KEV:</strong> CVE-2026-142748 &middot; 24 indicator(s)</div>
+  <strong>Assessment:</strong> risk <span class="risk risk-high">high</span> &middot; <strong>KEV:</strong> CVE-2026-142748 &middot; 28 indicator(s)</div>
 
 <section>
   <h2><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="3.5" cy="6" r="1"/><circle cx="3.5" cy="12" r="1"/><circle cx="3.5" cy="18" r="1"/></svg>Details</h2>
@@ -366,7 +366,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
 </section>
 
 <section id="iocs">
-  <h2><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l9.5 16.5H2.5z"/><path d="M12 10v5"/><path d="M12 18h.01"/></svg>Indicators (24)</h2>
+  <h2><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l9.5 16.5H2.5z"/><path d="M12 10v5"/><path d="M12 18h.01"/></svg>Indicators (28)</h2>
   <div class="table-wrap">
     <table>
       <thead>
@@ -395,6 +395,10 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
         <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/38.143.66.60" target="_blank" rel="noopener"><code>38[.]143[.]66[.]60</code></a></td></tr>
         <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/67.220.85.202" target="_blank" rel="noopener"><code>67[.]220[.]85[.]202</code></a></td></tr>
         <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/68.164.5.119" target="_blank" rel="noopener"><code>68[.]164[.]5[.]119</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/91.224.92.155" target="_blank" rel="noopener"><code>91[.]224[.]92[.]155</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/211.167.49.15" target="_blank" rel="noopener"><code>211[.]167[.]49[.]15</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/104.248.167.239" target="_blank" rel="noopener"><code>104[.]248[.]167[.]239</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/64.227.29.56" target="_blank" rel="noopener"><code>64[.]227[.]29[.]56</code></a></td></tr>
         <tr><td>domain</td><td><a href="https://www.virustotal.com/gui/domain/asp.net" target="_blank" rel="noopener"><code>asp[.]net</code></a></td></tr>
         <tr><td>domain</td><td><a href="https://www.virustotal.com/gui/domain/microsoft.net" target="_blank" rel="noopener"><code>microsoft[.]net</code></a></td></tr>
       </tbody>
@@ -413,13 +417,13 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
 <section id="recommendations">
   <h2><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3"/></svg>Recommendations</h2>
   <ol class="rec-list">
-<li>Assess exposure and patch affected systems: CVE-2026-142748</li><li>Block or hunt the 24 extracted indicator(s) above; machine-readable feeds are in dist/iocs.csv.</li><li>Patch Windows endpoints and servers; prioritise internet-facing and privileged systems.</li><li>Collect and review process, network and registry telemetry for the listed indicators.</li><li>Restrict inbound RDP/SMB/WinRM from the internet; enforce MFA and least privilege on admin accounts.</li>  </ol>
+<li>Assess exposure and patch affected systems: CVE-2026-142748</li><li>Block or hunt the 28 extracted indicator(s) above; machine-readable feeds are in dist/iocs.csv.</li><li>Patch Windows endpoints and servers; prioritise internet-facing and privileged systems.</li><li>Collect and review process, network and registry telemetry for the listed indicators.</li><li>Restrict inbound RDP/SMB/WinRM from the internet; enforce MFA and least privilege on admin accounts.</li>  </ol>
   <p class="muted">Baseline guidance from <code>intel/recommendations.yaml</code> plus automatic rules; curated notes can be added per report ID.</p>
 </section>
 </main>
 <footer>
   <p>Active sources: Feodo Tracker &middot; OpenPhish &middot; CIRCL MISP &middot; Tor Project &middot; blocklist.de &middot; Binary Defense &middot; GreenSnow &middot; Phishing Army &middot; ET Compromised Hosts &middot; URLhaus mirror &middot; TweetFeed &middot; Optional (no key): URLhaus, ThreatFox, MalwareBazaar, AlienVault OTX</p>
-  <p>Retention: indicators not re-seen for 20 days are purged on every sync (1889 in the last run) &middot; Vulnerability data: CISA KEV + FIRST EPSS &middot; Indicators are defanged; lookups open third-party services (VirusTotal/NVD) &middot; Generated by <a href="https://github.com/Enendugodwin/Threat-Intelligence-Platform" rel="noopener">threat-intel-pipeline</a> at <span class="mono">2026-12-10T23:11:59Z UTC</span></p>
+  <p>Retention: indicators not re-seen for 20 days are purged on every sync (675 in the last run) &middot; Vulnerability data: CISA KEV + FIRST EPSS &middot; Indicators are defanged; lookups open third-party services (VirusTotal/NVD) &middot; Generated by <a href="https://github.com/Enendugodwin/Threat-Intelligence-Platform" rel="noopener">threat-intel-pipeline</a> at <span class="mono">2026-12-11T15:27:18Z UTC</span></p>
 </footer>
 <script>
 (function () {
