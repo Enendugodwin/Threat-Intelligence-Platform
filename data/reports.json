@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:27:02Z",
+  "generated_at": "2026-12-12T09:47:49Z",
   "categories": [
     "windows",
     "linux",
@@ -11,6 +11,299 @@
   ],
   "reports": [
     {
+      "id": "48aed1f145d62d90",
+      "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+      "source": "msrc",
+      "source_name": "Microsoft Security Blog",
+      "category": "windows",
+      "published": "2026-12-12T03:20:24Z",
+      "fetched": "2026-12-12T09:47:49Z",
+      "summary": "Microsoft has directly observed attackers using ARTEX and other similar agentic frameworks to exploit NemesIIS, a critical vulnerability in ASP.NET, and we are tracking active exploitation of a separate critical vulnerability in Internet Information Services (IIS). Security updates are available for",
+      "content": "In this article What's happening ARTEX ASP.NET and IIS What to do now Protect against ASP.NET and IIS vulnerabilities Scale protection against AI-powered attacks with agentic security Secure your foundation to help prevent and mitigate AI-enabled attacks like ARTEX What to do if you've been compromised Act now Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan, adapt, and act with limited human intervention. They work around the clock and pursue multiple paths of attack simultaneously. We\u2019re now seeing that trend aimed at a specific, urgent target. Microsoft has directly observed attackers using ARTEX and other similar agentic frameworks to exploit NemesIIS, a critical vulnerability in ASP.NET, and we are tracking active exploitation of a separate critical vulnerability in Internet Information Services (IIS). Security updates are available for both vulnerabilities, but patching alone may not be enough. Attackers who obtain security keys and credentials could retain access even after updates are applied. Below we explain what is happening and three priorities to help protect your organization. What\u2019s happening ARTEX ARTEX automates an attack from finding a weakness to gaining and expanding access. In one campaign, attackers went from initial targeting to highly privileged cloud access in less than three hours. The techniques are familiar, but the speed, scale and persistence are not. An AI agent can probe thousands of systems, retry as soon as something fails, and move to the next target before a security team has triaged the first alert. For more information, see our research and guidance on ARTEX and the FBI PSA and flash update . ASP.NET and IIS Microsoft is tracking active exploitation of two critical vulnerabilities affecting ASP.NET and IIS. We have observed ARTEX in many of the ASP.NET attacks we reviewed. Attackers adapt quickly to each environment, targeting sensitive data, application secrets, and credentials. If attackers obtain security keys, they could regain access even after the vulnerability is patched. You need to close both the vulnerability and any access an attacker has already gained. For detailed security and recovery guidance, see the Microsoft Threat Intelligence blog and the Microsoft Security ",
+      "iocs": [
+        {
+          "type": "url",
+          "value": "hxxps://www[.]ic3[.]gov/PSA/2026/PSA261205"
+        },
+        {
+          "type": "url",
+          "value": "hxxps://aka[.]ms/securenow"
+        },
+        {
+          "type": "domain",
+          "value": "asp[.]net"
+        }
+      ],
+      "cves": [
+        "CVE-2026-105519",
+        "CVE-2026-142748"
+      ],
+      "tags": [
+        "Phishing"
+      ],
+      "techniques": [],
+      "recommendations": [
+        "Assess exposure and patch affected systems: CVE-2026-105519, CVE-2026-142748",
+        "Block or hunt the 3 extracted indicator(s) above; machine-readable feeds are in dist/iocs.csv.",
+        "Patch Windows endpoints and servers; prioritise internet-facing and privileged systems.",
+        "Collect and review process, network and registry telemetry for the listed indicators.",
+        "Restrict inbound RDP/SMB/WinRM from the internet; enforce MFA and least privilege on admin accounts."
+      ],
+      "curated": false
+    },
+    {
+      "id": "da14fd7895190653",
+      "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+      "source": "msrc",
+      "source_name": "Microsoft Security Blog",
+      "category": "windows",
+      "published": "2026-12-11T21:40:18Z",
+      "fetched": "2026-12-12T09:47:49Z",
+      "summary": "CVE-2026-142748 , tracked as NemesIIS, is a remote code execution (RCE) vulnerability in the ASP.NET runtime compilation pipeline of .NET Framework. Microsoft released the patch for the vulnerability in its December 8, 2026 security updates. CVE-2026-105519 is a vulnerability in Internet Information",
+      "content": "In this article Immediate actions Observed activity Protection and Mitigation Guidance Scale protection against AI-powered attacks with agentic security References Microsoft is tracking active exploitation of CVE-2026-142748, a critical vulnerability affecting ASP.NET on Microsoft .NET Framework, and CVE-2026-105519, a separate critical vulnerability affecting Internet Information Services (IIS). CVE-2026-142748 , tracked as NemesIIS, is a remote code execution (RCE) vulnerability in the ASP.NET runtime compilation pipeline of .NET Framework. Microsoft released the patch for the vulnerability in its December 8, 2026 security updates. CVE-2026-105519 is a vulnerability in Internet Information Service (IIS) that can allow an unauthenticated attacker to bypass application access restrictions and, in some configurations, achieve RCE. Microsoft released the patch in an out-of-band (OOB) update on December 10, 2026. Microsoft Threat Intelligence analysts directly observed the use of ARTEX , an agentic offensive framework (AOF), in many of the attacks exploiting CVE-2026-142748, alongside other unidentified frameworks. AOFs combine vulnerability scanning, exploitation, and post-breach activity into fast, repeatable workflows that can adapt when initial attempts fail. Given the growing use of AOFs and their capacity to conduct mass exploitation quickly, we assess that threat actors are highly likely to use AOFs to similarly accelerate exploitation of CVE-2026-105519. In this report, we provide immediate steps to reduce exposure and investigate exploitation. Microsoft Perception, our multi-agent security system, coordinates specialized security agents through ready-to-use playbooks to help defenders assess and reduce exposure to ARTEX-driven attacks, accelerate investigation and response, and prioritize remediation while keeping humans in control. Microsoft Defender Antivirus detects known exploitation paths and, in supported configurations, provides blocking capabilities against both vulnerabilities. Microsoft Defender for Endpoint provides behavioral detection for webshell and post-exploitation activity, and Microsoft Defender Vulnerability Management identifies devices missing either update. Detection coverage does not replace patching. Immediate actions Patch both CVEs. Install the December 10 OOB Windows update for CVE-2026-105519 and the December 8 .NET Framework update for CVE-2026-142748. If the December 8 Windows update has not already been installed, the ",
+      "iocs": [
+        {
+          "type": "url",
+          "value": "hxxps://asp[.]net"
+        },
+        {
+          "type": "url",
+          "value": "hxxps://aka[.]ms/threatintelblog"
+        },
+        {
+          "type": "url",
+          "value": "hxxps://bsky[.]app/profile/threatintel[.]microsoft[.]com"
+        },
+        {
+          "type": "url",
+          "value": "hxxps://thecyberwire[.]com/podcasts/microsoft-threat-intelligence"
+        },
+        {
+          "type": "url",
+          "value": "hxxps://microsoft[.]github[.]io/zerotrustassessment/"
+        },
+        {
+          "type": "domain",
+          "value": "asp[.]net"
+        },
+        {
+          "type": "domain",
+          "value": "switch[.]system[.]io"
+        }
+      ],
+      "cves": [
+        "CVE-2026-105519",
+        "CVE-2026-142748"
+      ],
+      "tags": [],
+      "techniques": [
+        "T1003",
+        "T1027",
+        "T1033",
+        "T1049",
+        "T1059.001",
+        "T1059.003",
+        "T1071.001",
+        "T1082"
+      ],
+      "recommendations": [
+        "Assess exposure and patch affected systems: CVE-2026-105519, CVE-2026-142748",
+        "Block or hunt the 7 extracted indicator(s) above; machine-readable feeds are in dist/iocs.csv.",
+        "Patch Windows endpoints and servers; prioritise internet-facing and privileged systems.",
+        "Collect and review process, network and registry telemetry for the listed indicators.",
+        "Restrict inbound RDP/SMB/WinRM from the internet; enforce MFA and least privilege on admin accounts."
+      ],
+      "curated": false
+    },
+    {
+      "id": "b639bf07d0081fe0",
+      "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
+      "url": "https://isc.sans.edu/diary/rss/33616",
+      "source": "sans_isc",
+      "source_name": "SANS ISC",
+      "category": "general",
+      "published": "2026-12-11T18:57:58Z",
+      "fetched": "2026-12-12T09:47:49Z",
+      "summary": "As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. At this point, \"NemesIIS\", \"IIS2Bleed,\" and related issues have reached \"steady state\".",
+      "content": "We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. At this point, \"NemesIIS\", \"IIS2Bleed,\" and related issues have reached \"steady state\". We will keep monitoring and may move back to \"Yellow\" if there are significant new developments.",
+      "iocs": [],
+      "cves": [],
+      "tags": [],
+      "techniques": [],
+      "recommendations": [
+        "Validate the indicators against your own telemetry before blocking or alerting.",
+        "Keep your asset inventory current so exposure to affected products is visible."
+      ],
+      "curated": false
+    },
+    {
+      "id": "96c47fcb07e8706c",
+      "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)",
+      "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+      "source": "unit42",
+      "source_name": "Palo Alto Unit 42",
+      "category": "windows",
+      "published": "2026-12-11T18:38:29Z",
+      "fetched": "2026-12-12T09:47:49Z",
+      "summary": "Analysis of Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. The post NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11) appeared first on Unit 42 .",
+      "content": "Analysis of Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11) appeared first on Unit 42 .",
+      "iocs": [
+        {
+          "type": "domain",
+          "value": "asp[.]net"
+        }
+      ],
+      "cves": [
+        "CVE-2026-105519",
+        "CVE-2026-142748",
+        "CVE-2026-145705"
+      ],
+      "tags": [],
+      "techniques": [],
+      "recommendations": [
+        "Assess exposure and patch affected systems: CVE-2026-105519, CVE-2026-142748, CVE-2026-145705",
+        "Block or hunt the 1 extracted indicator(s) above; machine-readable feeds are in dist/iocs.csv.",
+        "Patch Windows endpoints and servers; prioritise internet-facing and privileged systems.",
+        "Collect and review process, network and registry telemetry for the listed indicators.",
+        "Restrict inbound RDP/SMB/WinRM from the internet; enforce MFA and least privilege on admin accounts.",
+        "Read the full Unit 42 report for detections and additional context beyond the extracted indicators."
+      ],
+      "curated": false
+    },
+    {
+      "id": "d1b64679190e563e",
+      "title": "USN-9787-1: GCC vulnerability",
+      "url": "https://ubuntu.com/security/notices/USN-9787-1",
+      "source": "ubuntu",
+      "source_name": "Ubuntu Security Notices",
+      "category": "linux",
+      "published": "2026-12-11T17:54:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
+      "summary": "An attacker could use this issue to cause GCC to crash, resulting in a denial of service, or possibly execute arbitrary code.",
+      "content": "It was discovered that GCC incorrectly handled certain memory operations in libstdc++. An attacker could use this issue to cause GCC to crash, resulting in a denial of service, or possibly execute arbitrary code.",
+      "iocs": [],
+      "cves": [],
+      "tags": [],
+      "techniques": [],
+      "recommendations": [
+        "Apply the referenced distribution security updates (or vendor mitigations) after change-control review.",
+        "Monitor for unexpected execution from /tmp, /dev/shm and unusual outbound connections from servers.",
+        "Keep sudo access minimal; review SSH exposure and key-based authentication.",
+        "Confirm whether affected packages run on the listed hosts before scheduling the update window."
+      ],
+      "curated": false
+    },
+    {
+      "id": "374d4439d3e6d69c",
+      "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard\u2019s .NET arsenal",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+      "source": "msrc",
+      "source_name": "Microsoft Security Blog",
+      "category": "windows",
+      "published": "2026-12-11T17:00:00Z",
+      "fetched": "2026-12-12T09:47:49Z",
+      "summary": "Mitigation and protection guidance Microsoft Defender detections Indicators of compromise To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks th",
+      "content": "In this article ShadowWraith backdoor FrostyStash Obfuscation through FrostyMorph Who is Secret Blizzard? Mitigation and protection guidance Microsoft Defender detections Indicators of compromise To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and custom obfuscation to maintain persistence and increase the complexity of analysis and detection. We have previously published a breakdown of Secret Blizzard\u2019s .NET malware family Kazuar , a highly modular peer-to-peer (P2P) botnet ecosystem designed to enable persistent, covert access to target environments. In this blog, we provide an in-depth analysis of another set of the threat actor\u2019s .NET malware tooling, including the backdoor ShadowWraith, the multi-component framework FrostyStash (also known as STOCKSTAY), and a custom obfuscator we dubbed FrostyMorph (also known as K1MORPHER). ShadowWraith is used by Storm-2453, who Microsoft assesses with moderate confidence is a sub-cluster of Secret Blizzard that mainly focuses on networks in Asia and the Middle East. FrostyStash, meanwhile, is used by Secret Blizzard\u2019s Kazuar sub-cluster, which primarily targets networks in Europe, Asia and South America. Both sub-clusters actively target networks in Ukraine, where a significant portion of Secret Blizzard\u2019s current operations are concentrated. By providing this analysis, Microsoft Threat Intelligence aims to help defenders and researchers understand the relationships between these tools, recognize their behavior, and investigate related activity. We also provide protection guidance to mitigate the impact of these threats, as well as detection and hunting guidance to help organizations identify and respond to attacks. ShadowWraith backdoor ShadowWraith is a 64-bit Windows executable written in .NET designed for flexibility and stealth. This multi-stage backdoor is capable of dynamically compiling and executing .NET source code, making it a highly adaptable tool for espionage and command-and-control (C2) operations. The backdoor stands out from other .NET malware through its emphasis on building a robust, highly secure communication channel and its flexibility to either execute code on demand or persist modules in-memory for reusability. For the following technical deep dive, we are focusing on th",
+      "iocs": [
+        {
+          "type": "sha256",
+          "value": "c215f5a83d31fcf0e4c09866676c553a934c0885aed6914c41cbce9b56bc7f16"
+        },
+        {
+          "type": "sha256",
+          "value": "2af7b513c05e76d7da5f75bb0a223c894a706c99ef2c2ddfe4eae542f95a08e0"
+        },
+        {
+          "type": "sha256",
+          "value": "dfd5cb91d06b9649d4cab500343af80ad1144a9e46641cc406f43dd169003c22"
+        },
+        {
+          "type": "sha256",
+          "value": "e1d16fb635060d23e889b0617d77f0cf06d00cc19b43a2c8b5ac53ac027ac722"
+        },
+        {
+          "type": "sha256",
+          "value": "45bb8d1ab2c13bf4354294e13d3c9be15de625d807301905b98462f43f93e893"
+        },
+        {
+          "type": "sha256",
+          "value": "5e83b384a2f3d824611152e9dc7e7537b8f97908a9e86920ad83ecffa8687b71"
+        },
+        {
+          "type": "url",
+          "value": "hxxp://ai104xrppc[.]smartrelease[.]jp/wcnnp/wp-content/plugins/advanced-custom-fields-pro/acd[.]php"
+        },
+        {
+          "type": "url",
+          "value": "hxxps://www[.]gov[.]uk/government/publications/russias-fsb-malign-cyber-activity-factsheet/russias-fsb-malign-activity-factsheet"
+        },
+        {
+          "type": "url",
+          "value": "hxxps://aka[.]ms/threatintelblog"
+        },
+        {
+          "type": "url",
+          "value": "hxxps://bsky[.]app/profile/threatintel[.]microsoft[.]com"
+        },
+        {
+          "type": "url",
+          "value": "hxxps://thecyberwire[.]com/podcasts/microsoft-threat-intelligence"
+        },
+        {
+          "type": "domain",
+          "value": "ai104xrppc[.]smartrelease[.]jp"
+        }
+      ],
+      "cves": [],
+      "tags": [
+        "Phishing",
+        "Backdoor",
+        "Botnet",
+        "Storm-2453"
+      ],
+      "techniques": [],
+      "recommendations": [
+        "Block or hunt the 12 extracted indicator(s) above; machine-readable feeds are in dist/iocs.csv.",
+        "Patch Windows endpoints and servers; prioritise internet-facing and privileged systems.",
+        "Collect and review process, network and registry telemetry for the listed indicators.",
+        "Restrict inbound RDP/SMB/WinRM from the internet; enforce MFA and least privilege on admin accounts."
+      ],
+      "curated": false
+    },
+    {
+      "id": "0a5814d1c91961a5",
+      "title": "Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero",
+      "url": "https://www.rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero",
+      "source": "rapid7",
+      "source_name": "Rapid7 Cybersecurity Blog",
+      "category": "windows",
+      "published": "2026-12-11T16:27:18Z",
+      "fetched": "2026-12-12T09:47:49Z",
+      "summary": "Overview On December 8, 2026, Microsoft published a security advisory for CVE-2026-142748 (NemesIIS), a critical unauthenticated remote code execution vulnerability affecting ASP.NET on Microsoft .NET Framework (CVSSv3.1 9.8, CWE-94). Following reports of in-the-wild exploitation on December 9 and i",
+      "content": "Overview On December 8, 2026, Microsoft published a security advisory for CVE-2026-142748 (NemesIIS), a critical unauthenticated remote code execution vulnerability affecting ASP.NET on Microsoft .NET Framework (CVSSv3.1 9.8, CWE-94). Following reports of in-the-wild exploitation on December 9 and its addition to the CISA Known Exploited Vulnerabilities (KEV) catalog, Rapid7 observed active exploitation across customer environments. Rapid7\u2019s existing behavioral detections identified and escalated this activity from day zero without requiring CVE-specific rule updates. Across more than 80 customer incidents, detections including Webshell - Discovery and User Enumeration , Webshell - IIS Spawns CMD For Reconnaissance , and Webshell - Commands Launched by Webserver surfaced post-exploitation activity immediately following initial payload execution. (For full vulnerability details, affected product matrices, mitigation guidance, and indicators of compromise, refer to Rapid7\u2019s Emergent Threat Response advisory on CVE-2026-142748.) Detection strategy Vulnerability disclosures and exploit chains evolve rapidly, yet post-exploitation tradecraft on compromised web servers remains consistent. Rather than relying solely on exploit-specific signatures or dynamic indicators of compromise (IOCs), Rapid7\u2019s Threat Intelligence and Detection Engineering (TIDE) team anchors detection logic on web server processes spawning unexpected child shells and executing follow-on reconnaissance, staging, or external callback actions. Because these rules evaluate attacker behavior after code execution is achieved, detection coverage is already active when newly disclosed remote code execution vulnerabilities emerge. Across both Windows and Linux environments, TIDE also focuses on modeling scripted and AI-assisted attacker tradecraft. Threat actors increasingly leverage large language models (LLMs) and automated tooling to execute rapid, structured post-exploitation commands immediately after gaining a foothold. To detect these workflows without relying on static command strings, TIDE engineers multi-stage composite rules that correlate initial access with behavioral indicators such as automated command output delimiters, temporary-directory staging, host and SSH enumeration, credential harvesting, and out-of-band webhook or DNS callbacks. Technical analysis During the initial wave of NemesIIS exploitation, Rapid7 observed threat actors executing immediate command-line reconnaissance fr",
+      "iocs": [
+        {
+          "type": "domain",
+          "value": "asp[.]net"
+        }
+      ],
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "tags": [],
+      "techniques": [],
+      "recommendations": [
+        "Assess exposure and patch affected systems: CVE-2026-142748",
+        "Block or hunt the 1 extracted indicator(s) above; machine-readable feeds are in dist/iocs.csv.",
+        "Patch Windows endpoints and servers; prioritise internet-facing and privileged systems.",
+        "Collect and review process, network and registry telemetry for the listed indicators.",
+        "Restrict inbound RDP/SMB/WinRM from the internet; enforce MFA and least privilege on admin accounts."
+      ],
+      "curated": false
+    },
+    {
       "id": "a81110e9251dd1d8",
       "title": "2027 Cybersecurity Predictions: AI, Attackers, and Exposure",
       "url": "https://www.rapid7.com/blog/post/it-2027-cybersecurity-predictions-ai-attackers-exposure",
@@ -18,7 +311,7 @@
       "source_name": "Rapid7 Cybersecurity Blog",
       "category": "network",
       "published": "2026-12-11T14:00:00Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "As AI gains more authority inside organizations and accelerates vulnerability discovery, security leaders face decisions that reach well beyond adopting new technology. They need to establish what automated systems can do, recognize attacks carried out through legitimate access, and respond to emerg",
       "content": "As AI gains more authority inside organizations and accelerates vulnerability discovery, security leaders face decisions that reach well beyond adopting new technology. They need to establish what automated systems can do, recognize attacks carried out through legitimate access, and respond to emerging vulnerabilities without creating unnecessary disruption. Rapid7\u2019s 2027 Security Predictions webinar brought together Sabeen Malik, Christiaan Beek, and Rik Ferguson, hosted by cybersecurity journalist Dan Raywood, to explore those challenges. Now available on demand, the session connects changes in the threat landscape with practical questions about governance, defensive priorities, and business risk, offering a useful starting point for the year ahead. Watch the 2027 Security Predictions webinar on demand 1. We upgraded the engine. We forgot the brakes. As AI agents gain autonomy and access faster than controls keep pace, boards will demand enforceable permissions, clear ownership, and tested ways to stop them. Giving an agent responsibility for a business process raises questions about who understands its actions and who can intervene. The challenge becomes more complex when agents have different roles, permissions, and consequences for failure. The webinar explores where oversight needs to become enforceable control, and why an \u201cAI kill switch\u201d leaves some important questions unanswered. 2. Who they are matters less than what they do. As attackers share tools and exploit legitimate accounts, defenders will increasingly prioritize observed behavior over actor attribution. Knowing a group\u2019s name offers limited guidance when that group can pursue different objectives against different victims. Understanding the activity unfolding in your environment gives you a stronger basis for deciding how to respond. The session examines where attribution still adds value and how to judge whether threat intelligence provides information your team can act on. 3. Find faster. Fix smarter. Agent-driven vulnerability discovery will outpace traditional feeds, making continuous exposure assessment essential for deciding what matters and what to fix. Faster discovery also puts pressure on the people and processes responsible for assessing findings and testing changes. An urgent response can carry business consequences of its own, particularly when services support customers or partners. The webinar explores how to make those decisions with greater confidence, including why a vu",
       "iocs": [
@@ -43,7 +336,7 @@
       "source_name": "SANS ISC",
       "category": "network",
       "published": "2026-12-11T12:37:07Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner [1]. The vulnerability was first disclosed in May 2013, but its CVE entry (CVE-2024-12847, CVSS 3.1 score 9.8) was formally assigned on",
       "content": "Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner [1]. The vulnerability was first disclosed in May 2013, but its CVE entry (CVE-2024-12847, CVSS 3.1 score 9.8) was formally assigned only on 10 January 2025. I wrapped up that diary by reminding everyone to take a moment to ensure their routers are up to date.",
       "iocs": [],
@@ -65,7 +358,7 @@
       "source_name": "SANS ISC",
       "category": "general",
       "published": "2026-12-11T12:00:14Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "This diary entry is not about vulnerabilities, phishing emails, or shenanigans on the Internet.",
       "content": "As many readers will have noticed from the various diaries posted since the start of December 2026, Dr. Johannes Ullrich will retire and step down as Director of the Internet Storm Center on December 31, 2026. It is my turn to be on duty today, and it is a privilege to share my reflections as an ISC Handler. This diary entry is not about vulnerabilities, phishing emails, or shenanigans on the Internet. It is a thank-you note, of sorts, to the person who shaped how I approach this craft, and by extension, how the diary you are reading came to exist at all.",
       "iocs": [],
@@ -88,7 +381,7 @@
       "source_name": "Rapid7 Cybersecurity Blog",
       "category": "general",
       "published": "2026-12-11T09:59:24Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "Rapid7 Vulnerability Management already gives teams a practical starting point for that work by collecting cryptographic data from the network scans and assessments many practitioners are already running. That information can help teams understand where PQC support exists today, where quantum-vulner",
       "content": "The NSA\u2019s December 2, 2026 Cybersecurity Advisory, \u201cImmediate Actions to Push Toward Post-Quantum,\u201d has moved post-quantum cryptography (PQC) readiness higher up the agenda for security leaders. The advisory calls on owners, operators, and vendors of National Security Systems (NSS), as defined in NIST SP 800-59, to immediately accelerate their transition to PQC and begin identifying where current cryptographic dependencies create longer-term exposure. The guidance places particular emphasis on systems that protect data requiring long-term confidentiality, support mission-critical functions, are internet-facing, or are widely depended on across the environment. It also highlights quantum-resistant firmware signatures and hardware roots of trust, where cryptographic choices may be difficult or impossible to change after acquisition. For many security teams, the first leadership conversation will be practical: where are we still relying on cryptography that will need to transition, which systems should be assessed first, and can we show that migration planning is based on evidence from the environment rather than assumption? NIST IR 8547 sets out a broader transition path in which current and post-quantum algorithms will coexist for some time, reinforcing the need to begin inventory and readiness assessment before migration deadlines arrive. Rapid7 Vulnerability Management already gives teams a practical starting point for that work by collecting cryptographic data from the network scans and assessments many practitioners are already running. That information can help teams understand where PQC support exists today, where quantum-vulnerable key exchange or public-key cryptography remains, and where further migration planning is needed. Build a cryptographic inventory from existing TLS scans Security teams cannot plan a post-quantum cryptography migration without knowing where cryptography is currently used, and network-facing TLS services provide a practical place to begin that discovery. Rapid7 Vulnerability Management collects supported protocol versions, cipher suites, certificate information, and key exchange data from scanned services, helping teams build a cryptographic inventory across the parts of the environment they can already assess. Since Rapid7 Vulnerability Management 8.48.0, the Scan Engine has reported TLS 1.3 named groups supported by scanned endpoints, including groups used for hybrid post-quantum key exchange, with that information surface",
       "iocs": [],
@@ -109,7 +402,7 @@
       "source_name": "SANS ISC",
       "category": "general",
       "published": "2026-12-11T02:00:03Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "",
       "content": "",
       "iocs": [],
@@ -130,7 +423,7 @@
       "source_name": "Cisco Talos",
       "category": "windows",
       "published": "2026-12-11T01:30:30Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "Cisco Talos is tracking the out-of-band (OOB) disclosure of CVE-2026-105519 , affecting Microsoft IIS. This critical remote code execution (RCE) vulnerability has already been exploited in the wild and organizations should apply the applicable patches immediately. It has also been added to the CISA",
       "content": "Cisco Talos is tracking the out-of-band (OOB) disclosure of CVE-2026-105519 , affecting Microsoft IIS. This critical remote code execution (RCE) vulnerability has already been exploited in the wild and organizations should apply the applicable patches immediately. It has also been added to the CISA Known Exploited Vulnerabilities (KEV) list. Details CVE-2026-105519 (CVSS 3.1 score of 8.1) is a critical RCE vulnerability that affects Microsoft IIS. This an improper resolution of path equivalence vulnerability in Microsoft IIS. An unauthenticated attacker can exploit this vulnerability by sending a specially crafted network request to an affected IIS application. Notably, the complexity is high and requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected host. This vulnerability is related to CVE-2026-142748 (NemesIIS) and the out of band patch is designed to be cumulative. Microsoft has also provided some additional guidance and mitigations for this vulnerability. Coverage The following SNORT\u00ae SIDs cover these vulnerabilities: Snort2: 67595, 67594, 67593 Snort3: 301787, 301786, 67594, 67593 Note: Due to the relation to CVE-2026-142748 (NemesIIS) the existing coverage was modified to cover both vulnerabilities.",
       "iocs": [
@@ -162,7 +455,7 @@
       "source_name": "Ubuntu Security Notices",
       "category": "linux",
       "published": "2026-12-11T00:54:26Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "Michal Majchrowicz and Marcin Wyczechowski discovered that GNU patch did not properly handle certain malformed hunks when parsing patch files, leading to a NULL pointer dereference. An attacker could possibly use this issue to cause GNU patch to crash, resulting in a denial of service. (CVE-2026-562",
       "content": "Michal Majchrowicz and Marcin Wyczechowski discovered that GNU patch did not properly handle certain malformed hunks when parsing patch files, leading to a NULL pointer dereference. An attacker could possibly use this issue to cause GNU patch to crash, resulting in a denial of service. (CVE-2026-56288) Michal Majchrowicz and Marcin Wyczechowski discovered that GNU patch did not properly handle hunks with empty ranges leading to an infinite loop. An attacker could possibly use this issue to cause GNU patch to hang, resulting in a denial of service. (CVE-2026-56289)",
       "iocs": [],
@@ -189,7 +482,7 @@
       "source_name": "SANS ISC",
       "category": "windows",
       "published": "2026-12-11T00:04:25Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, see Thursday's earlier diary.",
       "content": "Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, see Thursday's earlier diary.",
       "iocs": [],
@@ -211,7 +504,7 @@
       "source_name": "Microsoft Security Blog",
       "category": "windows",
       "published": "2026-12-10T20:37:18Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "As attackers accelerate, security teams need to keep pace. Specialized agents and ready-to-use playbooks then help discover, understand, and mitigate threats and exposure. They don\u2019t exploit vulnerabilities or change your environment.",
       "content": "Microsoft Perception is our multi-agent security system that coordinates red, blue, and green team agents to help detect, investigate, and remediate threats at machine speed while keeping humans in control. In a matter of weeks, ARTEX went from an open-source GitHub project to a working attack tool used by cybercriminals. In our recent ARTEX analysis , Perception turned a single threat report into exposure checks, detections, and prioritized fixes. As attackers accelerate, security teams need to keep pace. But adopting agentic security is about more than turning on new technology. It means finding where agents add the most value, building them into everyday operations, and measuring the impact. Microsoft Perception changes how that work gets done. Instead of coordinating individual tasks across agents and tools, your team sets the security objective. Specialized agents and ready-to-use playbooks then help discover, understand, and mitigate threats and exposure. Your team keeps control of critical decisions. Figure 1. Your team sets the objective and approves actions. Specialized agents share context and build on each other\u2019s findings. Today, we\u2019re introducing the Microsoft Perception Operations Guide , a practical framework to help security teams move from initial adoption to measurable security outcomes. In this blog, we\u2019ll walk through five key steps for putting Perception to work: Establish operational readiness. Start with high-value SOC scenarios. Expand into proactive protection. Validate adoption in the first week. Measure impact and scale adoption. Step 1: Establish operational readiness Before you run your first playbook, complete the following readiness checks and assign a clear owner to each: Availability, licensing, and data: Platform administrators confirm the getting-started requirements and agent prerequisites outlined in the Microsoft Perception documentation . Permissions and access: Administrators configure agent access and ensure analysts have the required permissions to run playbooks and review sessions. Next, establish clear ownership for reviewing findings, approving actions, executing changes, and verifying outcomes. Align on how your team will measure success as you bring Perception into everyday security operations. Step 2: Start with high-value SOC scenarios Start in your SOC with alert triage and attack investigation. Figure 2 shows the playbooks for each starting point and the teams that use them. Figure 2. Three starting points",
       "iocs": [
@@ -243,7 +536,7 @@
       "source_name": "SANS ISC",
       "category": "general",
       "published": "2026-12-10T20:25:34Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "",
       "content": "",
       "iocs": [],
@@ -267,7 +560,7 @@
       "source_name": "Ubuntu Security Notices",
       "category": "linux",
       "published": "2026-12-10T19:37:44Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "A local attacker could possibly use this issue to gain unauthorized access to restricted operations. (CVE-2026-27447) Asim Viladi Oglu Manizada discovered that CUPS incorrectly handled notify- recipient-uri values in the RSS notifier. A remote attacker could possibly use this issue to overwrite lp-w",
       "content": "USN-9753-1 fixed vulnerabilities in CUPS. Unfortunately, the additional validation of IPP responses in the CUPS library introduced a regression that caused applications to stop listing local printers when any printer had an invalid attribute value, such as a location that contained invalid characters. This update reverts that validation until a complete fix is available. We apologize for the inconvenience. Original advisory details: Ariel Silver discovered that CUPS incorrectly handled username comparisons during authorization checks. A local attacker could possibly use this issue to gain unauthorized access to restricted operations. This issue only affected Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, and Ubuntu 20.04 LTS. (CVE-2026-27447) Asim Viladi Oglu Manizada discovered that CUPS incorrectly handled notify- recipient-uri values in the RSS notifier. A remote attacker could possibly use this issue to overwrite lp-writable files and cause a denial of service. This issue only affected Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, and Ubuntu 20.04 LTS. (CVE-2026-34978) Jacob Newman discovered that CUPS incorrectly handled filter option strings when processing job attributes. An attacker could possibly use this issue to cause CUPS to crash, resulting in a denial of service, or execute arbitrary code. This issue only affected Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, and Ubuntu 20.04 LTS. (CVE-2026-34979) Asim Viladi Oglu Manizada discovered that CUPS incorrectly handled page- border values in shared PostScript queues. A remote attacker could possibly use this issue to execute arbitrary code. The original fix for this issue in Ubuntu 22.04 LTS, Ubuntu 24.04 LTS, and Ubuntu 26.04 LTS was incomplete, as CUPS still passed newline characters in octetString values to print filters. This update also prevents print filters from setting Foomatic PPD keywords. (CVE-2026-34980) Tomer Fichman discovered that CUPS incorrectly handled negative job- password-supported values. A local attacker could possibly use this issue to cause CUPS to crash, resulting in a denial of service. This issue only affected Ubuntu 18.04 LTS and Ubuntu 20.04 LTS. (CVE-2026-39314) Tomer Fichman discovered that CUPS incorrectly handled temporary printer deletion. An attacker could possibly use this issue to cause CUPS to crash, resulting in a denial of service, or execute arbitrary code. This issue only affected Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, and Ubuntu 20.04 LTS. (CVE-2026-39316) Tomer Fichman discovered that CU",
       "iocs": [],
@@ -302,7 +595,7 @@
       "source_name": "Ubuntu Security Notices",
       "category": "linux",
       "published": "2026-12-10T19:23:09Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "A remote attacker could possibly use this issue to bypass client certificate authentication. (CVE-2026-93776) Oleksii Oleksenko and Alvise de Faveri Tron discovered that Mbed TLS did not protect certain cipher operations against speculative execution side-channel attacks. A privileged local attacker",
       "content": "Younghyo Cho, Jaehun Lee, Bhabani Sankar Das, Shuaigangran Yue, Han Qiu, and Giovanni Mancino discovered that Mbed TLS did not enforce the client authentication policy of a virtual host when resuming a session that was established with a different virtual host. A remote attacker could possibly use this issue to bypass client certificate authentication. Server applications that share session caches or session ticket keys between virtual hosts with different client authentication policies must be updated to keep them separate, using new functions added by this update. (CVE-2026-93776) Oleksii Oleksenko and Alvise de Faveri Tron discovered that Mbed TLS did not protect certain cipher operations against speculative execution side-channel attacks. A privileged local attacker could possibly use this issue to recover parts of encryption keys from software running in isolated environments, such as secure enclaves. This issue only affected Ubuntu 26.04 LTS. (CVE-2026-93833) A. Pol discovered that Mbed TLS did not null-terminate the output when converting an empty X.509 distinguished name, such as an empty certificate subject or issuer, to a string. An attacker could possibly use this issue with a specially crafted certificate to cause certain applications using Mbed TLS to crash, resulting in a denial of service, obtain sensitive information, or possibly execute arbitrary code. (CVE-2026-115489) It was discovered that Mbed TLS, when acting as a TLS client, incorrectly handled certain ServerHello messages, which could result in a TLS 1.3 handshake being completed without any secret key material. A remote attacker could possibly use this issue to obtain sensitive information, modify network traffic, or, in some configurations, impersonate a server. This issue only affected Ubuntu 26.04 LTS. (CVE-2026-115490) Duong Gia Huy discovered that Mbed TLS, when acting as a TLS 1.3 server, did not free memory when rejecting certain session tickets. A remote attacker could possibly use this issue to cause Mbed TLS to consume excessive memory, leading to a denial of service. This issue only affected Ubuntu 26.04 LTS. (CVE-2026-115491) It was discovered that Mbed TLS could speculatively execute its software implementation of AES and GCM, which is not resistant to timing attacks, even when hardware acceleration was available. A privileged local attacker could possibly use this issue to recover parts of encryption keys or plaintext through a side-channel attack. (CVE-2026-115493) D",
       "iocs": [],
@@ -335,7 +628,7 @@
       "source_name": "Cisco Talos",
       "category": "cisco",
       "published": "2026-12-10T19:00:00Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "You may be explaining a new vulnerability, debunking a myth or incorrect information, responding to a question about your ability to detect the newest attack framework, or handling an incident. With the recent drop of over 1,300 new vulnerabilities from Microsoft, I expect it will continue to be jus",
       "content": "It that time of the year for many of us where we are planning, shopping, and thinking of seasonal dishes, celebrations, and distractions. I know my family and I are already planning what to do weeks from now when there are vacations from school and Cisco's annual shutdown. To me this is a time of lists: who I need to shop for, what I need to buy, what I bought, menus for the various gatherings, etc. In cybersecurity, staying organized, making your lists, and checking them as many times as you like may save you some peace of mind and prepare you for the next \u201cthing\u201d you need to respond to. You may be explaining a new vulnerability, debunking a myth or incorrect information, responding to a question about your ability to detect the newest attack framework, or handling an incident. Thinking ahead to what questions you anticipate being asked will help to inform you what types of logs and detections you should prepare now. With the recent drop of over 1,300 new vulnerabilities from Microsoft, I expect it will continue to be just as busy as it has been for the past three months or more. Give yourself and your teams credit for the continued work and acknowledge the successes along the way. You and your teams deserve thanks for the hard work of making sense of these new and previously unknown threats that are constantly being identified. Ultimately, I do hope you all have a chance to enjoy the holidays, but even more I hope you are prepared for the next event. The one big thing Talos is breaking down Microsoft's monthly security update for December 2026, which addresses a massive 1,330 vulnerabilities across various products. Out of this release, 108 vulnerabilities are marked as \"critical,\" with 79 specifically identified as remote code execution (RCE) flaws. Most notably, Microsoft warned that two vulnerabilities \u2014 CVE-2026-145693 in Microsoft Exchange Server and CVE-2026-139934 in Azure API Management \u2014 have already been exploited in the wild. Why do I care? The sheer volume of vulnerabilities this month makes prioritization a challenge for security teams, especially with dozens of critical RCE flaws affecting widely used software like Windows Hyper-V, SharePoint, and Microsoft Office. The active exploitation of the Exchange Server cross-site scripting flaw and the Azure API Management privilege escalation vulnerability presents an immediate, tangible risk to organizations. If left unpatched, these flaws could allow unauthorized attackers to perform network spo",
       "iocs": [
@@ -462,7 +755,7 @@
       "source_name": "Ubuntu Security Notices",
       "category": "linux",
       "published": "2026-12-10T18:36:14Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "A remote attacker could possibly use this issue to bypass authentication requirements. (CVE-2026-106165) It was discovered that Apache HTTP Server's mod_ssl contained a use-after-free vulnerability when handling per-directory SSLVerifyClient configuration. A remote attacker could possibly use this i",
       "content": "It was discovered that Apache HTTP Server's mod_ssl incorrectly handled per-location authentication with HTTP/2 connections. A remote attacker could possibly use this issue to bypass authentication requirements. (CVE-2026-106165) It was discovered that Apache HTTP Server's mod_ssl contained a use-after-free vulnerability when handling per-directory SSLVerifyClient configuration. A remote attacker could possibly use this issue to cause Apache HTTP Server to crash, resulting in a denial of service, or execute arbitrary code. (CVE-2026-121991) It was discovered that Apache HTTP Server's mod_authn_socache module contained race conditions. A remote attacker could possibly use this issue to cause a denial of service. (CVE-2026-128881) It was discovered that Apache HTTP Server's mod_ssl contained a use-after-free vulnerability during connection shutdown with HTTP/2. A remote attacker could possibly use this issue to cause Apache HTTP Server to crash, resulting in a denial of service, or execute arbitrary code. (CVE-2026-130807) It was discovered that Apache HTTP Server's htcacheclean utility incorrectly handled privileges. A local attacker could possibly use this issue to escalate privileges. (CVE-2026-130902) It was discovered that Apache HTTP Server's mod_authnz_ldap module performed incorrect authorization when using certain LDAP configuration options. A remote attacker could possibly use this issue to bypass authorization checks. (CVE-2026-135118) It was discovered that Apache HTTP Server's event MPM contained a use-after-free vulnerability in the connection linger handling. A remote attacker could possibly use this issue to cause Apache HTTP Server to crash, resulting in a denial of service, or execute arbitrary code. (CVE-2026-136280) It was discovered that Apache HTTP Server's mod_http2 module incorrectly handled host name lookups. A remote attacker could possibly use this issue to execute arbitrary code. (CVE-2026-137827) It was discovered that Apache HTTP Server's mod_http2 module contained a use-after-free vulnerability when handling memory-mapped data. A remote attacker could possibly use this issue to cause Apache HTTP Server to crash, resulting in a denial of service, or execute arbitrary code. (CVE-2026-137884) It was discovered that Apache HTTP Server's mod_http2 module incorrectly handled requests with a missing method pseudo-header. A remote attacker could possibly use this issue to cause Apache HTTP Server to crash, resulting in a denial of serv",
       "iocs": [],
@@ -490,38 +783,6 @@
       "curated": false
     },
     {
-      "id": "96c47fcb07e8706c",
-      "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
-      "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
-      "source": "unit42",
-      "source_name": "Palo Alto Unit 42",
-      "category": "windows",
-      "published": "2026-12-10T18:07:29Z",
-      "fetched": "2026-12-11T15:27:02Z",
-      "summary": "Analysis of CVE-2026-142748 (NemesIIS), a critical unauthenticated RCE flaw in Microsoft IIS .NET Framework. The post NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited appeared first on Unit 42 .",
-      "content": "Analysis of CVE-2026-142748 (NemesIIS), a critical unauthenticated RCE flaw in Microsoft IIS .NET Framework. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited appeared first on Unit 42 .",
-      "iocs": [
-        {
-          "type": "domain",
-          "value": "asp[.]net"
-        }
-      ],
-      "cves": [
-        "CVE-2026-142748"
-      ],
-      "tags": [],
-      "techniques": [],
-      "recommendations": [
-        "Assess exposure and patch affected systems: CVE-2026-142748",
-        "Block or hunt the 1 extracted indicator(s) above; machine-readable feeds are in dist/iocs.csv.",
-        "Patch Windows endpoints and servers; prioritise internet-facing and privileged systems.",
-        "Collect and review process, network and registry telemetry for the listed indicators.",
-        "Restrict inbound RDP/SMB/WinRM from the internet; enforce MFA and least privilege on admin accounts.",
-        "Read the full Unit 42 report for detections and additional context beyond the extracted indicators."
-      ],
-      "curated": false
-    },
-    {
       "id": "f9a17b9e79839886",
       "title": "SantAI Fraud: How Stolen Data and AI Make Christmas Scams Harder to Spot",
       "url": "https://www.rapid7.com/blog/post/ai-fraud-stolen-data-strengthening-christmas-scams",
@@ -529,7 +790,7 @@
       "source_name": "Rapid7 Cybersecurity Blog",
       "category": "general",
       "published": "2026-12-10T18:00:00Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "Breached data gives the attacker the opening line, and you decide what happens next.\" Christiaan Beek, VP of Rapid7 Intelligence How AI makes holiday scams easier to personalize and scale Generative AI has reduced the time and effort required to turn stolen information into convincing communications",
       "content": "This post isn\u2019t really for cybersecurity professionals. You\u2019ve seen all of this before, and you\u2019ll probably spend half of December explaining it to relatives anyway. It\u2019s for everyone else, because Christmas is better spent arguing over dinner plans than arguing with the bank after a very convincing \u201cbooking verification\u201d message turns out to be fraud. Names, email addresses, phone numbers, loyalty details, travel dates, and booking histories give scammers enough real context to make a message feel familiar, while generative AI makes it easier to turn that information into polished, personalized content quickly and at scale. With good data, good timing, and better automation behind it, a fraudulent message can land in the middle of an already busy December looking remarkably similar to the genuine updates, offers, and confirmations people are expecting. Recent incidents have put more customer information into circulation at exactly the point in the year when people are receiving more legitimate communication from retailers, couriers, travel companies, and payment providers. Woolworths said information relating to as many as 14 million customers may have been accessed, potentially including names, addresses, email addresses, phone numbers, dates of birth, and Everyday Rewards numbers. Days later, data claimed to include more than 10 million Woolworths customer records was reportedly being offered for sale online, while Woolworths said payment information, passwords, and transaction histories were not part of the affected database. How stolen customer data becomes convincing Christmas fraud Data breaches are often discussed in terms of what was taken, with names, email addresses, phone numbers, dates of birth, loyalty numbers, and booking histories sometimes treated as less serious than passwords or payment information. For someone trying to impersonate a business, however, those details can provide exactly the context needed to make a fraudulent message feel legitimate. That risk became very tangible when a Rapid7 employee recently received a WhatsApp message containing their name, the hotel they had booked, their arrival and departure dates, and the booking reference, before asking them to \u201cverify\u201d the reservation through a link. The message arrived a few weeks after reports of a possible cybersecurity incident involving Iberostar, which had warned customers that unauthorized parties may have accessed information linked to hotel bookings, including names, ",
       "iocs": [
@@ -556,7 +817,7 @@
       "source_name": "Ubuntu Security Notices",
       "category": "linux",
       "published": "2026-12-10T17:43:51Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "A remote attacker could possibly use this issue to cause applications using libXi to crash, resulting in a denial of service. (CVE-2026-93541) It was discovered that libXi incorrectly handled data in replies from an X server. A remote attacker could possibly use this issue to cause applications usin",
       "content": "USN-9756-1 fixed vulnerabilities in libXi. This update provides the corresponding update for Ubuntu 16.04 LTS. Original advisory details: It was discovered that libXi incorrectly handled data when querying input device state. A remote attacker could possibly use this issue to cause applications using libXi to crash, resulting in a denial of service. This issue was only addressed in Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, Ubuntu 24.04 LTS, Ubuntu 26.04 LTS, and Ubuntu 26.10. (CVE-2026-93541) It was discovered that libXi incorrectly handled data in replies from an X server. A remote attacker could possibly use this issue to cause applications using libXi to crash, resulting in a denial of service. This issue was only addressed in Ubuntu 18.04 LTS and Ubuntu 20.04 LTS. (CVE-2026-93542) It was discovered that libXi incorrectly handled class information in replies and events from an X server. A remote attacker could possibly use this issue to cause applications using libXi to crash, resulting in a denial of service. This issue was only addressed in Ubuntu 18.04 LTS and Ubuntu 20.04 LTS. (CVE-2026-93543) It was discovered that libXi incorrectly handled device information in replies from an X server. A remote attacker could possibly use this issue to cause applications using libXi to crash, resulting in a denial of service. This issue was only addressed in Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, Ubuntu 24.04 LTS, Ubuntu 26.04 LTS, and Ubuntu 26.10. (CVE-2026-93544) It was discovered that libXi incorrectly handled device information when listing input devices. A remote attacker could possibly use this issue to cause applications using libXi to crash, resulting in a denial of service. This issue was only addressed in Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, Ubuntu 24.04 LTS, Ubuntu 26.04 LTS, and Ubuntu 26.10. (CVE-2026-93545) It was discovered that libXi incorrectly handled device class information when listing input devices. A remote attacker could possibly use this issue to cause applications using libXi to crash, resulting in a denial of service. This issue was only addressed in Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, Ubuntu 24.04 LTS, Ubuntu 26.04 LTS, and Ubuntu 26.10. (CVE-2026-94281) It was discovered that libXi incorrectly handled input events from an X server. A remote attacker could possibly use this issue to cause applications using libXi to crash, resulting in a denial of service. This issue was on",
       "iocs": [],
@@ -590,7 +851,7 @@
       "source_name": "Ubuntu Security Notices",
       "category": "linux",
       "published": "2026-12-10T16:32:19Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "If a user or automated system were tricked into opening a specially crafted DjVu file, an attacker could possibly use this issue to cause DjVuLibre to crash, resulting in a denial of service. If a user or automated system were tricked into opening a specially crafted DjVu file, an attacker could pos",
       "content": "Yamid A. Gonz\u00e1lez T. discovered that DjVuLibre incorrectly handled thumbnail chunks in certain DjVu documents, which could lead to uncontrolled recursion. If a user or automated system were tricked into opening a specially crafted DjVu file, an attacker could possibly use this issue to cause DjVuLibre to crash, resulting in a denial of service. (CVE-2026-145798) Yamid A. Gonz\u00e1lez T. discovered that DjVuLibre incorrectly handled include chunks with certain identifiers when its message catalog was not available, which could lead to an infinite loop. If a user or automated system were tricked into opening a specially crafted DjVu file, an attacker could possibly use this issue to cause DjVuLibre to consume excessive resources, leading to a denial of service. (CVE-2026-145799) Yamid A. Gonz\u00e1lez T. discovered that DjVuLibre incorrectly handled relative paths in navigation directory chunks, which could lead to an infinite loop. If a user or automated system were tricked into opening a specially crafted DjVu file, an attacker could possibly use this issue to cause DjVuLibre to consume excessive resources, leading to a denial of service. (CVE-2026-146832) It was discovered that DjVuLibre incorrectly detected processor features on systems with User-Mode Instruction Prevention (UMIP) enabled. This caused applications using DjVuLibre to crash when decoding certain DjVu images. This issue only affected Ubuntu 16.04 LTS.",
       "iocs": [],
@@ -618,7 +879,7 @@
       "source_name": "Ubuntu Security Notices",
       "category": "linux",
       "published": "2026-12-10T16:28:28Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "An attacker could possibly use this issue to delete arbitrary files. (CVE-2016-3715) It was discovered that ImageMagick did not correctly limit recursion when processing certain MSL images. An attacker could possibly use these issues to cause ImageMagick to crash, resulting in a denial of service.",
       "content": "It was discovered that ImageMagick did not apply the security policy to the ephemeral coder. An attacker could possibly use this issue to delete arbitrary files. The original fix for this issue in USN-2990-1 was incomplete. This issue only affected Ubuntu 14.04 LTS and Ubuntu 16.04 LTS. (CVE-2016-3715) It was discovered that ImageMagick did not correctly limit recursion when processing certain MSL images. An attacker could possibly use these issues to cause ImageMagick to crash, resulting in a denial of service. These issues only affected Ubuntu 14.04 LTS and Ubuntu 16.04 LTS. (CVE-2026-25971, CVE-2026-109267) It was discovered that the distributed pixel cache server in ImageMagick did not properly authenticate clients. A remote attacker could possibly use this issue to bypass authentication and access or modify cached images. The distributed pixel cache was only used when explicitly configured. This issue only affected Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, Ubuntu 24.04 LTS, and Ubuntu 26.04 LTS. (CVE-2026-47165) It was discovered that the distributed pixel cache server in ImageMagick did not validate the length of certain requests, leading to a heap-based buffer overflow and an out-of-bounds read. A remote attacker could possibly use these issues to cause ImageMagick to crash, resulting in a denial of service, obtain sensitive information, or possibly execute arbitrary code. These issues only affected Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, Ubuntu 24.04 LTS, and Ubuntu 26.04 LTS. (CVE-2026-46692, CVE-2026-47166) It was discovered that the distributed pixel cache server in ImageMagick incorrectly handled concurrent client connections, leading to a race condition. A remote attacker could possibly use this issue to hijack the connection of another client. This issue only affected Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, Ubuntu 24.04 LTS, and Ubuntu 26.04 LTS. (CVE-2026-46693) It was discovered that the distributed pixel cache server in ImageMagick did not time out unauthenticated connections. A remote attacker could possibly use this issue to exhaust the available server connections, leading to a denial of service. This issue only affected Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, Ubuntu 24.04 LTS, and Ubuntu 26.04 LTS. (CVE-2026-106570) It was discovered that the distributed pixel cache in ImageMagick sent image data between clients",
       "iocs": [],
@@ -653,7 +914,7 @@
       "source_name": "Ubuntu Security Notices",
       "category": "linux",
       "published": "2026-12-10T15:18:19Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "An attacker could possibly use these issues to cause jq to crash, resulting in a denial of service. (CVE-2026-40612, CVE-2026-47770) It was discovered that jq incorrectly handled extremely long numeric literals. An attacker could possibly use this issue to cause jq to crash or execute arbitrary code",
       "content": "It was discovered that jq did not properly limit the recursion depth when performing containment checks or structural comparisons on deeply nested JSON values. An attacker could possibly use these issues to cause jq to crash, resulting in a denial of service. (CVE-2026-40612, CVE-2026-47770) It was discovered that jq incorrectly handled extremely long numeric literals. An attacker could possibly use this issue to cause jq to crash or execute arbitrary code. This issue only affects Ubuntu 26.04 LTS. (CVE-2026-43894) It was discovered that jq incorrectly handled very large strings on 32-bit systems. An attacker could possibly use this issue to cause jq to crash or execute arbitrary code. (CVE-2026-54679) It was discovered that jq's test harness incorrectly handled NaN values in expected test results. An attacker could possibly use this issue to cause the test suite to abort. (CVE-2025-9403)",
       "iocs": [],
@@ -683,7 +944,7 @@
       "source_name": "Ubuntu Security Notices",
       "category": "linux",
       "published": "2026-12-10T14:43:50Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "An attacker could possibly use this to compromise the system.",
       "content": "A security issue was discovered in the Linux kernel. An attacker could possibly use this to compromise the system. This update corrects flaws in the following subsystems: - File systems infrastructure;",
       "iocs": [],
@@ -770,7 +1031,7 @@
       "source_name": "Rapid7 Cybersecurity Blog",
       "category": "general",
       "published": "2026-12-10T14:00:00Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "Introducing Rapid7 MCP Gateway, bringing supported Rapid7 SIEM data into your team\u2019s approved AI tools. Security teams face a steady stream of activity to investigate, often with limited time to determine what needs attention. A suspicious login could be harmless, or it could be the start of an acco",
       "content": "Introducing Rapid7 MCP Gateway, bringing supported Rapid7 SIEM data into your team\u2019s approved AI tools. Security teams face a steady stream of activity to investigate, often with limited time to determine what needs attention. A suspicious login could be harmless, or it could be the start of an account compromise. To tell the difference, an analyst needs to find the relevant records, check for related activity, and understand what the evidence shows before deciding what to do next. Model Context Protocol (MCP) gives AI tools a standard way to connect to security data. That means an analyst can ask a question, follow a lead, and review the records behind an answer within the AI workflow their team chooses. Rapid7 MCP Gateway brings that connection to supported Rapid7 SIEM capabilities. It\u2019s a Rapid7-hosted connection that uses the analyst\u2019s existing product access and permissions. Follow the question to the evidence Say an analyst is reviewing that suspicious login. They could ask their AI tool for the user\u2019s recent sign-ins, then search Rapid7 logs for other activity from an unfamiliar IP address. If they find a related investigation, they can review its case details and alerts before deciding whether to escalate. The absence of results needs care, too. If the analyst expects activity but finds none, they can check whether the relevant sources were reporting. That helps them distinguish a quiet search from a possible gap in the evidence. For someone newer to investigations, a plain-language question can be a practical starting point. An experienced analyst can refine the search and pursue a specific lead. Both still need to examine what the records show. In a 2026 ISC2 survey , 63% of cybersecurity professionals using AI said they spent more time reviewing or validating its outputs than they had a year earlier. The goal here is to make the supporting evidence easier to reach, while keeping the judgment with the security team. What\u2019s available now MCP Gateway is now available to eligible Rapid7 SIEM customers. It gives teams four ways to work with their data through a supported AI client: Search logs: Ask questions about activity and retrieve relevant log records without building every query from scratch. Review investigations: Bring case details and associated alerts into an AI workflow to understand what has already been found and prepare a handoff. Check collection health: See whether supported data sources are reporting before treating missing results a",
       "iocs": [
@@ -797,7 +1058,7 @@
       "source_name": "Rapid7 Cybersecurity Blog",
       "category": "network",
       "published": "2026-12-10T13:13:46Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "Overview Rapid7 reported more than 80 vulnerabilities during its assessment of Zimbra Collaboration Suite (ZCS). This third part examines four vulnerabilities in Zimbra's external-account and document-editing services. CVE Finding Rapid7 CVSS Patch status CVE-2026-93632 DataSource connection-test SS",
       "content": "Overview Rapid7 reported more than 80 vulnerabilities during its assessment of Zimbra Collaboration Suite (ZCS). Today we are publishing Part 3 of our four-part blog series about the findings. Part 1 covered account compromise, email impersonation and unauthorized mailbox access. Part 2 covered calendar forgery, stored cross-site scripting (XSS) and persistent mailbox delegation. This third part examines four vulnerabilities in Zimbra's external-account and document-editing services. These flaws allow server-side request forgery (SSRF), arbitrary file writes and two independent routes to command execution as the zimbra operating-system account. An existing public Office document can expose the document-service flaws without a Zimbra account. An ordinary mailbox account provides a second route, while stored XSS can reach the same operations through a recipient's signed-in browser. Selected document-service findings and attack chains appeared in our September BruCON presentation, Signed, Sealed, Compromised: Weaponizing Enterprise Mail Infrastructure . Part 4 of this blog series, scheduled for December 17, will cover local privilege escalation from zimbra to root . The live technical tracker contains the complete analyses, PoCs and attack chains. CVE Finding Rapid7 CVSS Patch status CVE-2026-93632 DataSource connection-test SSRF 5.0 Medium No public fix through 10.1.22 CVE-2026-93644 Response-readable OnlyOffice SSRF 5.3 Medium No public fix through 10.1.22 CVE-2026-93643 OnlyOffice arbitrary write and RCE Anonymous: 9.8 Critical Authenticated: 8.8 High 10.1.21 blocks the demonstrated library write; administrator-run zmfixperms -e restores vulnerable ownership CVE-2026-93646 Editor token accepted by DocBuilder Anonymous: 9.8 Critical Authenticated: 8.8 High ZCS 10.1.21 blocks the public proxy route Product description Zimbra Collaboration Suite is a self-hosted platform for email, calendars, contacts, tasks and file sharing. Its commercial server is sold as Network Edition, with Standard and Professional user licences. Users access their mailboxes through the Classic or Modern web client, and can connect external mail and calendar accounts using settings that Zimbra stores as DataSources. Briefcase is Zimbra's file-storage and sharing feature. In the Network Edition releases examined here, users could open supported Office documents through a bundled OnlyOffice DocumentServer. Zimbra decided who could access the document and issued the editor token; OnlyOffi",
       "iocs": [
@@ -852,7 +1113,7 @@
       "source_name": "SANS ISC",
       "category": "general",
       "published": "2026-12-10T10:35:11Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "",
       "content": "",
       "iocs": [],
@@ -873,7 +1134,7 @@
       "source_name": "Cisco Talos",
       "category": "cisco",
       "published": "2026-12-10T00:22:19Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "Update 12/10/2026: Cisco Talos is tracking the ongoing exploitation. Sections have been added related to observed payloads and associated Indicators of Compromise (IoCs) Cisco Talos is tracking the reported ongoing exploitation of a vulnerability that Microsoft disclosed and patched on Dec. CVE-2026",
       "content": "Update 12/10/2026: Cisco Talos is tracking the ongoing exploitation. Sections have been added related to observed payloads and associated Indicators of Compromise (IoCs) Cisco Talos is tracking the reported ongoing exploitation of a vulnerability that Microsoft disclosed and patched on Dec. 8, 2026. CVE-2026-142748 , dubbed \u201cNemesIIS\u201d is a critical pre-authentication remote code execution (RCE) flaw in ASP.NET on .NET Framework, and CVE-2026-145705 dubbed \u201cIIS2Bleed\", is an unauthenticated information disclosure and denial-of-service flaw in HTTP.sys. However, sensitive information disclosed may be used for unauthorized code execution. Overview Microsoft disclosed these vulnerabilities on Dec. 8, 2026, shortly after publication reports of Proof of Concept (PoC) code had emerged for CVE-2026-142748 (NemesIIS). Reports of active exploitation followed quickly. Users are encouraged to install the available patches immediately to mitigate any ongoing activity. Alternatively, Microsoft has provided some mitigation guidance via Azure WAF for specific environments. Organizations should prioritize internet-facing IIS servers, install applicable updates, and investigate potentially affected systems for signs of compromise. Details of CVE-2026-142748 NemesIIS (CVSS v3.1 score of 9.8) is a critical code-injection vulnerability in ASP.NET\u2019s dynamic compilation pipeline. An unauthenticated attacker can send a crafted HTTP request to an affected application and execute code with the permissions of its web application pool. The flaw affects the platform rather than one specific application; third-party applications and frameworks that use the affected runtime compilation pipeline may also be exposed. .NET Core and .NET 5 or later are not affected. Details of CVE-2026-145705 IIS2Bleed is an out-of-bounds read in HTTP.sys, the Windows driver that handles HTTP traffic. Microsoft rates the vulnerability as an information disclosure flaw with a CVSS v3.1 score of 7.5. Crafted multipart byte-range requests over HTTP/2 or HTTP/3 can cause HTTP.sys to return memory beyond the requested file. A request can also trigger a system crash. Because HTTP.sys is used by more than IIS, other Windows services that serve HTTP/2 or HTTP/3 may also be affected. Impact NemesIIS can give an unauthenticated attacker code execution in the context of the affected application pool. The potential exposure includes ASP.NET-based services and portals such as Exchange, SharePoint, RD Web Access, WSUS, a",
       "iocs": [
@@ -1206,7 +1467,7 @@
       "source_name": "SANS ISC",
       "category": "windows",
       "published": "2026-12-09T18:20:17Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.",
       "content": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.",
       "iocs": [],
@@ -1228,7 +1489,7 @@
       "source_name": "SANS ISC",
       "category": "network",
       "published": "2026-12-09T18:12:08Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)?",
       "content": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)?",
       "iocs": [],
@@ -1281,7 +1542,7 @@
       "source_name": "Palo Alto Unit 42",
       "category": "paloalto",
       "published": "2026-12-09T17:40:58Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "Adversaries use agentic AI to target healthcare at machine speed. Learn how to defend clinical AI, protect patient data and close the defensive window. The post How Agentic AI Is Changing the Healthcare Cyberthreat Landscape appeared first on Unit 42 .",
       "content": "Adversaries use agentic AI to target healthcare at machine speed. Learn how to defend clinical AI, protect patient data and close the defensive window. The post How Agentic AI Is Changing the Healthcare Cyberthreat Landscape appeared first on Unit 42 .",
       "iocs": [],
@@ -1365,7 +1626,7 @@
       "source_name": "Rapid7 Cybersecurity Blog",
       "category": "windows",
       "published": "2026-12-09T10:44:57Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "Overview On December 8, 2026, Microsoft published a security advisory for CVE-2026-142748 , a critical code injection vulnerability affecting ASP.NET on Microsoft .NET Framework. The vulnerability, dubbed NemesIIS, has a CVSSv3.1 score of 9.8 and is classified as improper control of generation of co",
       "content": "Overview On December 8, 2026, Microsoft published a security advisory for CVE-2026-142748 , a critical code injection vulnerability affecting ASP.NET on Microsoft .NET Framework. The vulnerability, dubbed NemesIIS, has a CVSSv3.1 score of 9.8 and is classified as improper control of generation of code ( CWE-94 ). An unauthenticated attacker can send a specially crafted HTTP request to an affected application that uses ASP.NET runtime compilation, and execute code with the permissions of the web application, without user interaction. CVE-2026-142748 was added to CISA KEV on December 9, 2026. The issue is in the ASP.NET runtime compilation pipeline rather than a specific application. Microsoft notes that third-party applications and frameworks that use this pipeline may also be affected. Microsoft's CVE FAQ states that .NET 5+ and .NET Core are not affected. Searchlight Cyber separately identifies ASP.NET Core as outside the vulnerability's scope. Microsoft's December 8 advisory states that exploitation had not been detected at the time of publication, but assesses future exploitation as more likely. On December 9, GreyNoise reported in-the-wild exploitation, while Previdian and watchTowr reported exploitation attempts. Searchlight Cyber released its full technical analysis after GreyNoise's observation and VulnCheck's publication of proof-of-concept (PoC) material . According to Microsoft , specially crafted characters in a request path can escape compiler directives in source generated during ASP.NET dynamic compilation, enabling unauthenticated remote code execution against vulnerable systems. Given the critical severity, unauthenticated network attack vector, public technical details, and reported exploitation, Rapid7 recommends applying Microsoft\u2019s security updates on an emergency basis, outside of normal patch cycles, and investigating affected internet-facing systems for signs of compromise. On December 9, Rapid7 Intelligence\u2019s Christiaan Beek and Douglas McKee went live to discuss the vulnerability, share what they\u2019ve seen in customer environments, and offer actionable next steps. Watch the replay on LinkedIn here . Rapid7 observed exploitation At all impacted customers, Rapid7 observed the execution of enumeration commands to confirmation exploitation: cmd /c whoami&echo RCE:&set /a <8 digits>-1 cmd /c echo NEMESIIS-RCE:<token>-<HOST>$&whoami Rapid7 observed the threat actors target machine keys on the impacted servers to establish persistence after",
       "iocs": [
@@ -1411,7 +1672,7 @@
         },
         {
           "type": "ipv4",
-          "value": "67[.]220[.]7[.]79"
+          "value": "67[.]220[.]72[.]79"
         },
         {
           "type": "ipv4",
@@ -1459,6 +1720,10 @@
         },
         {
           "type": "ipv4",
+          "value": "38[.]91[.]107[.]112"
+        },
+        {
+          "type": "ipv4",
           "value": "91[.]224[.]92[.]155"
         },
         {
@@ -1472,6 +1737,10 @@
         {
           "type": "ipv4",
           "value": "64[.]227[.]29[.]56"
+        },
+        {
+          "type": "ipv4",
+          "value": "67[.]220[.]7[.]79"
         },
         {
           "type": "domain",
@@ -1491,7 +1760,7 @@
       "techniques": [],
       "recommendations": [
         "Assess exposure and patch affected systems: CVE-2026-142748",
-        "Block or hunt the 28 extracted indicator(s) above; machine-readable feeds are in dist/iocs.csv.",
+        "Block or hunt the 30 extracted indicator(s) above; machine-readable feeds are in dist/iocs.csv.",
         "Patch Windows endpoints and servers; prioritise internet-facing and privileged systems.",
         "Collect and review process, network and registry telemetry for the listed indicators.",
         "Restrict inbound RDP/SMB/WinRM from the internet; enforce MFA and least privilege on admin accounts."
@@ -1534,7 +1803,7 @@
       "source_name": "SANS ISC",
       "category": "general",
       "published": "2026-12-09T02:00:02Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "",
       "content": "",
       "iocs": [],
@@ -1635,7 +1904,7 @@
       "source_name": "Rapid7 Cybersecurity Blog",
       "category": "windows",
       "published": "2026-12-08T21:50:16Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "Microsoft is publishing 1,329 own-product vulnerabilities on December 2026 Patch Tuesday, including 811 vulnerabilities in Windows. Nothing published today is known to be exploited, although Microsoft has published two exploited vulnerabilities out of band since last Patch Tuesday. Microsoft is awar",
       "content": "Microsoft is publishing 1,329 own-product vulnerabilities on December 2026 Patch Tuesday, including 811 vulnerabilities in Windows. December has historically been a quieter month where Microsoft often avoided publishing large swathes of updates, but as 2026 draws to a close, that now seems like a quaint tradition from the distant past. Nothing published today is known to be exploited, although Microsoft has published two exploited vulnerabilities out of band since last Patch Tuesday. Microsoft is aware of public disclosure for two other vulnerabilities published today. Exchange OWA: zero-day spoofing By its very nature, Microsoft Exchange must expect to receive input from anyone anywhere on the internet. It\u2019s a tough job at the best of times, and these are perhaps not the best of times. Microsoft typically publishes vulnerabilities for most products on a predictable cadence: the second Tuesday of every month. Sometimes, however, Microsoft publishes an out-of-cycle vulnerability. Exchange admins should be aware of CVE-2026-145693 , a spoofing vulnerability published on December 6, 2026, and marked as already exploited in the wild at that time. An attacker sends a specially crafted email to the Exchange Server, hoping that a user will then view the email using Outlook on the web (commonly also known as OWA). Once the malicious email is viewed, the attacker achieves script execution in the context of the user. The immediate bad news: there\u2019s still no patch, although the relevant Microsoft blog does commit to releasing a security update for Exchange Server Subscription Edition in the future, although without an ETA for the subscription element to deliver on the premise. We can speculate that this is a quirk of timing and that Microsoft simply didn\u2019t have enough time to get a patch in place for today\u2019s Patch Tuesday. Exchange admins wondering what to do about CVE-2026-145693 in the meantime are directed towards a set of emergency mitigation measures , which are incomplete, since Internet Explorer and Edge running in IE mode will cheerfully ignore the mitigatory Content Security Policy (CSP) restrictions. Anyone applying the mitigations should also be aware of various possible side effects around inline image display, calendars, and monitoring. Those who can make use of the cloud-based Exchange Emergency Mitigation service should do so; the secondary fallback for air-gapped environments is the latest edition of the Exchange On-Premises Mitigation Tool. The Micro",
       "iocs": [],
@@ -1663,7 +1932,7 @@
       "source_name": "Cisco Talos",
       "category": "windows",
       "published": "2026-12-08T21:47:53Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as \"critical.\" Microsoft notes that 2 of the vulnerabilities disclosed this month have been exploited in the wild. CVE-2026-145",
       "content": "Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as \"critical.\" Microsoft notes that 2 of the vulnerabilities disclosed this month have been exploited in the wild. CVE-2026-145693 in Microsoft Exchange Server is described by Microsoft as follows: Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network. It has a CVSS base score of 9.3. Microsoft says a security update is forthcoming; its Exchange Team mitigation guidance describes the available interim measures. CVE-2026-139934 is an elevation of privilege vulnerability in Azure API Management. Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network. It has a CVSS base score of 9.8. Out of 108 \"critical\" vulnerabilities, 79 are remote code execution (RCE) vulnerabilities. Microsoft considers exploitation of the following vulnerabilities more likely. CVE-2026-130134 is a remote code execution vulnerability in Microsoft Office Visio. Incorrect type conversion or cast in Microsoft Office Visio allows an unauthorized attacker to execute code over a network. It has a CVSS base score of 9.8. Microsoft identified vulnerabilities in Windows Hyper-V: CVE-2026-116709 , CVE-2026-118284 , CVE-2026-122203 , CVE-2026-122272 , CVE-2026-122200 , CVE-2026-122209 , CVE-2026-128272 , CVE-2026-125611 , CVE-2026-144368 and CVE-2026-144367 . CVE-2026-116709 is a remote code execution vulnerability in Windows Hyper-V. Use after free in Windows Hyper-V allows an authorized attacker to execute code locally. It has a CVSS base score of 7.5. CVE-2026-118284 is a remote code execution vulnerability in Windows Hyper-V. Use after free in Windows Hyper-V allows an authorized attacker to execute code locally. It has a CVSS base score of 7.5. CVE-2026-122203 is a remote code execution vulnerability in Windows Hyper-V. Use after free in Windows Hyper-V allows an authorized attacker to execute code locally. It has a CVSS base score of 7.5. CVE-2026-122272 is a remote code execution vulnerability in Windows Hyper-V. Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Hyper-V allows an authorized attacker to execute code locally. Microsoft lists Use After Free. It has a CVSS base score of ",
       "iocs": [
@@ -1945,7 +2214,7 @@
       "source_name": "Microsoft Security Blog",
       "category": "windows",
       "published": "2026-12-08T19:31:32Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "The campaign uses a fake CAPTCHA to lure users looking for cryptocurrency prices and directs them to paste a PowerShell command into the Windows Run dialog box. The command downloads an installer that places a malicious PDF Viewer extension in browser profiles and launches a script to supply the age",
       "content": "In this article Attack chain overview Mitigation and protection guidance References Learn more Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that installs a malicious browser extension and abuses OpenCode, a legitimate AI coding agent. The campaign uses a fake CAPTCHA to lure users looking for cryptocurrency prices and directs them to paste a PowerShell command into the Windows Run dialog box. The command downloads an installer that places a malicious PDF Viewer extension in browser profiles and launches a script to supply the agent with attacker-controlled instructions. The extension can collect browser cookies, screenshots, and inject attacker-supplied JavaScript into web pages. The AI agent component in the attack operates on the local computer running attacker-controlled prompts on the local device on a periodic basis, giving the attacker the ability to run malicious local device operations. Removing the extension alone does not eliminate its persistence mechanism. Complete removal requires deleting the extension, the AI task runner, and the scheduled task, followed by an assessment of whether browser sessions or credentials were exposed. This blog examines the ClickFix lure, browser implant, and attacker-controlled AI workflow, and provides mitigation guidance, indicators of compromise, detection details, and advanced hunting queries. Attack chain overview The installer deploys two components with different roles: a browser extension with built-in information stealing, and a PowerShell task runner that supplies instructions to OpenCode to also steal local information in a more dynamic free-form format. A shared maintenance task refreshes both. Fake verification: User visits a compromised website, which then serves the user a reCAPTCHA imitation instructing the user to open Run and paste a malicious command copied to the clipboard. Payload delivery: PowerShell downloads and executes a malicious Powershell script (i.ps1), which installs the browser extension and prepares the AI task runner. Browser implants: Headless browser automation and preference modifications load the malicious PDF Viewer extension, enabling browser data collection and the execution of remote commands. AI task runner: The runner configures and launches OpenCode (a legitimate coding harness popularly used), loading its task prompt for the harness from a remote C2, or if connection fails a repository-hosted fallback prompt for the task is",
       "iocs": [
@@ -2168,7 +2437,7 @@
       "source_name": "Palo Alto Unit 42",
       "category": "paloalto",
       "published": "2026-12-07T23:00:42Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "Palo Alto Networks brings two original AI security papers to NeurIPS 2026, introducing new ways to test model alignment and safeguard AI evaluators. The post Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference appeared first on Unit 42 .",
       "content": "Palo Alto Networks brings two original AI security papers to NeurIPS 2026, introducing new ways to test model alignment and safeguard AI evaluators. The post Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference appeared first on Unit 42 .",
       "iocs": [],
@@ -2600,7 +2869,7 @@
       "source_name": "Rapid7 Cybersecurity Blog",
       "category": "cisco",
       "published": "2026-12-04T15:31:28Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "",
       "content": "",
       "iocs": [],
@@ -2689,7 +2958,7 @@
       "source_name": "Palo Alto Unit 42",
       "category": "paloalto",
       "published": "2026-12-03T23:00:13Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "Automated rules re-sending personal email to corporate inboxes can allow phishing messages to bypass secure email gateways.",
       "content": "Automated rules re-sending personal email to corporate inboxes can allow phishing messages to bypass secure email gateways. The post The Risk of Consumer-to-Corporate Re-Sent Emails appeared first on Unit 42 .",
       "iocs": [],
@@ -2961,7 +3230,7 @@
       "source_name": "Cisco Talos",
       "category": "cisco",
       "published": "2026-12-03T19:00:00Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "Things like what kind of guardrails to prioritise, and some easily installable deception tactics that could tip you off to an attacker sooner. The one big thing Talos is disclosing new findings from an exposed UAT-10147 server, revealing the threat actor's extensive use of AI-assisted tools for glob",
       "content": "I\u2019m 41 and my mum still sends me an advent calendar every year. Shame? I have none. Because, and I don\u2019t like to think about this too much, there is a day on the horizon where she won\u2019t send me a calendar anymore. Until then, I will indulge in all the traditions and experiences that shape our relationship until only the memories remain. Plus, I love chocolate. Now have I, in the (very recent) past, opened door 24 on day one? Of course I have. That\u2019s where they keep the Good Chocolate. When you know what you\u2019re looking for, and how delicious it tastes, it\u2019s a lot easier to skip ahead. And, here, we go\u2026 perilous cybersecurity segue ahead\u2026 when you\u2019re looking at increasing your agentic defence capabilities, there\u2019s so much you could do\u2026but where do you start? Where would your team\u2019s time be most wisely spent? How do you get to the Good Chocolate quicker? Luckily, I know a guy. I recently sat down with The Oracle, professionally known as Talos\u2019 Nick Biasini. He acknowledges that agentic use on the defensive side is really, really hard, largely because of the volumetric problem \u2014 you\u2019re having to stop absolutely everyone and everything from getting in. But he has three big, practical recommendations for defenders who are looking to take back the agentic advantage. Things like what kind of guardrails to prioritise, and some easily installable deception tactics that could tip you off to an attacker sooner. And how to make sure that if an agent does something naughty, someone on your team can go back and see what it did. Check out the video here . If you want to eat the Good Chocolate while you watch, you have my full support. The one big thing Talos is disclosing new findings from an exposed UAT-10147 server, revealing the threat actor's extensive use of AI-assisted tools for global cyber attacks. Our researchers analyzed over 6,000 files to reconstruct the group's operations, which included mass scanning more than 650,000 internet-facing systems. The data exposes exactly how UAT-10147 leverages large language models (LLMs) to rapidly iterate exploit scripts and target known n-day vulnerabilities in platforms like WordPress and ArcGIS. Why do I care? This blog explains how adversaries are actually weaponizing AI in the wild. While UAT-10147\u2019s broad \"spray and pray\" scanning yielded limited results, their AI-assisted focus on specific n-day vulnerabilities proved highly effective at establishing access. By using LLMs to rapidly generate custom payloads and process",
       "iocs": [
@@ -3083,7 +3352,7 @@
       "source_name": "Microsoft Security Blog",
       "category": "windows",
       "published": "2026-12-03T17:00:00Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "Supported examples include user-reported phishing, password spray, suspicious PowerShell commands, and suspicious OAuth applications. The Detect emerging threats playbook starts with the Threat Intelligence Agent , which extracts indicators, attacker techniques, and Kusto Query Language (KQL) huntin",
       "content": "In this article Investigate and act on security signals with Microsoft Perception Protect vulnerable systems and local agents with Microsoft Defender Turn device findings into policy with Microsoft Intune Govern agent access and tenant configuration with Microsoft Entra Stay in the Loop Security teams need to turn findings into decisions they can defend: establish what happened across an attack, determine which vulnerabilities require immediate protection, and apply appropriate controls as AI agents interact with devices, data, and tools. Doing that work requires more than visibility. It requires enough context to choose a response and clear authority over what happens next. Many of the capabilities covered in this edition were introduced at Microsoft Ignite , November 17\u201320, 2026. This month\u2019s In the Loop focuses on their practical implications for security, endpoint, and identity teams\u2014from investigating an incident to managing device compliance and maintaining consistent controls across tenants. Here\u2019s what\u2019s new: Investigate and act on security signals with Microsoft Perception Turn more of your alerts into in-depth investigations For supported alert types, the Triage Agent in Microsoft Perception analyzes available signals, proposes a verdict, and provides supporting reasoning for analyst review. Teams can configure it to run automatically for selected alerts or start it manually. Supported examples include user-reported phishing, password spray, suspicious PowerShell commands, and suspicious OAuth applications. Based on Microsoft\u2019s analysis of approximately 8 million alerts across specified Microsoft Defender workloads, approximately 80% of the analyzed alert volume was within Triage Agent coverage. 1 Coverage varies by alert type and customer environment. Teams can configure automatic runs or start one from Defender, then review the reasoning and ask follow-up questions. The supported alert list is being updated in Microsoft Learn . Figure 1: Triage Agent workflow analyzing a successful MFA login alert in Microsoft Defender. But knowing which alerts matter is only the beginning. Analysts can launch the Attack Investigation Agent themselves or configure it to start automatically. Its investigation can span multiple alerts and incidents\u2014not only those handled by triage. The agent analyzes available evidence to help reconstruct potential entry points, attack progression, and affected entities. Its report can bring together a timeline, observed scope an",
       "iocs": [
@@ -3133,7 +3402,7 @@
       "source_name": "Rapid7 Cybersecurity Blog",
       "category": "general",
       "published": "2026-12-03T15:23:40Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "When new vulnerabilities surface faster than teams can assess them, where should you intervene first? Changes in attacker behavior also challenge familiar ways of understanding threats. Before joining Rapid7, he led strategic intelligence research at Trellix/McAfee, and he contributes to the MITRE A",
       "content": "Who is accountable when an AI agent acts on its own? How do you investigate an attack that uses legitimate accounts and shared tools? When new vulnerabilities surface faster than teams can assess them, where should you intervene first? Rapid7\u2019s annual Security Predictions webinar returns on December 10 to take on those questions and set out what they mean for 2027 planning. Our panel brings together expertise in threat intelligence, emerging technology, business strategy, and geopolitical risk, and will discuss the forces influencing cybersecurity. Register for Rapid7\u2019s 2027 Security Predictions webinar. Exploring the pressures shaping cybersecurity in 2027 As organizations explore more autonomous uses of AI, the conversation is widening to include the responsibilities that come with giving technology greater access and authority. Alongside its potential to improve security operations, AI raises questions about how organizations oversee its actions, understand its limits, and manage the consequences when something goes wrong. Its influence on the speed and economics of cybercrime adds another dimension to those decisions. Changes in attacker behavior also challenge familiar ways of understanding threats. Shared tools, legitimate accounts, and overlapping techniques can complicate the picture, particularly when criminal activity, espionage, and geopolitical interests intersect. Meanwhile, faster vulnerability discovery puts further pressure on organizations to understand their environments and decide where intervention will make the greatest difference. These broad themes will frame a discussion grounded in research and experience, with room to examine uncertainty and challenge assumptions. As our recent review of the 2026 predictions shows, looking carefully at the evidence includes recognizing where a convincing argument needs qualification. Bringing research, technology, and business perspectives together Christiaan Beek, Vice President of Rapid7 Intelligence, has more than 20 years of experience across cybersecurity research, intelligence gathering, and data science. He leads Rapid7\u2019s strategic intelligence research, gathering, correlating, and visualizing threat data, developing research techniques, and publishing findings. Before joining Rapid7, he led strategic intelligence research at Trellix/McAfee, and he contributes to the MITRE ATT&CK framework, Rapid7\u2019s AttackerKB, and other open-source frameworks. Rik Ferguson, Vice President of Security Intel",
       "iocs": [],
@@ -3154,7 +3423,7 @@
       "source_name": "Cisco Talos",
       "category": "cisco",
       "published": "2026-12-03T11:00:00Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "The files included target lists, exploit scripts, password dictionaries, execution logs, and web shells. The logs documented extensive scanning, but evidence of successful compromise and persistence was more limited. Talos reconstructed an operation against a Vietnamese government server, tracing th",
       "content": "Cisco Talos analyzed 6,360 files from an exposed UAT-10147 server. The files included target lists, exploit scripts, password dictionaries, execution logs, and web shells. The data included target lists and scanning activity associated with more than 650,000 internet-facing systems worldwide, with much of the activity focused on the Asia-Pacific region. The logs documented extensive scanning, but evidence of successful compromise and persistence was more limited. Talos reconstructed an operation against a Vietnamese government server, tracing the actor\u2019s reconnaissance, credential attacks, and attempts to exploit web applications and ArcGIS services . We used scripts to organize about 15GB of data, then used a forensic workflow in combination with large language models (LLMs) to help correlate the results and allow researchers to check the findings against the original files and logs. We also present a real-world case showing the limits of AI-assisted attacks and how the threat actor used AI to support multi-stage intrusion attempts and large-scale scanning. In August 2026, Cisco Talos reported on UAT-10147 \u2019s use of AI-assisted tools against web servers. This follow-up examines files from the actor\u2019s exposed server to reconstruct how the group selected targets, tested exploits, and changed its approach. The files document successful actions alongside attempts for which we found no confirmed result. The exposed server stored reconnaissance lists, exploit scripts, public proofs-of-concept, password dictionaries, execution logs, packet captures, web shells, and privilege escalation tools. Figure 1. Open directory command-and-control (C2) infrastructure. The extensive historical logs and files allowed us to reconstruct the UAT-10147\u2019s timeline across each phase of its operations. To analyze this large, open directory C2 infrastructure efficiently, we used LLMs to support the forensic process. We assessed the provenance of 6,360 files and identified more than 200 with strong indications of AI-assisted creation; the remaining files displayed mixed, inconclusive, or potentially AI-assisted characteristics. Category Count/Scope Total files 6,360 AI-assessed created files 209 Total network targets 656,857 UAT-10147 h igh - interest targets 20,427 LLMs helped us summarize scripts, link tools to their output logs, and build timelines. Researchers then checked those links against the original evidence. This post focuses on the clearest examples such as large-scale vu",
       "iocs": [
@@ -3256,7 +3525,7 @@
       "source_name": "Microsoft Security Blog",
       "category": "windows",
       "published": "2026-12-03T02:34:26Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "Microsoft identified that threat actors tampered with installers and updaters for these two third-party utilities on the vendor\u2019s official SoftwareOK download and update channel, so users who followed normal, trusted update practices were exposed. Microsoft Defender investigations identified persist",
       "content": "In this article Activity Overview Attack chain overview Technical analysis Mitigation and protection guidance Learn more As of November 9, 2026, Microsoft Threat Intelligence investigated a software supply chain compromise affecting Q-Dir and DesktopOK, applications developed by SoftwareOK. Microsoft identified that threat actors tampered with installers and updaters for these two third-party utilities on the vendor\u2019s official SoftwareOK download and update channel, so users who followed normal, trusted update practices were exposed. The altered files launch the legitimate application as cover while silently installing DeviceSync, a Python-based remote access trojan (RAT). Microsoft Defender investigations identified persistence and recurring command-and-control (C2) communication, with attackers using the Python RAT for system discovery and searches for AI and machine-learning software. On some devices, attackers also deployed a separate native backdoor that maintained its own C2 connections and supported plugin execution, extending the intrusion beyond the Python agent. Organizations should remove affected packages from deployment paths, isolate devices on which the backdoor ran, remove the persistence mechanisms, and investigate the later native payload separately. Closing or replacing the utility does not remove the threat, due to persistence techniques allowing the backdoor to relaunch during Windows sign-in. Effective recovery requires removing the RAT and its startup entry, checking for the second backdoor, and replacing tampered packages in any software distribution system that could reinstall them. Activity Overview How the utilities reach Windows devices SoftwareOK distributes Windows utilities, including Q-Dir, a file manager, and DesktopOK, which saves and restores desktop icon layouts. Users can run the utilities from downloaded installers or portable packages. Organizations also distribute them through package managers and software-deployment systems; existing Q-Dir installations have their own update path. The attack added another execution path to the utility package. The outer installer launched a separate runtime and backdoor while the expected application remained available to the user. The application and installer are distinct files: a publisher signature on an embedded utility does not authenticate the surrounding installer or the components it downloads. Initial access through tampered software packages Microsoft observed execution a",
       "iocs": [
@@ -3592,7 +3861,7 @@
       "source_name": "Palo Alto Unit 42",
       "category": "paloalto",
       "published": "2026-12-02T23:00:38Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "With threat actors already preparing, operationalizing crypto-agility is essential.",
       "content": "Quantum readiness requires moving past single-algorithm encryption. With threat actors already preparing, operationalizing crypto-agility is essential. The post Perspectives on the Cryptographic Threat Horizon appeared first on Unit 42 .",
       "iocs": [],
@@ -3842,7 +4111,7 @@
       "source_name": "Palo Alto Unit 42",
       "category": "paloalto",
       "published": "2026-12-02T15:00:42Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "The post Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems appeared first on Unit 42 .",
       "content": "We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands. The post Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems appeared first on Unit 42 .",
       "iocs": [],
@@ -3867,7 +4136,7 @@
       "source_name": "Rapid7 Cybersecurity Blog",
       "category": "general",
       "published": "2026-12-02T14:31:13Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "Security teams work with a wide range of tools for detection, investigation, vulnerability management and response, and a good share of an analyst\u2019s day is spent moving between consoles and matching alerts to assets by hand, which takes time away from stopping the threat in front of them. In our vie",
       "content": "Lisa Washburn is Senior Director, Product Management at Rapid7. We\u2019re proud to share that Rapid7 has been named a Leader in the inaugural 2026 Gartner\u00ae Magic Quadrant\u2122 for Integrated Security Operations Center Systems . As a Leader, Gartner has recognized Rapid7\u2019s vision and execution in a category they define as \u201ca converged technology approach to performing threat detection, investigation, and response (TDIR) through a suite of integrated technologies from a single vendor.\u201d But to us, the real honor is in supporting our customers and the important day-to-day work that they do. Security teams work with a wide range of tools for detection, investigation, vulnerability management and response, and a good share of an analyst\u2019s day is spent moving between consoles and matching alerts to assets by hand, which takes time away from stopping the threat in front of them. To Rapid7, a truly integrated approach to security operations means detection and response workflows are enriched with attack surface and exposure data \u2014 unifying risk management with threat response in a connected loop that empowers security teams to act faster and with more context. Rapid7 supports security teams by building a platform that is informed by that core tenet of connected defense, as well as the belief that every team needs a tool that will start where they are and grow as they grow, and the conviction that a truly open platform is the most effective way to fight threats. Why exposure context belongs inside the SOC In our ISOC offering , Rapid7 brings together security information and event management (SIEM), security orchestration, automation and response (SOAR), digital forensics and incident response (DFIR), attack surface management, exposure management, and threat intelligence. We built it on the idea that exposure management, and the context it provides, belongs inside the SOC alongside detection and response. In our view, when an alert arrives together with what we know about the asset or identity involved and how exposed it is, analysts can prioritize the work that matters most without consulting separate vulnerability reports and alert queues to piece the picture together. Start with detection. Add exposure context and MDR when you're ready. We believe adopting an integrated SOC should be something a team can approach in stages. That\u2019s why our SIEM solution is available in flexible tiers, while our MDR adds fully managed protection as a layer on top of integrated SecOps capa",
       "iocs": [],
@@ -3888,7 +4157,7 @@
       "source_name": "Rapid7 Cybersecurity Blog",
       "category": "linux",
       "published": "2026-12-02T10:18:44Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "Overview Rapid7 reported more than 80 vulnerabilities during its assessment of Zimbra Collaboration Suite (ZCS). This second blog post covers nine vulnerabilities: three involving calendar forgery, four stored cross-site scripting (XSS) flaws and two affecting mailbox delegation. An attacker does no",
       "content": "Overview Rapid7 reported more than 80 vulnerabilities during its assessment of Zimbra Collaboration Suite (ZCS). We are publishing the research as a four-part blog series because the findings have different patch and disclosure timelines. Part 1 , published in October, examined account compromise, email impersonation and unauthorized mailbox access. This second blog post covers nine vulnerabilities: three involving calendar forgery, four stored cross-site scripting (XSS) flaws and two affecting mailbox delegation. An attacker does not need a Zimbra account to alter another user's calendar or deliver stored XSS to the Classic and Modern web clients. The calendar manipulations happen during email delivery, before the recipient reads the message, while the XSS payloads execute when the recipient selects a message or uses its calendar or sharing controls. The delegation flaws, CVE-2026-50054 and CVE-2026-137843 , can then preserve access to that mailbox after the session ends or its owner changes their password. Several of these findings were demonstrated in our September BruCON presentation, Signed, Sealed, Compromised: Weaponizing Enterprise Mail Infrastructure . Parts 3 and 4 will cover code execution through Zimbra's document services and local privilege escalation to root. The live technical tracker contains the full technical analyses and PoCs, with new entries and updates as further findings and fixes become public. CVE Finding CVSS Fixed release CVE-2026-93627 Meeting cancellation and modification 5.3 Medium No public fix listed CVE-2026-93628 RSVP status forgery 5.3 Medium No public fix listed CVE-2026-93629 Phantom meeting injection 5.3 Medium No public fix listed CVE-2026-93647 COUNTER address stored XSS 9.3 Critical ZCS 10.1.21 CVE-2026-93648 Organizer Scheduler stored XSS 9.3 Critical No public fix listed CVE-2026-93641 Classic forged-share stored XSS 9.3 Critical ZCS 10.1.21 CVE-2026-93642 Modern forged-share stored XSS 9.3 Critical ZCS 10.1.21 CVE-2026-50054 Persistent mailbox delegation through GrantRights 8.1 High ZCS 10.1.20 CVE-2026-137843 Legacy GrantPermission bypass 8.1 High No public fix listed Product description Zimbra Collaboration Suite is a self-hosted platform for email, calendars, contacts, tasks and file sharing. Its commercial server is sold as Network Edition, with Standard and Professional user licences. ZCS provides two webmail clients, Classic and Modern. They share the same mailbox server but have different browser code for",
       "iocs": [
@@ -3977,7 +4246,7 @@
       "source_name": "Palo Alto Unit 42",
       "category": "paloalto",
       "published": "2026-12-01T23:00:43Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "The post Pushing the Boundaries of PPL: EDR Tampering via PPLhost appeared first on Unit 42 .",
       "content": "We made PPLhost as a PoC for BYOVSDLL and Custom Service Routine, allowing bypass of Windows Protected Process Light after admin compromise. The post Pushing the Boundaries of PPL: EDR Tampering via PPLhost appeared first on Unit 42 .",
       "iocs": [],
@@ -4000,7 +4269,7 @@
       "source_name": "Microsoft Security Blog",
       "category": "linux",
       "published": "2026-12-01T22:34:57Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "Endpoint telemetry confirms commands, processes, file operations, database queries, and specific transport events, and while Microsoft assesses that AI capabilities assisted portions of the operation, the evidence does not establish complete autonomy or a continuous end-to-end command-and-control se",
       "content": "In this article Inside the CyberStrikeAI-linked ISP intrusion Enterprise-data access within minutes Similar operating patterns in seven other intrusions Why it matters Mitigation and protection guidance References Learn more Microsoft investigated an intrusion at an internet service provider where rapid, adaptive activity across Linux systems was consistent with AI-assisted orchestration. Microsoft also linked infrastructure used in the operation to an instance of CyberStrikeAI. About seven minutes after the first recovered command, the operation queried subscriber records; within 13 minutes, it uploaded PHP shells to three peer servers, and it later configured an internal relay after direct outbound connections failed. Endpoint telemetry confirms commands, processes, file operations, database queries, and specific transport events, and while Microsoft assesses that AI capabilities assisted portions of the operation, the evidence does not establish complete autonomy or a continuous end-to-end command-and-control session. Beyond the ISP intrusion, Microsoft has observed seven additional intrusions that share a common task-ID naming and shell command patterns along with high-tempo, iterative tradecraft. Microsoft assesses that these intrusions were driven by AI-enabled offensive tooling; however, Microsoft could not link them to a known AI console, and no shared infrastructure has been identified. Microsoft Defender for Endpoint generated relevant alerts during stages of the activity, with detection timing and coverage varying by incident. Organizations should contain suspicious application-origin shell activity promptly, rotate exposed credentials and tokens, and review downstream databases, identity systems, and altered application state. Validated Microsoft Defender XDR detections, indicators, and advanced hunting queries in this post can support investigation and response across the eight intrusions identified. Inside the CyberStrikeAI-linked ISP intrusion In the ISP intrusion, familiar techniques were combined within a short, observed time window. Through a custom PHP application, the operation inspected an initial Linux server, recovered database access material, and began querying subscriber records within minutes of the first command. It then uploaded PHP shells to several peer servers, deployed native executables, and established internal relay paths after direct outbound attempts failed. All of this happened within a few hours, from the first recov",
       "iocs": [
@@ -4088,7 +4357,7 @@
       "source_name": "Palo Alto Unit 42",
       "category": "paloalto",
       "published": "2026-12-01T21:45:59Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment. The post Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions appeared first on Unit 42 .",
       "content": "Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment. The post Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions appeared first on Unit 42 .",
       "iocs": [],
@@ -4382,7 +4651,7 @@
       "source_name": "Microsoft Security Blog",
       "category": "windows",
       "published": "2026-12-01T17:00:00Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "When attackers are using agents to automate execution at unprecedented speed and scale, thereby compressing the time between intrusion and impact, defenders need more than faster versions of traditional, linear security operations center (SOC) workflows. From ransomware to business email compromise",
       "content": "We\u2019re honored that Microsoft has been named a Leader in the inaugural Gartner\u00ae Magic Quadrant\u2122 for Integrated Security Operations Center Systems . We believe this new report reflects an important shift in the market: security operations can no longer be treated as a collection of separate tools and workflows. To defend at AI speed, security operations and protection must work as one system. When attackers are using agents to automate execution at unprecedented speed and scale, thereby compressing the time between intrusion and impact, defenders need more than faster versions of traditional, linear security operations center (SOC) workflows. They need an integrated foundation where signals, context, and actions come together so people and AI agents can see, understand, and act across the environment. Integrated for defense On September 23, 2026, we announced the Integrated Security Operations Center (ISOC) in Microsoft Defender , with the goal of making a strong security foundation more accessible to security teams and simplifying the path to an agentic SOC. Explore integrated security operations in Microsoft Defender ISOC brings together comprehensive security information and event management (SIEM) capabilities and native threat protection across endpoints, identities, email and collaboration, software as a service (SaaS) applications, and cloud workloads. Exposure management, threat intelligence, security data, AI, and response operate from a shared foundation rather than across separate systems. This changes the starting point for security teams. Instead of stitching together tools, rebuilding context, and moving between consoles, practitioners can investigate, hunt, automate, manage cases, understand threats, and take action in one experience. Signals from Microsoft and third-party environments are enriched with threat intelligence and organizational context, helping teams understand not only what happened, but what it means for their environment and what to do next. Turning connected intelligence into continuous protection Integration matters most when it improves protection. ISOC connects detection, investigation, disruption, containment, remediation, and exposure insights in an integrated protection loop. What defenders learn during an investigation can strengthen protection before the next attack, while threat intelligence focuses the system on the threats that matter most. Attack disruption puts this integrated defense into action. By combining si",
       "iocs": [
@@ -4445,7 +4714,7 @@
       "source_name": "Cisco Talos",
       "category": "cisco",
       "published": "2026-12-01T11:00:00Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "AI agents change how vulnerabilities are discovered, validated, and weaponized. Organizations face growing pressure to keep pace as agent capabilities develop and exploitation windows shrink.",
       "content": "Security product testing requirements are changing rapidly. AI agents change how vulnerabilities are discovered, validated, and weaponized. The barrier to entry is being lowered as AI can reduce both the expertise and effort required in the attack process. Organizations face growing pressure to keep pace as agent capabilities develop and exploitation windows shrink. Independent evaluation matters now more than ever. It can assess how well vendor solutions work in representative customer environments, test whether implemented fixes work, and measure how quickly defenses respond to and contain an attack. The accompanying document is a deep dive into existing practices and proposes a future model for continuous independent assurance. It explores how adaptive testing and repeatable evidence can support better security decisions, alongside the research needed to establish what works and what it costs to sustain. Read here",
       "iocs": [],
@@ -4756,7 +5025,7 @@
       "source_name": "Palo Alto Unit 42",
       "category": "paloalto",
       "published": "2026-11-30T22:00:04Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "The post The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting appeared first on Unit 42 .",
       "content": "We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS). The post The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting appeared first on Unit 42 .",
       "iocs": [],
@@ -4806,7 +5075,7 @@
       "source_name": "Rapid7 Cybersecurity Blog",
       "category": "linux",
       "published": "2026-11-30T14:00:00Z",
-      "fetched": "2026-12-11T15:27:02Z",
+      "fetched": "2026-12-12T09:47:49Z",
       "summary": "Overview Earlier this year Rapid7 Intelligence conducted research into N-able N-central and developed an unauthenticated RCE exploitation chain that was disclosed to N-able in late August. The exploit chain consisted of three vulnerabilities that allowed a remote unauthenticated attacker to execute",
       "content": "Overview Earlier this year Rapid7 Intelligence conducted research into N-able N-central and developed an unauthenticated RCE exploitation chain that was disclosed to N-able in late August. The exploit chain consisted of three vulnerabilities that allowed a remote unauthenticated attacker to execute arbitrary code with root privileges on the underlying OS. N-able and Rapid7 disclosed the first two vulnerabilities in the chain, CVE-2026-86206 and CVE-2026-86207 , on September 8, 2026 in conjunction with the availability of vendor supplied updates to remediate the two issues. Today we are disclosing the third vulnerability in the chain, CVE-2026-125958 . CVE ID Description CWE CVSSv4 CVE-2026-125958 Unsigned NSP upgrade packages allow for arbitrary code execution as root CWE-494 7.5 (High) On November 10, 2026, N-able published an advisory for CVE-2026-125958, and as of December 7, 2026, N-central 2026.4 Hotfix 5 (version 2026.4.1.57 ) has been released which remediates CVE-2026-125958. An unauthenticated attacker can chain CVE-2026-86206 and CVE-2026-86207 (Remediated via N-central 2026.3 Hotfix 3) with CVE-2026-125958 to achieve RCE with root privileges on an affected appliance. A proof-of-concept is now available to demonstrate the full chain against a vulnerable 2026.3.1.10 appliance, as shown below in Figure 1. Figure 1: Unauth RCE chaining CVE-2026-86206, CVE-2026-86207, and CVE-2026-125958. Product description N-able N-central is an enterprise-grade Remote Monitoring and Management (RMM) platform designed for Managed Service Providers (MSPs) and IT departments to monitor, manage, and secure complex, large-scale networks from a centralized dashboard. Credit This vulnerability was discovered by Stephen Fewer, Senior Principal Security Researcher at Rapid7 , and is being disclosed in accordance with Rapid7's vulnerability disclosure policy . Technical overview CVE-2026-125958 allows a remote attacker to go from an authenticated N-central administrator user to arbitrary code execution with root privileges on the underlying Operating System by leveraging a package-authenticity weakness in the N-central upgrade worker. An authenticated attacker can upload an .nsp update package (a zstd archive file) through the /dms/rest/nac/version-management/uploadNsp endpoint, and then start processing this update via the /dms/rest/nac/version-management/upgrade endpoint. The script /opt/nable/var/ncsai/scripts/ManageVersionChild.sh is run by N-central during processing o",
       "iocs": [
@@ -4853,155 +5122,6 @@
         "Apply the referenced distribution security updates (or vendor mitigations) after change-control review.",
         "Monitor for unexpected execution from /tmp, /dev/shm and unusual outbound connections from servers.",
         "Keep sudo access minimal; review SSH exposure and key-based authentication."
-      ],
-      "curated": false
-    },
-    {
-      "id": "2c2e2f8ce55d7f6a",
-      "title": "ISC Stormcast For Monday, November 30th, 2026 https://isc.sans.edu/podcastdetail/10196, (Mon, Nov 30th)",
-      "url": "https://isc.sans.edu/diary/rss/33558",
-      "source": "sans_isc",
-      "source_name": "SANS ISC",
-      "category": "general",
-      "published": "2026-11-30T02:00:03Z",
-      "fetched": "2026-12-03T07:53:39Z",
-      "summary": "",
-      "content": "",
-      "iocs": [],
-      "cves": [],
-      "tags": [],
-      "techniques": [],
-      "recommendations": [
-        "Validate the indicators against your own telemetry before blocking or alerting.",
-        "Keep your asset inventory current so exposure to affected products is visible."
-      ],
-      "curated": false
-    },
-    {
-      "id": "81aea015568fb652",
-      "title": "Defending against ARTEX with Microsoft Perception",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
-      "source": "msrc",
-      "source_name": "Microsoft Security Blog",
-      "category": "windows",
-      "published": "2026-11-29T18:15:41Z",
-      "fetched": "2026-12-11T15:27:02Z",
-      "summary": "With ARTEX the attacker moves at machine speed, and having a single action that goes from threat intelligence to detections and fixes, and can rerun on every new report, is hugely valuable. A good threat article tells you what the attacker does. The Threat Intelligence Agent goes first, analyzing th",
-      "content": "In this article Protect against a threat playbook Two articles, one playbook Try it In a matter of weeks, ARTEX went from an open-source GitHub project to a working attack tool. Built for autonomous AI penetration testing, the framework can plan and execute an attack loop with little human intervention: a planner agent chooses the next move, worker agents run tools like nmap, curl and Impacket, and the operation continues at machine speed. That rapid evolution has caught the attention of Microsoft Threat Intelligence. Our October report on Storm-0940 examined the actor\u2019s use of ARTEX, and our in-product Microsoft Defender Threat Intelligence report is tracking its abuse by cybercriminals targeting the financial sector. Microsoft Perception is a multi-agent system that drives security outcomes, and it puts that intelligence to work. Through playbooks, Perception brings agents together to carry out security workflows. With the Protect against a threat playbook, you can pick the Defender article from the drop-down, and four Perception agents work the threat end to end. Threat Intelligence breaks down the article, then Recon checks whether you\u2019re exposed, Detection Authoring builds the detections, and Posture Prioritization ranks what to fix first. With ARTEX the attacker moves at machine speed, and having a single action that goes from threat intelligence to detections and fixes, and can rerun on every new report, is hugely valuable. Microsoft threat intelligence is built in with Perception, but it isn\u2019t the only intelligence you can use. As threats like ARTEX evolve, Perception can also act on third-party sources. For this post, we ran the same playbook against two sources: our in-product Microsoft Defender Activity Profile covering ARTEX abuse targeting the financial sector and a Wiz Research article covering ARTEX activity targeting IT and software vendors. A good threat article tells you what the attacker does. It can\u2019t tell you whether you\u2019re exposed or what to fix first and closing that gap is usually days of analyst work. With only the article as input, we evaluated how far Perception could take the analysis, from understanding the threat to identifying exposure and recommended actions. Everything ran in Microsoft\u2019s internal simulation environment, built to reflect a typical enterprise setup. Because it is simulated, the findings below do not represent a real production deployment. Protect against a threat playbook From Microsoft Perception, we launche",
-      "iocs": [
-        {
-          "type": "url",
-          "value": "hxxps://www[.]wiz[.]io/blog/artex-in-the-wild-storm-0940-expands-targeting-of-it-and-software-vendors"
-        }
-      ],
-      "cves": [],
-      "tags": [
-        "Storm-0940"
-      ],
-      "techniques": [],
-      "recommendations": [
-        "Block or hunt the 1 extracted indicator(s) above; machine-readable feeds are in dist/iocs.csv.",
-        "Patch Windows endpoints and servers; prioritise internet-facing and privileged systems.",
-        "Collect and review process, network and registry telemetry for the listed indicators.",
-        "Restrict inbound RDP/SMB/WinRM from the internet; enforce MFA and least privilege on admin accounts."
-      ],
-      "curated": false
-    },
-    {
-      "id": "c7cbc2a21f73753c",
-      "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
-      "url": "https://isc.sans.edu/diary/rss/33544",
-      "source": "sans_isc",
-      "source_name": "SANS ISC",
-      "category": "general",
-      "published": "2026-11-29T09:24:12Z",
-      "fetched": "2026-12-03T07:53:39Z",
-      "summary": "The \"SANS 2026 Holiday Hack Challenge\u2122: The Pyramid on the Ice\" is now open and can be found here.",
-      "content": "The \"SANS 2026 Holiday Hack Challenge\u2122: The Pyramid on the Ice\" is now open and can be found here.",
-      "iocs": [],
-      "cves": [],
-      "tags": [],
-      "techniques": [],
-      "recommendations": [
-        "Validate the indicators against your own telemetry before blocking or alerting.",
-        "Keep your asset inventory current so exposure to affected products is visible."
-      ],
-      "curated": false
-    },
-    {
-      "id": "420db5dbddf40365",
-      "title": "&#xa;YARA-X 1.24.0 & YARA-X 1.25.0 Release, (Sun, Nov 29th)",
-      "url": "https://isc.sans.edu/diary/rss/33542",
-      "source": "sans_isc",
-      "source_name": "SANS ISC",
-      "category": "general",
-      "published": "2026-11-29T09:23:32Z",
-      "fetched": "2026-12-02T03:08:58Z",
-      "summary": "YARA-X's 1.24.0 release brings 8 improvements and 15 bugfixes.",
-      "content": "YARA-X's 1.24.0 release brings 8 improvements and 15 bugfixes.",
-      "iocs": [],
-      "cves": [],
-      "tags": [],
-      "techniques": [],
-      "recommendations": [
-        "Validate the indicators against your own telemetry before blocking or alerting.",
-        "Keep your asset inventory current so exposure to affected products is visible."
-      ],
-      "curated": false
-    },
-    {
-      "id": "f7561e1d6c4e36d7",
-      "title": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
-      "url": "https://isc.sans.edu/diary/rss/33540",
-      "source": "sans_isc",
-      "source_name": "SANS ISC",
-      "category": "general",
-      "published": "2026-11-29T09:21:14Z",
-      "fetched": "2026-12-02T03:08:58Z",
-      "summary": "Wireshark release 4.6.10 fixes 39 vulnerabilities and 14 bugs.",
-      "content": "Wireshark release 4.6.10 fixes 39 vulnerabilities and 14 bugs.",
-      "iocs": [],
-      "cves": [],
-      "tags": [],
-      "techniques": [],
-      "recommendations": [
-        "Validate the indicators against your own telemetry before blocking or alerting.",
-        "Keep your asset inventory current so exposure to affected products is visible."
-      ],
-      "curated": false
-    },
-    {
-      "id": "b48a0d6824bd0643",
-      "title": "USN-9016-2: Apache HTTP Server regression",
-      "url": "https://ubuntu.com/security/notices/USN-9016-2",
-      "source": "ubuntu",
-      "source_name": "Ubuntu Security Notices",
-      "category": "linux",
-      "published": "2026-11-26T22:34:55Z",
-      "fetched": "2026-11-30T08:45:33Z",
-      "summary": "An attacker could possibly use this issue to cause a denial of service. (CVE-2026-46729) It was discovered that Apache HTTP Server did not correctly handle certain session cookies. A remote attacker could possibly use this issue to leak sensitive information.",
-      "content": "USN-9016-1 fixed vulnerabilities in Apache2. Unfortunately the upstream fix introduced a regression that prevented cookies being set during a redirect under certain circumstances. This update fixes the problem. Original advisory details: Zhang San, Ankit Prateek, Zhen Kong, SeungHyun Cho, Ryoma Nishioka, Keita Sode and Hyojae Lee discovered that Apache HTTP Server did not correctly handle certain memory operations. An attacker could possibly use this issue to cause a denial of service. This issue only affected Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, Ubuntu 24.04 LTS and Ubuntu 26.04 LTS. (CVE-2026-46729) It was discovered that Apache HTTP Server did not correctly handle certain session cookies. A remote attacker could possibly use this issue to leak sensitive information. This issue only affected Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, Ubuntu 24.04 LTS and Ubuntu 26.04 LTS. (CVE-2026-47360) Zhen Kong discovered that Apache HTTP Server did not correctly handle certain forms of authentication. An unauthenticated remote attacker could possibly use this issue to cause a denial of service. This issue only affected Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, Ubuntu 24.04 LTS and Ubuntu 26.04 LTS. (CVE-2026-48005) Bartlomiej Dmitruk and Masumi Tanaka discovered that Apache HTTP Server did not correctly handle certain memory operations. An attacker could possibly use this issue to cause a denial of service or execute arbitrary code. (CVE-2026-56153) Lucian Nitescu discovered that Apache HTTP Server did not correctly handle certain memory operations. An attacker could possibly use this issue to cause a denial of service or execute arbitrary code. This issue only affected Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, Ubuntu 24.04 LTS, Ubuntu 26.04 LTS and Ubuntu 26.10. (CVE-2026-56449) It was discovered that Apache HTTP Server\u2019s mod_rewrite module incorrectly handled memory when performing certain variable lookups. A remote attacker could possibly use this issue to cause a denial of service or execute arbitrary code. This issue only affected Ubuntu 26.10. (CVE-2026-56154) Lucian Nitescu, Simon Kappel, and Gianluca Danesin discovered that Apache HTTP Server\u2019s mod_http2 module incorrectly handled memory when processing certain HTTP/2 connections. A remote attacker could possibly use this issue to cause a denial of service or execute a",
-      "iocs": [],
-      "cves": [
-        "CVE-2026-46729",
-        "CVE-2026-47360",
-        "CVE-2026-48005",
-        "CVE-2026-56153",
-        "CVE-2026-56154",
-        "CVE-2026-56449",
-        "CVE-2026-57941",
-        "CVE-2026-58415",
-        "CVE-2026-59797",
-        "CVE-2026-63045"
-      ],
-      "tags": [],
-      "techniques": [],
-      "recommendations": [
-        "Assess exposure and patch affected systems: CVE-2026-46729, CVE-2026-47360, CVE-2026-48005, CVE-2026-56153, CVE-2026-56154 ...",
-        "Apply the referenced distribution security updates (or vendor mitigations) after change-control review.",
-        "Monitor for unexpected execution from /tmp, /dev/shm and unusual outbound connections from servers.",
-        "Keep sudo access minimal; review SSH exposure and key-based authentication.",
-        "Confirm whether affected packages run on the listed hosts before scheduling the update window."
       ],
       "curated": false
     }
