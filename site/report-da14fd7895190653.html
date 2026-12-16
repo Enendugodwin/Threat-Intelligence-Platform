@@ -304,10 +304,10 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
       <span>THREAT<span class="accent">INTEL</span> // PIPELINE</span>
     </a>
     <span class="header-meta">
-      <span><span class="status-dot" aria-hidden="true"></span>68570 indicators</span>
-      <span>1845 new / 26346 updated last run &middot; 14172 new / 7d</span>
+      <span><span class="status-dot" aria-hidden="true"></span>68084 indicators</span>
+      <span>1392 new / 26724 updated last run &middot; 14620 new / 7d</span>
       <span>11/11 feeds &middot; 4 optional &middot; 20d retention</span>
-      <span>sync 2026-12-15T14:13:12Z</span>
+      <span>sync 2026-12-16T08:44:05Z</span>
     </span>
     <nav aria-label="Sections">
       <a href="index.html">Overview</a>
@@ -340,7 +340,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
   <span class="badge">Microsoft Security Blog</span>
 <span class="badge">2 CVE(s)</span></div>
 <div class="env-banner">
-  <strong>Assessment:</strong> risk <span class="risk risk-high">high</span> &middot; <strong>KEV:</strong> CVE-2026-105519, CVE-2026-142748 &middot; 7 indicator(s)</div>
+  <strong>Assessment:</strong> risk <span class="risk risk-high">high</span> &middot; <strong>KEV:</strong> CVE-2026-105519, CVE-2026-142748 &middot; 18 indicator(s)</div>
 
 <section>
   <h2><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="3.5" cy="6" r="1"/><circle cx="3.5" cy="12" r="1"/><circle cx="3.5" cy="18" r="1"/></svg>Details</h2>
@@ -359,25 +359,36 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
 
 <section>
   <h2><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg>Excerpt</h2>
-  <p class="detail-text">In this article Immediate actions Observed activity Protection and Mitigation Guidance Scale protection against AI-powered attacks with agentic security References Microsoft is tracking active exploitation of CVE-2026-142748, a critical vulnerability affecting ASP.NET on Microsoft .NET Framework, and CVE-2026-105519, a separate critical vulnerability affecting Internet Information Services (IIS). CVE-2026-142748 , tracked as NemesIIS, is a remote code execution (RCE) vulnerability in the ASP.NET runtime compilation pipeline of .NET Framework. Microsoft released the patch for the vulnerability in its December 8, 2026 security updates. CVE-2026-105519 is a vulnerability in Internet Information Service (IIS) that can allow an unauthenticated attacker to bypass application access restrictions and, in some configurations, achieve RCE. Microsoft released the patch in an out-of-band (OOB) update on December 10, 2026. Microsoft Threat Intelligence analysts directly observed the use of ARTEX , an agentic offensive framework (AOF), in many of the attacks exploiting CVE-2026-142748, alongside other unidentified frameworks. AOFs combine vulnerability scanning, exploitation, and post-breach activity into fast, repeatable workflows that can adapt when initial attempts fail. Given the growing use of AOFs and their capacity to conduct mass exploitation quickly, we assess that threat actors are highly likely to use AOFs to similarly accelerate exploitation of CVE-2026-105519. In this report, we provide immediate steps to reduce exposure and investigate exploitation. Microsoft Perception, our multi-agent security system, coordinates specialized security agents through ready-to-use playbooks to help defenders assess and reduce exposure to ARTEX-driven attacks, accelerate investigation and response, and prioritize remediation while keeping humans in control. Microsoft Defender Antivirus detects known exploitation paths and, in supported configurations, provides blocking capabilities against both vulnerabilities. Microsoft Defender for Endpoint provides behavioral detection for webshell and post-exploitation activity, and Microsoft Defender Vulnerability Management identifies devices missing either update. Detection coverage does not replace patching. Immediate actions Patch both CVEs. Install the December 10 OOB Windows update for CVE-2026-105519 and the December 8 .NET Framework update for CVE-2026-142748. If the December 8 Windows update has not already been installed, the </p>
+  <p class="detail-text">In this article Immediate actions Observed activity Protection and Mitigation Guidance Scale protection against AI-powered attacks with agentic security References December 15, 2026, update: Microsoft threat intelligence has observed a self-propagating worm exploiting NemesIIS (CVE-2026-142748) to target vulnerable, internet-facing IIS servers running ASP.NET on .NET Framework. After successfully exploiting a server, the worm establishes persistence, scans for additional vulnerable IIS servers, and attempts to exploit them to continue the propagation cycle. The newly observed activity expands the threat posed by NemesIIS by enabling automated propagation from compromised servers. The campaign uses a loader to install the worm and establish persistence, while the worm identifies additional targets, exploits vulnerable servers, and deploys the malicious payload to continue spreading. We are updating this blog to provide details on this self-propagating activity, along with new Microsoft Defender detections, indicators of compromise, advanced hunting guidance, and updated recommendations to help organizations identify, contain, and remediate affected systems. Microsoft is tracking active exploitation of CVE-2026-142748, a critical vulnerability affecting ASP.NET on Microsoft .NET Framework, and CVE-2026-105519, a separate critical vulnerability affecting Internet Information Services (IIS). CVE-2026-142748 , tracked as NemesIIS, is a remote code execution (RCE) vulnerability in the ASP.NET runtime compilation pipeline of .NET Framework. Microsoft released the patch for the vulnerability in its December 8, 2026 security updates. CVE-2026-105519 is a vulnerability in Internet Information Service (IIS) that can allow an unauthenticated attacker to bypass application access restrictions and, in some configurations, achieve RCE. Microsoft released the patch in an out-of-band (OOB) update on December 10, 2026. Microsoft Threat Intelligence analysts directly observed the use of ARTEX , an agentic offensive framework (AOF), in many of the attacks exploiting CVE-2026-142748, alongside other unidentified frameworks. AOFs combine vulnerability scanning, exploitation, and post-breach activity into fast, repeatable workflows that can adapt when initial attempts fail. Given the growing use of AOFs and their capacity to conduct mass exploitation quickly, we assess that threat actors are highly likely to use AOFs to similarly accelerate exploitation of CVE-2026-105519. In th</p>
   <p class="muted">Excerpted from <a href="https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/" rel="noopener">Microsoft Security Blog</a>; follow the source for full context.</p>
 </section>
 
 <section id="iocs">
-  <h2><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l9.5 16.5H2.5z"/><path d="M12 10v5"/><path d="M12 18h.01"/></svg>Indicators (7)</h2>
+  <h2><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l9.5 16.5H2.5z"/><path d="M12 10v5"/><path d="M12 18h.01"/></svg>Indicators (18)</h2>
   <div class="table-wrap">
     <table>
       <thead>
         <tr><th scope="col">Type</th><th scope="col">Indicator (defanged &mdash; click to look up)</th></tr>
       </thead>
       <tbody>
+        <tr><td>sha256</td><td><a href="https://www.virustotal.com/gui/file/3915ffe2f8f9bf922b3c2932bc36567d3502eb3d4ea39c6227ebb178715e5647" target="_blank" rel="noopener"><code>3915ffe2f8f9bf922b3c2932bc36567d3502eb3d4ea39c6227ebb178715e5647</code></a></td></tr>
+        <tr><td>sha256</td><td><a href="https://www.virustotal.com/gui/file/9a58148e4e1c76300bfb963558d0c8a66bee0a7f8a724ec91b6b3b05c0081b83" target="_blank" rel="noopener"><code>9a58148e4e1c76300bfb963558d0c8a66bee0a7f8a724ec91b6b3b05c0081b83</code></a></td></tr>
+        <tr><td>sha256</td><td><a href="https://www.virustotal.com/gui/file/02c28d2dc4913434607a15947b93dc7c6185f7009f190bac8fc648e2d681fd41" target="_blank" rel="noopener"><code>02c28d2dc4913434607a15947b93dc7c6185f7009f190bac8fc648e2d681fd41</code></a></td></tr>
+        <tr><td>sha256</td><td><a href="https://www.virustotal.com/gui/file/31ded54b265bfca16fcf092de87066e39c57c492a80ad967b5d4cc21998c7ac3" target="_blank" rel="noopener"><code>31ded54b265bfca16fcf092de87066e39c57c492a80ad967b5d4cc21998c7ac3</code></a></td></tr>
         <tr><td>url</td><td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fasp.net" target="_blank" rel="noopener"><code>hxxps://asp[.]net</code></a></td></tr>
         <tr><td>url</td><td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Faka.ms%2Fthreatintelblog" target="_blank" rel="noopener"><code>hxxps://aka[.]ms/threatintelblog</code></a></td></tr>
         <tr><td>url</td><td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fbsky.app%2Fprofile%2Fthreatintel.microsoft.com" target="_blank" rel="noopener"><code>hxxps://bsky[.]app/profile/threatintel[.]microsoft[.]com</code></a></td></tr>
         <tr><td>url</td><td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fthecyberwire.com%2Fpodcasts%2Fmicrosoft-threat-intelligence" target="_blank" rel="noopener"><code>hxxps://thecyberwire[.]com/podcasts/microsoft-threat-intelligence</code></a></td></tr>
         <tr><td>url</td><td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fmicrosoft.github.io%2Fzerotrustassessment%2F" target="_blank" rel="noopener"><code>hxxps://microsoft[.]github[.]io/zerotrustassessment/</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/103.169.206.73" target="_blank" rel="noopener"><code>103[.]169[.]206[.]73</code></a></td></tr>
+        <tr><td>ipv4</td><td><a href="https://www.virustotal.com/gui/ip-address/177.104.169.18" target="_blank" rel="noopener"><code>177[.]104[.]169[.]18</code></a></td></tr>
         <tr><td>domain</td><td><a href="https://www.virustotal.com/gui/domain/asp.net" target="_blank" rel="noopener"><code>asp[.]net</code></a></td></tr>
+        <tr><td>domain</td><td><a href="https://www.virustotal.com/gui/domain/x.trustx.cc" target="_blank" rel="noopener"><code>x[.]trustx[.]cc</code></a></td></tr>
         <tr><td>domain</td><td><a href="https://www.virustotal.com/gui/domain/switch.system.io" target="_blank" rel="noopener"><code>switch[.]system[.]io</code></a></td></tr>
+        <tr><td>domain</td><td><a href="https://www.virustotal.com/gui/domain/i.jiancai008.com" target="_blank" rel="noopener"><code>i[.]jiancai008[.]com</code></a></td></tr>
+        <tr><td>domain</td><td><a href="https://www.virustotal.com/gui/domain/i.zhzy999.net" target="_blank" rel="noopener"><code>i[.]zhzy999[.]net</code></a></td></tr>
+        <tr><td>domain</td><td><a href="https://www.virustotal.com/gui/domain/i.vietnam852.com" target="_blank" rel="noopener"><code>i[.]vietnam852[.]com</code></a></td></tr>
+        <tr><td>domain</td><td><a href="https://www.virustotal.com/gui/domain/site.jiancai008.com" target="_blank" rel="noopener"><code>site[.]jiancai008[.]com</code></a></td></tr>
       </tbody>
     </table>
   </div>
@@ -394,13 +405,13 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
 <section id="recommendations">
   <h2><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3"/></svg>Recommendations</h2>
   <ol class="rec-list">
-<li>Assess exposure and patch affected systems: CVE-2026-105519, CVE-2026-142748</li><li>Block or hunt the 7 extracted indicator(s) above; machine-readable feeds are in dist/iocs.csv.</li><li>Patch Windows endpoints and servers; prioritise internet-facing and privileged systems.</li><li>Collect and review process, network and registry telemetry for the listed indicators.</li><li>Restrict inbound RDP/SMB/WinRM from the internet; enforce MFA and least privilege on admin accounts.</li>  </ol>
+<li>Assess exposure and patch affected systems: CVE-2026-105519, CVE-2026-142748</li><li>Block or hunt the 18 extracted indicator(s) above; machine-readable feeds are in dist/iocs.csv.</li><li>Patch Windows endpoints and servers; prioritise internet-facing and privileged systems.</li><li>Collect and review process, network and registry telemetry for the listed indicators.</li><li>Restrict inbound RDP/SMB/WinRM from the internet; enforce MFA and least privilege on admin accounts.</li>  </ol>
   <p class="muted">Baseline guidance from <code>intel/recommendations.yaml</code> plus automatic rules; curated notes can be added per report ID.</p>
 </section>
 </main>
 <footer>
   <p>Active sources: Feodo Tracker &middot; OpenPhish &middot; CIRCL MISP &middot; Tor Project &middot; blocklist.de &middot; Binary Defense &middot; GreenSnow &middot; Phishing Army &middot; ET Compromised Hosts &middot; URLhaus mirror &middot; TweetFeed &middot; Optional (no key): URLhaus, ThreatFox, MalwareBazaar, AlienVault OTX</p>
-  <p>Retention: indicators not re-seen for 20 days are purged on every sync (1774 in the last run) &middot; Vulnerability data: CISA KEV + FIRST EPSS &middot; Indicators are defanged; lookups open third-party services (VirusTotal/NVD) &middot; Generated by <a href="https://github.com/Enendugodwin/Threat-Intelligence-Platform" rel="noopener">threat-intel-pipeline</a> at <span class="mono">2026-12-15T14:13:12Z UTC</span></p>
+  <p>Retention: indicators not re-seen for 20 days are purged on every sync (1878 in the last run) &middot; Vulnerability data: CISA KEV + FIRST EPSS &middot; Indicators are defanged; lookups open third-party services (VirusTotal/NVD) &middot; Generated by <a href="https://github.com/Enendugodwin/Threat-Intelligence-Platform" rel="noopener">threat-intel-pipeline</a> at <span class="mono">2026-12-16T08:44:05Z UTC</span></p>
 </footer>
 <script>
 (function () {
