@@ -1,11 +1,11 @@
 # Threat Intel Pulse — 2026-12-17
 
-**Window:** last 7 days · **Generated:** 2026-12-17T06:13:33Z UTC
+**Window:** last 7 days · **Generated:** 2026-12-17T13:31:52Z UTC
 
 | Metric | Value |
 | --- | --- |
-| Indicators tracked | 69071 |
-| New in window | 13706 |
+| Indicators tracked | 68946 |
+| New in window | 14443 |
 | Malware families (annotated) | 20 |
 | ATT&CK techniques (heuristic) | 23 |
 
@@ -16,36 +16,36 @@
 | feodo | 5 | ok |
 | openphish | 300 | ok |
 | circl | 314 | ok |
-| tor | 10727 | ok |
+| tor | 10726 | ok |
 | blocklist_de | 3000 | ok |
 | binarydefense | 1510 | ok |
 | greensnow | 2000 | ok |
 | phishing_army | 3000 | ok |
 | et_compromised | 1000 | ok |
 | urlhaus_filter | 5000 | ok |
-| tweetfeed | 2149 | ok |
+| tweetfeed | 2266 | ok |
 
 ## Indicators by type
 
 | Type | Total | New |
 | --- | --- | --- |
-| ipv4 | 45208 | 8420 |
-| url | 11888 | 3629 |
-| domain | 7060 | 1114 |
-| ipv6 | 3819 | 225 |
-| sha256 | 905 | 241 |
-| md5 | 191 | 77 |
+| ipv4 | 45061 | 8739 |
+| url | 11936 | 3973 |
+| domain | 7011 | 1160 |
+| ipv6 | 3820 | 231 |
+| sha256 | 919 | 255 |
+| md5 | 199 | 85 |
 
 ## Tor relay / exit nodes
 
 | Metric | Value |
 | --- | --- |
-| Nodes tracked | 13538 |
+| Nodes tracked | 13540 |
 | Exit nodes | 2782 |
-| Other relays | 10756 |
-| New in window | 1178 |
+| Other relays | 10758 |
+| New in window | 1208 |
 
-Sample (20 of 13538, source: Tor Project Onionoo):
+Sample (20 of 13540, source: Tor Project Onionoo):
 - `1[.]161[.]139[.]48`
 - `1[.]248[.]96[.]163`
 - `1[.]34[.]44[.]234`
@@ -72,16 +72,16 @@ Full list: `dist/tor/tor_nodes.txt` (in the `threat-intel-output` workflow artif
 
 | Family | Indicators | New | ATT&CK (heuristic) |
 | --- | --- | --- | --- |
-| ClickFix | 131 | 10 | — |
-| Magecart | 80 | 4 | — |
-| ValleyRAT | 75 | 63 | — |
+| ClickFix | 133 | 12 | — |
+| Magecart | 86 | 10 | — |
+| ValleyRAT | 76 | 64 | — |
 | Kimsuky | 59 | 12 | — |
 | cryptoscam | 44 | 2 | — |
 | Vidar | 37 | 0 | T1555, T1071.001, T1567 |
 | Formbook | 16 | 0 | T1566.001, T1056.001, T1555, T1071.001, T1567 |
 | AsyncRAT | 15 | 15 | T1566.001, T1547.001, T1056.001, T1113, T1071.001 |
 | AiTM | 13 | 0 | — |
-| DPRK | 8 | 8 | — |
+| DPRK | 9 | 9 | — |
 | Mirai | 6 | 0 | T1498, T1071.001 |
 | infostealer | 5 | 0 | — |
 | GuLoader | 4 | 0 | T1027, T1059.005, T1055, T1105 |
@@ -97,18 +97,18 @@ Full list: `dist/tor/tor_nodes.txt` (in the `threat-intel-output` workflow artif
 
 | Technique | Name | Tactics | Indicators |
 | --- | --- | --- | --- |
-| T1566 | Phishing | initial-access | 14917 |
-| T1566.002 | Spearphishing Link | initial-access | 14917 |
-| T1071.001 | Web Protocols | command-and-control | 53189 |
-| T1573 | Encrypted Channel | command-and-control | 6016 |
+| T1566 | Phishing | initial-access | 14873 |
+| T1566.002 | Spearphishing Link | initial-access | 14873 |
+| T1071.001 | Web Protocols | command-and-control | 53086 |
+| T1573 | Encrypted Channel | command-and-control | 6012 |
 | T1056.001 | Keylogging | collection, credential-access | 128 |
 | T1555 | Credentials from Password Stores | credential-access | 124 |
 | T1567 | Exfiltration Over Web Service | exfiltration | 124 |
 | T1552.001 | Credentials In Files | credential-access | 105 |
 | T1566.001 | Spearphishing Attachment | initial-access | 38 |
-| T1486 | Data Encrypted for Impact | impact | 29 |
-| T1490 | Inhibit System Recovery | impact | 29 |
-| T1562.001 | Disable or Modify Tools | defense-evasion | 29 |
+| T1486 | Data Encrypted for Impact | impact | 31 |
+| T1490 | Inhibit System Recovery | impact | 31 |
+| T1562.001 | Disable or Modify Tools | defense-evasion | 31 |
 | T1547.001 | Registry Run Keys / Startup Folder | persistence, privilege-escalation | 17 |
 | T1055 | Process Injection | defense-evasion, privilege-escalation | 16 |
 | T1113 | Screen Capture | collection | 16 |
