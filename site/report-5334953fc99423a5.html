@@ -304,10 +304,10 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
       <span>THREAT<span class="accent">INTEL</span> // PIPELINE</span>
     </a>
     <span class="header-meta">
-      <span><span class="status-dot" aria-hidden="true"></span>68946 indicators</span>
-      <span>737 new / 27831 updated last run &middot; 14443 new / 7d</span>
+      <span><span class="status-dot" aria-hidden="true"></span>68419 indicators</span>
+      <span>408 new / 28153 updated last run &middot; 14851 new / 7d</span>
       <span>11/11 feeds &middot; 4 optional &middot; 20d retention</span>
-      <span>sync 2026-12-17T13:31:57Z</span>
+      <span>sync 2026-12-17T22:17:59Z</span>
     </span>
     <nav aria-label="Sections">
       <a href="index.html">Overview</a>
@@ -340,7 +340,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
   <span class="badge">Rapid7 Cybersecurity Blog</span>
 <span class="badge">4 CVE(s)</span></div>
 <div class="env-banner">
-  <strong>Assessment:</strong> risk <span class="risk risk-medium">medium</span> &middot; 4 CVE(s), none in KEV &middot; 7 indicator(s)</div>
+  <strong>Assessment:</strong> risk <span class="risk risk-medium">medium</span> &middot; 4 CVE(s), none in KEV &middot; 8 indicator(s)</div>
 
 <section>
   <h2><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="3.5" cy="6" r="1"/><circle cx="3.5" cy="12" r="1"/><circle cx="3.5" cy="18" r="1"/></svg>Details</h2>
@@ -359,12 +359,12 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
 
 <section>
   <h2><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg>Excerpt</h2>
-  <p class="detail-text">Overview Rapid7 reported more than 80 vulnerabilities during its assessment of Zimbra Collaboration Suite (ZCS). Today we are publishing Part 3 of our four-part blog series about the findings. Part 1 covered account compromise, email impersonation and unauthorized mailbox access. Part 2 covered calendar forgery, stored cross-site scripting (XSS) and persistent mailbox delegation. This third part examines four vulnerabilities in Zimbra&#39;s external-account and document-editing services. These flaws allow server-side request forgery (SSRF), arbitrary file writes and two independent routes to command execution as the zimbra operating-system account. An existing public Office document can expose the document-service flaws without a Zimbra account. An ordinary mailbox account provides a second route, while stored XSS can reach the same operations through a recipient&#39;s signed-in browser. Selected document-service findings and attack chains appeared in our September BruCON presentation, Signed, Sealed, Compromised: Weaponizing Enterprise Mail Infrastructure . Part 4 of this blog series, scheduled for December 17, will cover local privilege escalation from zimbra to root . The live technical tracker contains the complete analyses, PoCs and attack chains. CVE Finding Rapid7 CVSS Patch status CVE-2026-93632 DataSource connection-test SSRF 5.0 Medium No public fix through 10.1.22 CVE-2026-93644 Response-readable OnlyOffice SSRF 5.3 Medium No public fix through 10.1.22 CVE-2026-93643 OnlyOffice arbitrary write and RCE Anonymous: 9.8 Critical Authenticated: 8.8 High 10.1.21 blocks the demonstrated library write; administrator-run zmfixperms -e restores vulnerable ownership CVE-2026-93646 Editor token accepted by DocBuilder Anonymous: 9.8 Critical Authenticated: 8.8 High ZCS 10.1.21 blocks the public proxy route Product description Zimbra Collaboration Suite is a self-hosted platform for email, calendars, contacts, tasks and file sharing. Its commercial server is sold as Network Edition, with Standard and Professional user licences. Users access their mailboxes through the Classic or Modern web client, and can connect external mail and calendar accounts using settings that Zimbra stores as DataSources. Briefcase is Zimbra&#39;s file-storage and sharing feature. In the Network Edition releases examined here, users could open supported Office documents through a bundled OnlyOffice DocumentServer. Zimbra decided who could access the document and issued the editor token; OnlyOffi</p>
+  <p class="detail-text">Overview Rapid7 reported more than 80 vulnerabilities during its assessment of Zimbra Collaboration Suite (ZCS). Today we are publishing Part 3 of our four-part blog series about the findings. Part 1 covered account compromise, email impersonation and unauthorized mailbox access. Part 2 covered calendar forgery, stored cross-site scripting (XSS) and persistent mailbox delegation. This third part examines four vulnerabilities in Zimbra&#39;s external-account and document-editing services. These flaws allow server-side request forgery (SSRF), arbitrary file writes and two independent routes to command execution as the zimbra operating-system account. An existing public Office document can expose the document-service flaws without a Zimbra account. An ordinary mailbox account provides a second route, while stored XSS can reach the same operations through a recipient&#39;s signed-in browser. Selected document-service findings and attack chains appeared in our September BruCON presentation, Signed, Sealed, Compromised: Weaponizing Enterprise Mail Infrastructure . Part 4 covers local privilege escalation from zimbra to root . The live technical tracker contains the complete analyses, PoCs and attack chains. CVE Finding Rapid7 CVSS Patch status CVE-2026-93632 DataSource connection-test SSRF 5.0 Medium No public fix as of 10.1.23 CVE-2026-93644 Response-readable OnlyOffice SSRF 5.3 Medium No public fix as of 10.1.23 CVE-2026-93643 OnlyOffice arbitrary write and RCE Anonymous: 9.8 Critical Authenticated: 8.8 High ZCS 10.1.21 blocks the demonstrated library write; administrator-run zmfixperms -e restores vulnerable ownership CVE-2026-93646 Editor token accepted by DocBuilder Anonymous: 9.8 Critical Authenticated: 8.8 High ZCS 10.1.21 blocks the public proxy route Product description Zimbra Collaboration Suite is a self-hosted platform for email, calendars, contacts, tasks and file sharing. Its commercial server is sold as Network Edition, with Standard and Professional user licences. Users access their mailboxes through the Classic or Modern web client, and can connect external mail and calendar accounts using settings that Zimbra stores as DataSources. Briefcase is Zimbra&#39;s file-storage and sharing feature. In the Network Edition releases examined here, users could open supported Office documents through a bundled OnlyOffice DocumentServer. Zimbra decided who could access the document and issued the editor token; OnlyOffice handled conversion and editing. Testing setup We </p>
   <p class="muted">Excerpted from <a href="https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3" rel="noopener">Rapid7 Cybersecurity Blog</a>; follow the source for full context.</p>
 </section>
 
 <section id="iocs">
-  <h2><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l9.5 16.5H2.5z"/><path d="M12 10v5"/><path d="M12 18h.01"/></svg>Indicators (7)</h2>
+  <h2><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l9.5 16.5H2.5z"/><path d="M12 10v5"/><path d="M12 18h.01"/></svg>Indicators (8)</h2>
   <div class="table-wrap">
     <table>
       <thead>
@@ -374,9 +374,10 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
         <tr><td>url</td><td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fmail.example.com" target="_blank" rel="noopener"><code>hxxps://mail[.]example[.]com</code></a></td></tr>
         <tr><td>url</td><td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fyoutu.be%2FNkM4UT2z0wc" target="_blank" rel="noopener"><code>hxxps://youtu[.]be/NkM4UT2z0wc</code></a></td></tr>
         <tr><td>url</td><td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.zimbra.com%2F" target="_blank" rel="noopener"><code>hxxps://www[.]zimbra[.]com/</code></a></td></tr>
-        <tr><td>url</td><td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fwiki.zimbra.com%2Fwiki%2FZimbra_Releases%2F10.1.22" target="_blank" rel="noopener"><code>hxxps://wiki[.]zimbra[.]com/wiki/Zimbra_Releases/10[.]1[.]22</code></a></td></tr>
+        <tr><td>url</td><td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fwiki.zimbra.com%2Fwiki%2FZimbra_Releases%2F10.1.23" target="_blank" rel="noopener"><code>hxxps://wiki[.]zimbra[.]com/wiki/Zimbra_Releases/10[.]1[.]23</code></a></td></tr>
         <tr><td>url</td><td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fwiki.zimbra.com%2Fwiki%2FZimbra_Security_Advisories" target="_blank" rel="noopener"><code>hxxps://wiki[.]zimbra[.]com/wiki/Zimbra_Security_Advisories</code></a></td></tr>
         <tr><td>url</td><td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fwiki.zimbra.com%2Fwiki%2FZimbra_Releases%2F10.1.21" target="_blank" rel="noopener"><code>hxxps://wiki[.]zimbra[.]com/wiki/Zimbra_Releases/10[.]1[.]21</code></a></td></tr>
+        <tr><td>url</td><td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fwiki.zimbra.com%2Fwiki%2FZimbra_Releases%2F10.1.22" target="_blank" rel="noopener"><code>hxxps://wiki[.]zimbra[.]com/wiki/Zimbra_Releases/10[.]1[.]22</code></a></td></tr>
         <tr><td>domain</td><td><a href="https://www.virustotal.com/gui/domain/mail.example.com" target="_blank" rel="noopener"><code>mail[.]example[.]com</code></a></td></tr>
       </tbody>
     </table>
@@ -394,13 +395,13 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
 <section id="recommendations">
   <h2><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3"/></svg>Recommendations</h2>
   <ol class="rec-list">
-<li>Assess exposure and patch affected systems: CVE-2026-93632, CVE-2026-93643, CVE-2026-93644, CVE-2026-93646</li><li>Block or hunt the 7 extracted indicator(s) above; machine-readable feeds are in dist/iocs.csv.</li>  </ol>
+<li>Assess exposure and patch affected systems: CVE-2026-93632, CVE-2026-93643, CVE-2026-93644, CVE-2026-93646</li><li>Block or hunt the 8 extracted indicator(s) above; machine-readable feeds are in dist/iocs.csv.</li>  </ol>
   <p class="muted">Baseline guidance from <code>intel/recommendations.yaml</code> plus automatic rules; curated notes can be added per report ID.</p>
 </section>
 </main>
 <footer>
   <p>Active sources: Feodo Tracker &middot; OpenPhish &middot; CIRCL MISP &middot; Tor Project &middot; blocklist.de &middot; Binary Defense &middot; GreenSnow &middot; Phishing Army &middot; ET Compromised Hosts &middot; URLhaus mirror &middot; TweetFeed &middot; Optional (no key): URLhaus, ThreatFox, MalwareBazaar, AlienVault OTX</p>
-  <p>Retention: indicators not re-seen for 20 days are purged on every sync (862 in the last run) &middot; Vulnerability data: CISA KEV + FIRST EPSS &middot; Indicators are defanged; lookups open third-party services (VirusTotal/NVD) &middot; Generated by <a href="https://github.com/Enendugodwin/Threat-Intelligence-Platform" rel="noopener">threat-intel-pipeline</a> at <span class="mono">2026-12-17T13:31:57Z UTC</span></p>
+  <p>Retention: indicators not re-seen for 20 days are purged on every sync (935 in the last run) &middot; Vulnerability data: CISA KEV + FIRST EPSS &middot; Indicators are defanged; lookups open third-party services (VirusTotal/NVD) &middot; Generated by <a href="https://github.com/Enendugodwin/Threat-Intelligence-Platform" rel="noopener">threat-intel-pipeline</a> at <span class="mono">2026-12-17T22:17:59Z UTC</span></p>
 </footer>
 <script>
 (function () {

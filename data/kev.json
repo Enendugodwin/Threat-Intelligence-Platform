@@ -1,8 +1,47 @@
 {
-  "generated_at": "2026-12-17T13:31:50Z",
-  "catalog_version": "2026.12.16",
-  "catalog_count": 1850,
+  "generated_at": "2026-12-17T22:17:54Z",
+  "catalog_version": "2026.12.17",
+  "catalog_count": 1853,
   "entries": [
+    {
+      "cve": "CVE-2026-151754",
+      "vendor": "Barracuda Networks",
+      "product": "Email Security Gateway (ESG)",
+      "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "ransomware": false,
+      "description": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the app",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
+      "epss": 0.01145,
+      "epss_percentile": 0.68357
+    },
+    {
+      "cve": "CVE-2026-154269",
+      "vendor": "Drupal",
+      "product": "Core",
+      "name": "Drupal Core Missing Authorization Vulnerability",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "ransomware": false,
+      "description": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that shou",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
+      "epss": null,
+      "epss_percentile": null
+    },
+    {
+      "cve": "CVE-2026-133146",
+      "vendor": "Ping Identity",
+      "product": "PingAM",
+      "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "ransomware": false,
+      "description": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when ",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
+      "epss": null,
+      "epss_percentile": null
+    },
     {
       "cve": "CVE-2022-32793",
       "vendor": "Apple",
@@ -273,8 +312,8 @@
       "ransomware": false,
       "description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
-      "epss": null,
-      "epss_percentile": null
+      "epss": 0.09441,
+      "epss_percentile": 0.95638
     },
     {
       "cve": "CVE-2026-145705",
@@ -2563,45 +2602,6 @@
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
       "epss": 0.01001,
       "epss_percentile": 0.61549
-    },
-    {
-      "cve": "CVE-2026-16232",
-      "vendor": "Check Point",
-      "product": "SmartConsole",
-      "name": "Check Point SmartConsole Improper Authentication Vulnerability",
-      "date_added": "2026-07-22",
-      "due_date": "2026-07-25",
-      "ransomware": false,
-      "description": "Check Point SmartConsole contains an improper authentication vulnerability which could allow an unauthenticated remote attacker to obtain an application login token and use it to authenticate with full administrative privileges.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
-      "epss": 0.77972,
-      "epss_percentile": 0.99564
-    },
-    {
-      "cve": "CVE-2026-50522",
-      "vendor": "Microsoft",
-      "product": "SharePoint",
-      "name": "Microsoft SharePoint Deserialization of Untrusted Data Vulnerability",
-      "date_added": "2026-07-22",
-      "due_date": "2026-07-25",
-      "ransomware": false,
-      "description": "Microsoft SharePoint contains a deserialization of untrusted data vulnerability which could allow an unauthorized attacker to execute code over a network.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
-      "epss": 0.03042,
-      "epss_percentile": 0.8708
-    },
-    {
-      "cve": "CVE-2026-60137",
-      "vendor": "WordPress",
-      "product": "Core",
-      "name": "WordPress Core SQL Injection Vulnerability",
-      "date_added": "2026-07-21",
-      "due_date": "2026-08-04",
-      "ransomware": false,
-      "description": "WordPress Core contains a SQL injection vulnerability when a plugin or theme passes untrusted input to the parameter. This vulnerability can be chained with CVE-2026-63030 to allow an unauthenticated attacker to gain remote code execution on default WordPress installations.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
-      "epss": 0.05906,
-      "epss_percentile": 0.93014
     }
   ]
 }
