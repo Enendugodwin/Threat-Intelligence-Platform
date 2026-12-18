@@ -1,11 +1,11 @@
 # Threat Intel Pulse — 2026-12-18
 
-**Window:** last 7 days · **Generated:** 2026-12-18T05:39:47Z UTC
+**Window:** last 7 days · **Generated:** 2026-12-18T13:04:43Z UTC
 
 | Metric | Value |
 | --- | --- |
-| Indicators tracked | 69306 |
-| New in window | 14265 |
+| Indicators tracked | 69067 |
+| New in window | 14936 |
 | Malware families (annotated) | 20 |
 | ATT&CK techniques (heuristic) | 23 |
 
@@ -16,36 +16,36 @@
 | feodo | 5 | ok |
 | openphish | 300 | ok |
 | circl | 314 | ok |
-| tor | 10670 | ok |
+| tor | 10666 | ok |
 | blocklist_de | 3000 | ok |
 | binarydefense | 1892 | ok |
 | greensnow | 2000 | ok |
 | phishing_army | 3000 | ok |
 | et_compromised | 1000 | ok |
 | urlhaus_filter | 5000 | ok |
-| tweetfeed | 1581 | ok |
+| tweetfeed | 1709 | ok |
 
 ## Indicators by type
 
 | Type | Total | New |
 | --- | --- | --- |
-| ipv4 | 45418 | 8619 |
-| url | 11913 | 3910 |
-| domain | 7007 | 1156 |
-| ipv6 | 3847 | 241 |
-| sha256 | 923 | 253 |
-| md5 | 198 | 86 |
+| ipv4 | 45154 | 8881 |
+| url | 11956 | 4237 |
+| domain | 6973 | 1203 |
+| ipv6 | 3835 | 248 |
+| sha256 | 939 | 269 |
+| md5 | 210 | 98 |
 
 ## Tor relay / exit nodes
 
 | Metric | Value |
 | --- | --- |
-| Nodes tracked | 13578 |
-| Exit nodes | 2793 |
-| Other relays | 10785 |
-| New in window | 1189 |
+| Nodes tracked | 13559 |
+| Exit nodes | 2786 |
+| Other relays | 10773 |
+| New in window | 1222 |
 
-Sample (20 of 13578, source: Tor Project Onionoo):
+Sample (20 of 13559, source: Tor Project Onionoo):
 - `1[.]161[.]139[.]48`
 - `1[.]248[.]96[.]163`
 - `1[.]34[.]44[.]234`
@@ -72,9 +72,9 @@ Full list: `dist/tor/tor_nodes.txt` (in the `threat-intel-output` workflow artif
 
 | Family | Indicators | New | ATT&CK (heuristic) |
 | --- | --- | --- | --- |
-| ClickFix | 110 | 12 | — |
+| ClickFix | 112 | 14 | — |
 | Magecart | 91 | 15 | — |
-| ValleyRAT | 76 | 61 | — |
+| ValleyRAT | 87 | 72 | — |
 | Kimsuky | 59 | 12 | — |
 | cryptoscam | 44 | 2 | — |
 | Vidar | 37 | 0 | T1555, T1071.001, T1567 |
@@ -88,19 +88,19 @@ Full list: `dist/tor/tor_nodes.txt` (in the `threat-intel-output` workflow artif
 | PHP2Shell | 4 | 4 | — |
 | QakBot | 4 | 0 | T1566.001, T1204.002, T1055, T1071.001, T1105, T1027, T1041 |
 | Sliver | 4 | 0 | T1071.001, T1573, T1090, T1055 |
-| Cobalt Strike | 3 | 0 | T1071.001, T1573, T1055, T1059.001, T1105, T1090 |
 | CobaltStrike | 3 | 0 | — |
 | Mispadu | 3 | 0 | — |
 | Xworm | 3 | 0 | — |
+| Cobalt Strike | 2 | 0 | T1071.001, T1573, T1055, T1059.001, T1105, T1090 |
 
 ## ATT&CK coverage (heuristic)
 
 | Technique | Name | Tactics | Indicators |
 | --- | --- | --- | --- |
-| T1566 | Phishing | initial-access | 14857 |
-| T1566.002 | Spearphishing Link | initial-access | 14857 |
-| T1071.001 | Web Protocols | command-and-control | 53463 |
-| T1573 | Encrypted Channel | command-and-control | 6283 |
+| T1566 | Phishing | initial-access | 14818 |
+| T1566.002 | Spearphishing Link | initial-access | 14818 |
+| T1071.001 | Web Protocols | command-and-control | 53235 |
+| T1573 | Encrypted Channel | command-and-control | 6282 |
 | T1056.001 | Keylogging | collection, credential-access | 132 |
 | T1555 | Credentials from Password Stores | credential-access | 122 |
 | T1567 | Exfiltration Over Web Service | exfiltration | 122 |
@@ -110,22 +110,23 @@ Full list: `dist/tor/tor_nodes.txt` (in the `threat-intel-output` workflow artif
 | T1490 | Inhibit System Recovery | impact | 31 |
 | T1562.001 | Disable or Modify Tools | defense-evasion | 31 |
 | T1547.001 | Registry Run Keys / Startup Folder | persistence, privilege-escalation | 17 |
-| T1055 | Process Injection | defense-evasion, privilege-escalation | 16 |
 | T1113 | Screen Capture | collection | 16 |
-| T1105 | Ingress Tool Transfer | command-and-control | 14 |
+| T1055 | Process Injection | defense-evasion, privilege-escalation | 15 |
+| T1105 | Ingress Tool Transfer | command-and-control | 13 |
 | T1027 | Obfuscated Files or Information | defense-evasion | 10 |
 | T1204.002 | Malicious File | execution | 10 |
 | T1498 | Network Denial of Service | impact | 8 |
-| T1090 | Proxy | command-and-control | 7 |
+| T1090 | Proxy | command-and-control | 6 |
 | T1041 | Exfiltration Over C2 Channel | exfiltration | 5 |
 | T1059.005 | Visual Basic | execution | 5 |
-| T1059.001 | PowerShell | execution | 3 |
+| T1059.001 | PowerShell | execution | 2 |
 
 ## Notable new indicators
 
 | Indicator (defanged) | Type | Family | Sources | First seen | Confidence |
 | --- | --- | --- | --- | --- | --- |
 | [`hxxps://akalabar[.]com[.]br/securedocs/open[.]adobe[.]html`](https://www.virustotal.com/gui/search/https%3A%2F%2Fakalabar.com.br%2Fsecuredocs%2Fopen.adobe.html) | url | — | openphish, tweetfeed | 2026-12-18T04:40:44Z | 70 |
+| [`hxxps://bncs[.]co[.]mz/Adobe_R[.]html`](https://www.virustotal.com/gui/search/https%3A%2F%2Fbncs.co.mz%2FAdobe_R.html) | url | — | openphish, tweetfeed | 2026-12-18T03:50:49Z | 70 |
 | [`hxxps://mimagyarok[.]hu/swisspass-2026/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fmimagyarok.hu%2Fswisspass-2026%2F) | url | — | openphish, tweetfeed | 2026-12-17T18:05:57Z | 70 |
 | [`hxxps://citrusfor[.]icu/neodumpster/opd[.]html`](https://www.virustotal.com/gui/search/https%3A%2F%2Fcitrusfor.icu%2Fneodumpster%2Fopd.html) | url | — | openphish, tweetfeed | 2026-12-17T03:58:05Z | 70 |
 | [`hxxps://avciemlak[.]net/dhl/login[.]htm`](https://www.virustotal.com/gui/search/https%3A%2F%2Favciemlak.net%2Fdhl%2Flogin.htm) | url | — | openphish, tweetfeed | 2026-12-16T10:02:40Z | 70 |
@@ -149,7 +150,6 @@ Full list: `dist/tor/tor_nodes.txt` (in the `threat-intel-output` workflow artif
 | [`hxxps://welcome-ledger-to-com-strt-cdn[.]typedream[.]app/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwelcome-ledger-to-com-strt-cdn.typedream.app%2F) | url | — | openphish | — | 70 |
 | [`hxxps://hk-e1v[.]pages[.]dev/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fhk-e1v.pages.dev%2F) | url | — | openphish | — | 70 |
 | [`hxxps://www[.]documents72881[.]click/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.documents72881.click%2F) | url | — | openphish | — | 70 |
-| [`hxxp://id3171[.]business-hub-agency[.]com/`](https://www.virustotal.com/gui/search/http%3A%2F%2Fid3171.business-hub-agency.com%2F) | url | — | openphish | — | 70 |
 ---
 
 <sub>Generated by [threat-intel-pipeline](https://github.com/Enendugodwin/Threat-Intelligence-Platform) · Sources: URLhaus, Feodo Tracker, ThreatFox, Tor Project, AlienVault OTX · Indicators are defanged for safe display · Outputs: `dist/stix/bundle.json`, `dist/sigma/`, `dist/suricata/ti.rules`, `dist/iocs.csv`, `dist/tor/tor_nodes.txt` (published as the workflow artifact `threat-intel-output`).</sub>
