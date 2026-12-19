@@ -1,11 +1,11 @@
 # Threat Intel Pulse — 2026-12-19
 
-**Window:** last 7 days · **Generated:** 2026-12-19T12:35:04Z UTC
+**Window:** last 7 days · **Generated:** 2026-12-19T21:31:25Z UTC
 
 | Metric | Value |
 | --- | --- |
-| Indicators tracked | 68827 |
-| New in window | 13546 |
+| Indicators tracked | 68422 |
+| New in window | 14105 |
 | Malware families (annotated) | 20 |
 | ATT&CK techniques (heuristic) | 23 |
 
@@ -16,36 +16,36 @@
 | feodo | 5 | ok |
 | openphish | 300 | ok |
 | circl | 314 | ok |
-| tor | 10668 | ok |
+| tor | 10674 | ok |
 | blocklist_de | 3000 | ok |
 | binarydefense | 2000 | ok |
 | greensnow | 2000 | ok |
 | phishing_army | 3000 | ok |
 | et_compromised | 1000 | ok |
 | urlhaus_filter | 5000 | ok |
-| tweetfeed | 1744 | ok |
+| tweetfeed | 1721 | ok |
 
 ## Indicators by type
 
 | Type | Total | New |
 | --- | --- | --- |
-| ipv4 | 44893 | 8196 |
-| url | 11942 | 3917 |
-| domain | 6963 | 861 |
-| ipv6 | 3833 | 239 |
-| sha256 | 984 | 269 |
-| md5 | 212 | 64 |
+| ipv4 | 44938 | 8664 |
+| url | 11590 | 3954 |
+| domain | 6898 | 898 |
+| ipv6 | 3829 | 247 |
+| sha256 | 961 | 278 |
+| md5 | 206 | 64 |
 
 ## Tor relay / exit nodes
 
 | Metric | Value |
 | --- | --- |
-| Nodes tracked | 13551 |
-| Exit nodes | 2778 |
-| Other relays | 10773 |
-| New in window | 995 |
+| Nodes tracked | 13503 |
+| Exit nodes | 2780 |
+| Other relays | 10723 |
+| New in window | 1030 |
 
-Sample (20 of 13551, source: Tor Project Onionoo):
+Sample (20 of 13503, source: Tor Project Onionoo):
 - `1[.]161[.]139[.]48`
 - `1[.]248[.]96[.]163`
 - `1[.]34[.]44[.]234`
@@ -72,11 +72,11 @@ Full list: `dist/tor/tor_nodes.txt` (in the `threat-intel-output` workflow artif
 
 | Family | Indicators | New | ATT&CK (heuristic) |
 | --- | --- | --- | --- |
-| ClickFix | 184 | 108 | — |
+| ClickFix | 220 | 141 | — |
 | Magecart | 91 | 15 | — |
 | ValleyRAT | 87 | 26 | — |
-| Kimsuky | 57 | 12 | — |
 | cryptoscam | 44 | 2 | — |
+| Kimsuky | 42 | 12 | — |
 | Vidar | 37 | 0 | T1555, T1071.001, T1567 |
 | Formbook | 16 | 0 | T1566.001, T1056.001, T1555, T1071.001, T1567 |
 | AsyncRAT | 15 | 15 | T1566.001, T1547.001, T1056.001, T1113, T1071.001 |
@@ -97,14 +97,14 @@ Full list: `dist/tor/tor_nodes.txt` (in the `threat-intel-output` workflow artif
 
 | Technique | Name | Tactics | Indicators |
 | --- | --- | --- | --- |
-| T1566 | Phishing | initial-access | 14795 |
-| T1566.002 | Spearphishing Link | initial-access | 14795 |
-| T1071.001 | Web Protocols | command-and-control | 52921 |
-| T1573 | Encrypted Channel | command-and-control | 6043 |
+| T1566 | Phishing | initial-access | 14421 |
+| T1566.002 | Spearphishing Link | initial-access | 14421 |
+| T1071.001 | Web Protocols | command-and-control | 52933 |
+| T1573 | Encrypted Channel | command-and-control | 6062 |
 | T1555 | Credentials from Password Stores | credential-access | 204 |
 | T1567 | Exfiltration Over Web Service | exfiltration | 204 |
 | T1552.001 | Credentials In Files | credential-access | 185 |
-| T1056.001 | Keylogging | collection, credential-access | 128 |
+| T1056.001 | Keylogging | collection, credential-access | 150 |
 | T1566.001 | Spearphishing Attachment | initial-access | 37 |
 | T1486 | Data Encrypted for Impact | impact | 31 |
 | T1490 | Inhibit System Recovery | impact | 31 |
@@ -125,6 +125,7 @@ Full list: `dist/tor/tor_nodes.txt` (in the `threat-intel-output` workflow artif
 
 | Indicator (defanged) | Type | Family | Sources | First seen | Confidence |
 | --- | --- | --- | --- | --- | --- |
+| [`hxxps://hawaiiprize[.]com/akpbel/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fhawaiiprize.com%2Fakpbel%2F) | url | — | openphish, tweetfeed | 2026-12-19T20:13:31Z | 70 |
 | [`hxxps://akalabar[.]com[.]br/securedocs/open[.]adobe[.]html`](https://www.virustotal.com/gui/search/https%3A%2F%2Fakalabar.com.br%2Fsecuredocs%2Fopen.adobe.html) | url | — | openphish, tweetfeed | 2026-12-18T04:40:44Z | 70 |
 | [`hxxps://bncs[.]co[.]mz/Adobe_R[.]html`](https://www.virustotal.com/gui/search/https%3A%2F%2Fbncs.co.mz%2FAdobe_R.html) | url | — | openphish, tweetfeed | 2026-12-18T03:50:49Z | 70 |
 | [`hxxps://mimagyarok[.]hu/swisspass-2026/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fmimagyarok.hu%2Fswisspass-2026%2F) | url | — | openphish, tweetfeed | 2026-12-17T18:05:57Z | 70 |
@@ -149,7 +150,6 @@ Full list: `dist/tor/tor_nodes.txt` (in the `threat-intel-output` workflow artif
 | [`hxxps://2-atd[.]pages[.]dev/Amazon-Video/b/?ie=UTF8&node=2858778011&ref_=nav_cs_prime_video/`](https://www.virustotal.com/gui/search/https%3A%2F%2F2-atd.pages.dev%2FAmazon-Video%2Fb%2F%3Fie%3DUTF8%26node%3D2858778011%26ref_%3Dnav_cs_prime_video%2F) | url | — | openphish | — | 70 |
 | [`hxxps://ig[.]darklabs[.]2bd[.]net/login/?next=https%3A%2F%2Ffb[.]darklabs[.]2bd[.]net%2F`](https://www.virustotal.com/gui/search/https%3A%2F%2Fig.darklabs.2bd.net%2Flogin%2F%3Fnext%3Dhttps%253A%252F%252Ffb.darklabs.2bd.net%252F) | url | — | openphish | — | 70 |
 | [`hxxps://verdeb[.]torresengel545[.]workers[.]dev/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fverdeb.torresengel545.workers.dev%2F) | url | — | openphish | — | 70 |
-| [`hxxps://mid6vi[.]eventzones[.]de/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fmid6vi.eventzones.de%2F) | url | — | openphish | — | 70 |
 ---
 
 <sub>Generated by [threat-intel-pipeline](https://github.com/Enendugodwin/Threat-Intelligence-Platform) · Sources: URLhaus, Feodo Tracker, ThreatFox, Tor Project, AlienVault OTX · Indicators are defanged for safe display · Outputs: `dist/stix/bundle.json`, `dist/sigma/`, `dist/suricata/ti.rules`, `dist/iocs.csv`, `dist/tor/tor_nodes.txt` (published as the workflow artifact `threat-intel-output`).</sub>
