@@ -1,11 +1,11 @@
-# Threat Intel Pulse — 2026-12-18
+# Threat Intel Pulse — 2026-12-19
 
-**Window:** last 7 days · **Generated:** 2026-12-18T22:13:48Z UTC
+**Window:** last 7 days · **Generated:** 2026-12-19T05:30:01Z UTC
 
 | Metric | Value |
 | --- | --- |
-| Indicators tracked | 68134 |
-| New in window | 13481 |
+| Indicators tracked | 68914 |
+| New in window | 14261 |
 | Malware families (annotated) | 20 |
 | ATT&CK techniques (heuristic) | 23 |
 
@@ -16,36 +16,36 @@
 | feodo | 5 | ok |
 | openphish | 300 | ok |
 | circl | 314 | ok |
-| tor | 10668 | ok |
+| tor | 10687 | ok |
 | blocklist_de | 3000 | ok |
-| binarydefense | 1892 | ok |
+| binarydefense | 2000 | ok |
 | greensnow | 2000 | ok |
 | phishing_army | 3000 | ok |
 | et_compromised | 1000 | ok |
 | urlhaus_filter | 5000 | ok |
-| tweetfeed | 1784 | ok |
+| tweetfeed | 1638 | ok |
 
 ## Indicators by type
 
 | Type | Total | New |
 | --- | --- | --- |
-| ipv4 | 44615 | 8403 |
-| url | 11594 | 3636 |
-| domain | 6941 | 877 |
-| ipv6 | 3834 | 245 |
-| sha256 | 939 | 257 |
+| ipv4 | 45047 | 8835 |
+| url | 11902 | 3944 |
+| domain | 6964 | 900 |
+| ipv6 | 3840 | 251 |
+| sha256 | 950 | 268 |
 | md5 | 211 | 63 |
 
 ## Tor relay / exit nodes
 
 | Metric | Value |
 | --- | --- |
-| Nodes tracked | 13534 |
-| Exit nodes | 2787 |
-| Other relays | 10747 |
-| New in window | 1192 |
+| Nodes tracked | 13578 |
+| Exit nodes | 2789 |
+| Other relays | 10789 |
+| New in window | 1236 |
 
-Sample (20 of 13534, source: Tor Project Onionoo):
+Sample (20 of 13578, source: Tor Project Onionoo):
 - `1[.]161[.]139[.]48`
 - `1[.]248[.]96[.]163`
 - `1[.]34[.]44[.]234`
@@ -72,8 +72,8 @@ Full list: `dist/tor/tor_nodes.txt` (in the `threat-intel-output` workflow artif
 
 | Family | Indicators | New | ATT&CK (heuristic) |
 | --- | --- | --- | --- |
+| ClickFix | 92 | 16 | — |
 | Magecart | 91 | 15 | — |
-| ClickFix | 88 | 12 | — |
 | ValleyRAT | 87 | 26 | — |
 | Kimsuky | 57 | 12 | — |
 | cryptoscam | 44 | 2 | — |
@@ -97,10 +97,10 @@ Full list: `dist/tor/tor_nodes.txt` (in the `threat-intel-output` workflow artif
 
 | Technique | Name | Tactics | Indicators |
 | --- | --- | --- | --- |
-| T1566 | Phishing | initial-access | 14499 |
-| T1566.002 | Spearphishing Link | initial-access | 14499 |
-| T1071.001 | Web Protocols | command-and-control | 52625 |
-| T1573 | Encrypted Channel | command-and-control | 5812 |
+| T1566 | Phishing | initial-access | 14822 |
+| T1566.002 | Spearphishing Link | initial-access | 14822 |
+| T1071.001 | Web Protocols | command-and-control | 53073 |
+| T1573 | Encrypted Channel | command-and-control | 6046 |
 | T1056.001 | Keylogging | collection, credential-access | 128 |
 | T1555 | Credentials from Password Stores | credential-access | 112 |
 | T1567 | Exfiltration Over Web Service | exfiltration | 112 |
