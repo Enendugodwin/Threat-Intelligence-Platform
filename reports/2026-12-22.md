@@ -1,11 +1,11 @@
 # Threat Intel Pulse — 2026-12-22
 
-**Window:** last 7 days · **Generated:** 2026-12-22T14:24:51Z UTC
+**Window:** last 7 days · **Generated:** 2026-12-22T23:22:18Z UTC
 
 | Metric | Value |
 | --- | --- |
-| Indicators tracked | 69988 |
-| New in window | 14669 |
+| Indicators tracked | 70452 |
+| New in window | 15133 |
 | Malware families (annotated) | 20 |
 | ATT&CK techniques (heuristic) | 23 |
 
@@ -16,36 +16,36 @@
 | feodo | 5 | ok |
 | openphish | 300 | ok |
 | circl | 314 | ok |
-| tor | 10693 | ok |
+| tor | 10681 | ok |
 | blocklist_de | 3000 | ok |
 | binarydefense | 2000 | ok |
 | greensnow | 2000 | ok |
 | phishing_army | 3000 | ok |
 | et_compromised | 1000 | ok |
 | urlhaus_filter | 5000 | ok |
-| tweetfeed | 2190 | ok |
+| tweetfeed | 2359 | ok |
 
 ## Indicators by type
 
 | Type | Total | New |
 | --- | --- | --- |
-| ipv4 | 45660 | 8480 |
-| url | 12361 | 4647 |
-| domain | 6975 | 1043 |
-| ipv6 | 3832 | 160 |
-| sha256 | 941 | 255 |
-| md5 | 219 | 84 |
+| ipv4 | 45953 | 8773 |
+| url | 12432 | 4718 |
+| domain | 7041 | 1109 |
+| ipv6 | 3838 | 166 |
+| sha256 | 968 | 282 |
+| md5 | 220 | 85 |
 
 ## Tor relay / exit nodes
 
 | Metric | Value |
 | --- | --- |
-| Nodes tracked | 13544 |
-| Exit nodes | 2790 |
-| Other relays | 10754 |
-| New in window | 864 |
+| Nodes tracked | 13582 |
+| Exit nodes | 2792 |
+| Other relays | 10790 |
+| New in window | 902 |
 
-Sample (20 of 13544, source: Tor Project Onionoo):
+Sample (20 of 13582, source: Tor Project Onionoo):
 - `1[.]161[.]139[.]48`
 - `1[.]248[.]96[.]163`
 - `1[.]34[.]44[.]234`
@@ -97,10 +97,10 @@ Full list: `dist/tor/tor_nodes.txt` (in the `threat-intel-output` workflow artif
 
 | Technique | Name | Tactics | Indicators |
 | --- | --- | --- | --- |
-| T1566 | Phishing | initial-access | 14971 |
-| T1566.002 | Spearphishing Link | initial-access | 14971 |
-| T1071.001 | Web Protocols | command-and-control | 53971 |
-| T1573 | Encrypted Channel | command-and-control | 6112 |
+| T1566 | Phishing | initial-access | 15012 |
+| T1566.002 | Spearphishing Link | initial-access | 15012 |
+| T1071.001 | Web Protocols | command-and-control | 54372 |
+| T1573 | Encrypted Channel | command-and-control | 6120 |
 | T1555 | Credentials from Password Stores | credential-access | 195 |
 | T1567 | Exfiltration Over Web Service | exfiltration | 195 |
 | T1552.001 | Credentials In Files | credential-access | 192 |
