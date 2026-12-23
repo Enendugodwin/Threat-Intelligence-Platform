@@ -1,8 +1,60 @@
 {
-  "generated_at": "2026-12-23T14:06:43Z",
-  "catalog_version": "2026.12.22",
-  "catalog_count": 1863,
+  "generated_at": "2026-12-23T23:17:46Z",
+  "catalog_version": "2026.12.23",
+  "catalog_count": 1867,
   "entries": [
+    {
+      "cve": "CVE-2026-156442",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "ransomware": false,
+      "description": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
+      "epss": 0.00457,
+      "epss_percentile": 0.41259
+    },
+    {
+      "cve": "CVE-2026-156441",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "ransomware": false,
+      "description": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
+      "epss": 0.00817,
+      "epss_percentile": 0.59096
+    },
+    {
+      "cve": "CVE-2026-125615",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "ransomware": false,
+      "description": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
+      "epss": 0.26413,
+      "epss_percentile": 0.98109
+    },
+    {
+      "cve": "CVE-2026-144980",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "ransomware": false,
+      "description": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
+      "epss": 0.00759,
+      "epss_percentile": 0.5719
+    },
     {
       "cve": "CVE-2026-138442",
       "vendor": "ServiceNow",
@@ -2550,58 +2602,6 @@
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
       "epss": 0.17535,
       "epss_percentile": 0.97057
-    },
-    {
-      "cve": "CVE-2026-65400",
-      "vendor": "Apple",
-      "product": "macOS",
-      "name": "Apple macOS Improper Authentication Vulnerability",
-      "date_added": "2026-08-18",
-      "due_date": "2026-08-21",
-      "ransomware": false,
-      "description": "Apple macOS contains an improper authentication vulnerability that could allow an attacker on the network to authenticate to Screen Sharing without valid credentials.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
-      "epss": 0.01723,
-      "epss_percentile": 0.76721
-    },
-    {
-      "cve": "CVE-2025-62593",
-      "vendor": "Ray-Project",
-      "product": "Ray",
-      "name": "Ray-Project Ray Code Injection Vulnerability",
-      "date_added": "2026-08-17",
-      "due_date": "2026-08-20",
-      "ransomware": false,
-      "description": "Ray-Project Ray contains a code injection vulnerability that could allow remote code execution. Developers using Ray as a development tool may be exposed to this vulnerability exploitable through Firefox and Safari.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
-      "epss": 0.62459,
-      "epss_percentile": 0.99167
-    },
-    {
-      "cve": "CVE-2026-20349",
-      "vendor": "Cisco",
-      "product": "Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD)",
-      "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) Heap Inspection Vulnerability",
-      "date_added": "2026-08-11",
-      "due_date": "2026-08-14",
-      "ransomware": false,
-      "description": "Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) contain a heap inspection vulnerability that could allow an unauthenticated, remote attacker to cause the device to reload unexpectedly, resulting in a denial of service (DoS) conditi",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
-      "epss": 0.0101,
-      "epss_percentile": 0.61888
-    },
-    {
-      "cve": "CVE-2026-68820",
-      "vendor": "Microsoft",
-      "product": "Windows Ancillary Function Driver for WinSock",
-      "name": "Microsoft Windows Ancillary Function Driver for WinSock Use-After-Free Vulnerability",
-      "date_added": "2026-08-11",
-      "due_date": "2026-08-25",
-      "ransomware": false,
-      "description": "Microsoft Windows Ancillary Function Driver for WinSock contains a use-after-free vulnerability that allows an authorized attacker to elevate privileges locally.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage",
-      "epss": 0.00332,
-      "epss_percentile": 0.24121
     }
   ]
 }
