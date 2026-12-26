@@ -1,11 +1,11 @@
 # Threat Intel Pulse — 2026-12-26
 
-**Window:** last 7 days · **Generated:** 2026-12-26T13:29:55Z UTC
+**Window:** last 7 days · **Generated:** 2026-12-26T22:08:29Z UTC
 
 | Metric | Value |
 | --- | --- |
-| Indicators tracked | 70629 |
-| New in window | 13577 |
+| Indicators tracked | 69718 |
+| New in window | 13453 |
 | Malware families (annotated) | 20 |
 | ATT&CK techniques (heuristic) | 23 |
 
@@ -16,36 +16,36 @@
 | feodo | 5 | ok |
 | openphish | 300 | ok |
 | circl | 314 | ok |
-| tor | 10694 | ok |
+| tor | 10680 | ok |
 | blocklist_de | 3000 | ok |
 | binarydefense | 2000 | ok |
-| greensnow | 1743 | ok |
+| greensnow | 1822 | ok |
 | phishing_army | 3000 | ok |
 | et_compromised | 1000 | ok |
 | urlhaus_filter | 5000 | ok |
-| tweetfeed | 2428 | ok |
+| tweetfeed | 2493 | ok |
 
 ## Indicators by type
 
 | Type | Total | New |
 | --- | --- | --- |
-| ipv4 | 45629 | 8008 |
-| url | 12684 | 4075 |
-| domain | 7279 | 1119 |
-| ipv6 | 3852 | 125 |
-| sha256 | 958 | 197 |
-| md5 | 227 | 53 |
+| ipv4 | 45130 | 7900 |
+| url | 12364 | 4067 |
+| domain | 7227 | 1110 |
+| ipv6 | 3845 | 122 |
+| sha256 | 926 | 200 |
+| md5 | 226 | 54 |
 
 ## Tor relay / exit nodes
 
 | Metric | Value |
 | --- | --- |
-| Nodes tracked | 13572 |
-| Exit nodes | 2798 |
-| Other relays | 10774 |
-| New in window | 779 |
+| Nodes tracked | 13523 |
+| Exit nodes | 2799 |
+| Other relays | 10724 |
+| New in window | 769 |
 
-Sample (20 of 13572, source: Tor Project Onionoo):
+Sample (20 of 13523, source: Tor Project Onionoo):
 - `1[.]161[.]139[.]48`
 - `1[.]248[.]96[.]163`
 - `1[.]34[.]44[.]234`
@@ -72,13 +72,13 @@ Full list: `dist/tor/tor_nodes.txt` (in the `threat-intel-output` workflow artif
 
 | Family | Indicators | New | ATT&CK (heuristic) |
 | --- | --- | --- | --- |
-| ClickFix | 211 | 57 | — |
+| ClickFix | 205 | 24 | — |
 | ValleyRAT | 96 | 19 | — |
 | Magecart | 91 | 0 | — |
-| cryptoscam | 47 | 8 | — |
+| cryptoscam | 43 | 8 | — |
 | Kimsuky | 36 | 2 | — |
-| Vidar | 34 | 0 | T1555, T1071.001, T1567 |
 | AiTM | 33 | 33 | — |
+| Vidar | 30 | 0 | T1555, T1071.001, T1567 |
 | AsyncRAT | 15 | 0 | T1566.001, T1547.001, T1056.001, T1113, T1071.001 |
 | infostealer | 13 | 8 | — |
 | DPRK | 9 | 0 | — |
@@ -86,40 +86,40 @@ Full list: `dist/tor/tor_nodes.txt` (in the `threat-intel-output` workflow artif
 | PHP2Shell | 4 | 0 | — |
 | QakBot | 4 | 0 | T1566.001, T1204.002, T1055, T1071.001, T1105, T1027, T1041 |
 | CobaltStrike | 3 | 0 | — |
-| GuLoader | 2 | 0 | T1027, T1059.005, T1055, T1105 |
 | Unknown malware | 2 | 0 | — |
 | VShell | 2 | 0 | — |
 | Bashlite | 1 | 0 | — |
 | Cobalt Strike | 1 | 0 | T1071.001, T1573, T1055, T1059.001, T1105, T1090 |
 | Emotet | 1 | 0 | T1566.001, T1204.002, T1059.005, T1547.001, T1071.001, T1105, T1027 |
+| Sliver | 1 | 0 | T1071.001, T1573, T1090, T1055 |
 
 ## ATT&CK coverage (heuristic)
 
 | Technique | Name | Tactics | Indicators |
 | --- | --- | --- | --- |
-| T1566 | Phishing | initial-access | 14997 |
-| T1566.002 | Spearphishing Link | initial-access | 14997 |
-| T1071.001 | Web Protocols | command-and-control | 54569 |
-| T1573 | Encrypted Channel | command-and-control | 5876 |
-| T1552.001 | Credentials In Files | credential-access | 211 |
-| T1555 | Credentials from Password Stores | credential-access | 211 |
-| T1567 | Exfiltration Over Web Service | exfiltration | 211 |
-| T1056.001 | Keylogging | collection, credential-access | 156 |
-| T1486 | Data Encrypted for Impact | impact | 30 |
-| T1490 | Inhibit System Recovery | impact | 30 |
-| T1562.001 | Disable or Modify Tools | defense-evasion | 30 |
+| T1566 | Phishing | initial-access | 14756 |
+| T1566.002 | Spearphishing Link | initial-access | 14756 |
+| T1071.001 | Web Protocols | command-and-control | 53923 |
+| T1573 | Encrypted Channel | command-and-control | 5563 |
+| T1552.001 | Credentials In Files | credential-access | 206 |
+| T1555 | Credentials from Password Stores | credential-access | 206 |
+| T1567 | Exfiltration Over Web Service | exfiltration | 206 |
+| T1056.001 | Keylogging | collection, credential-access | 164 |
+| T1486 | Data Encrypted for Impact | impact | 29 |
+| T1490 | Inhibit System Recovery | impact | 29 |
+| T1562.001 | Disable or Modify Tools | defense-evasion | 29 |
 | T1566.001 | Spearphishing Attachment | initial-access | 21 |
 | T1547.001 | Registry Run Keys / Startup Folder | persistence, privilege-escalation | 16 |
 | T1113 | Screen Capture | collection | 15 |
-| T1105 | Ingress Tool Transfer | command-and-control | 10 |
-| T1055 | Process Injection | defense-evasion, privilege-escalation | 9 |
-| T1027 | Obfuscated Files or Information | defense-evasion | 8 |
-| T1204.002 | Malicious File | execution | 8 |
+| T1105 | Ingress Tool Transfer | command-and-control | 8 |
 | T1498 | Network Denial of Service | impact | 8 |
+| T1055 | Process Injection | defense-evasion, privilege-escalation | 7 |
+| T1027 | Obfuscated Files or Information | defense-evasion | 6 |
+| T1204.002 | Malicious File | execution | 6 |
 | T1041 | Exfiltration Over C2 Channel | exfiltration | 5 |
-| T1059.005 | Visual Basic | execution | 3 |
 | T1090 | Proxy | command-and-control | 2 |
 | T1059.001 | PowerShell | execution | 1 |
+| T1059.005 | Visual Basic | execution | 1 |
 
 ## Notable new indicators
 
