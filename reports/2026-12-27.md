@@ -1,11 +1,11 @@
 # Threat Intel Pulse — 2026-12-27
 
-**Window:** last 7 days · **Generated:** 2026-12-27T06:06:33Z UTC
+**Window:** last 7 days · **Generated:** 2026-12-27T13:42:30Z UTC
 
 | Metric | Value |
 | --- | --- |
-| Indicators tracked | 70373 |
-| New in window | 13291 |
+| Indicators tracked | 69657 |
+| New in window | 13081 |
 | Malware families (annotated) | 20 |
 | ATT&CK techniques (heuristic) | 23 |
 
@@ -14,38 +14,38 @@
 | Feed | Indicators this run | Status |
 | --- | --- | --- |
 | feodo | 5 | ok |
-| openphish | 284 | ok |
+| openphish | 273 | ok |
 | circl | 314 | ok |
-| tor | 10662 | ok |
+| tor | 10666 | ok |
 | blocklist_de | 3000 | ok |
 | binarydefense | 2000 | ok |
 | greensnow | 2000 | ok |
 | phishing_army | 3000 | ok |
 | et_compromised | 1000 | ok |
 | urlhaus_filter | 5000 | ok |
-| tweetfeed | 2238 | ok |
+| tweetfeed | 2366 | ok |
 
 ## Indicators by type
 
 | Type | Total | New |
 | --- | --- | --- |
-| ipv4 | 45569 | 7820 |
-| url | 12526 | 3970 |
-| domain | 7272 | 1125 |
-| ipv6 | 3847 | 120 |
-| sha256 | 933 | 202 |
-| md5 | 226 | 54 |
+| ipv4 | 45245 | 7667 |
+| url | 12264 | 3926 |
+| domain | 7175 | 1116 |
+| ipv6 | 3843 | 117 |
+| sha256 | 910 | 201 |
+| md5 | 220 | 54 |
 
 ## Tor relay / exit nodes
 
 | Metric | Value |
 | --- | --- |
-| Nodes tracked | 13551 |
-| Exit nodes | 2799 |
-| Other relays | 10752 |
-| New in window | 758 |
+| Nodes tracked | 13538 |
+| Exit nodes | 2796 |
+| Other relays | 10742 |
+| New in window | 750 |
 
-Sample (20 of 13551, source: Tor Project Onionoo):
+Sample (20 of 13538, source: Tor Project Onionoo):
 - `1[.]161[.]139[.]48`
 - `1[.]248[.]96[.]163`
 - `1[.]34[.]44[.]234`
@@ -72,17 +72,17 @@ Full list: `dist/tor/tor_nodes.txt` (in the `threat-intel-output` workflow artif
 
 | Family | Indicators | New | ATT&CK (heuristic) |
 | --- | --- | --- | --- |
-| ClickFix | 205 | 22 | — |
+| ClickFix | 207 | 24 | — |
 | ValleyRAT | 96 | 19 | — |
 | Magecart | 91 | 0 | — |
-| cryptoscam | 43 | 8 | — |
+| cryptoscam | 43 | 0 | — |
 | Kimsuky | 36 | 2 | — |
-| AiTM | 33 | 33 | — |
-| Vidar | 30 | 0 | T1555, T1071.001, T1567 |
+| AiTM | 33 | 8 | — |
 | AsyncRAT | 15 | 0 | T1566.001, T1547.001, T1056.001, T1113, T1071.001 |
 | infostealer | 13 | 8 | — |
 | DPRK | 9 | 0 | — |
 | Mirai | 6 | 0 | T1498, T1071.001 |
+| Vidar | 6 | 0 | T1555, T1071.001, T1567 |
 | PHP2Shell | 4 | 0 | — |
 | QakBot | 4 | 0 | T1566.001, T1204.002, T1055, T1071.001, T1105, T1027, T1041 |
 | CobaltStrike | 3 | 0 | — |
@@ -97,13 +97,13 @@ Full list: `dist/tor/tor_nodes.txt` (in the `threat-intel-output` workflow artif
 
 | Technique | Name | Tactics | Indicators |
 | --- | --- | --- | --- |
-| T1566 | Phishing | initial-access | 14929 |
-| T1566.002 | Spearphishing Link | initial-access | 14929 |
-| T1071.001 | Web Protocols | command-and-control | 54401 |
-| T1573 | Encrypted Channel | command-and-control | 5645 |
-| T1552.001 | Credentials In Files | credential-access | 206 |
-| T1555 | Credentials from Password Stores | credential-access | 206 |
-| T1567 | Exfiltration Over Web Service | exfiltration | 206 |
+| T1566 | Phishing | initial-access | 14747 |
+| T1566.002 | Spearphishing Link | initial-access | 14747 |
+| T1071.001 | Web Protocols | command-and-control | 53891 |
+| T1573 | Encrypted Channel | command-and-control | 5623 |
+| T1552.001 | Credentials In Files | credential-access | 184 |
+| T1555 | Credentials from Password Stores | credential-access | 184 |
+| T1567 | Exfiltration Over Web Service | exfiltration | 184 |
 | T1056.001 | Keylogging | collection, credential-access | 164 |
 | T1486 | Data Encrypted for Impact | impact | 29 |
 | T1490 | Inhibit System Recovery | impact | 29 |
@@ -125,31 +125,31 @@ Full list: `dist/tor/tor_nodes.txt` (in the `threat-intel-output` workflow artif
 
 | Indicator (defanged) | Type | Family | Sources | First seen | Confidence |
 | --- | --- | --- | --- | --- | --- |
-| [`hxxps://balkavi-zurmelo-cu20[.]pages[.]dev/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fbalkavi-zurmelo-cu20.pages.dev%2F) | url | — | openphish | — | 70 |
-| [`hxxps://balkumo-ravzari-cu20[.]pages[.]dev/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fbalkumo-ravzari-cu20.pages.dev%2F) | url | — | openphish | — | 70 |
-| [`hxxps://balkori-vazdumi-cu19[.]pages[.]dev/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fbalkori-vazdumi-cu19.pages.dev%2F) | url | — | openphish | — | 70 |
-| [`hxxps://balkeri-zumvani-cu19[.]pages[.]dev/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fbalkeri-zumvani-cu19.pages.dev%2F) | url | — | openphish | — | 70 |
-| [`hxxps://balkumo-zernavi-cu19[.]pages[.]dev/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fbalkumo-zernavi-cu19.pages.dev%2F) | url | — | openphish | — | 70 |
-| [`hxxps://balkori-zendumo-cu20[.]pages[.]dev/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fbalkori-zendumo-cu20.pages.dev%2F) | url | — | openphish | — | 70 |
-| [`hxxp://www[.]shopee661[.]blogspot[.]com/`](https://www.virustotal.com/gui/search/http%3A%2F%2Fwww.shopee661.blogspot.com%2F) | url | — | openphish | — | 70 |
-| [`hxxp://roblox[.]com[.]ss/communities/3260715211/TelanthricTTD`](https://www.virustotal.com/gui/search/http%3A%2F%2Froblox.com.ss%2Fcommunities%2F3260715211%2FTelanthricTTD) | url | — | openphish | — | 70 |
-| [`hxxps://accounts-e58773c1[.]ghapsiingapore[.]workers[.]dev/`](https://www.virustotal.com/gui/search/https%3A%2F%2Faccounts-e58773c1.ghapsiingapore.workers.dev%2F) | url | — | openphish | — | 70 |
-| [`hxxps://undianshopeeramadhan2020[.]blogspot[.]com/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fundianshopeeramadhan2020.blogspot.com%2F) | url | — | openphish | — | 70 |
-| [`hxxp://pemenangshopee324[.]blogspot[.]com/`](https://www.virustotal.com/gui/search/http%3A%2F%2Fpemenangshopee324.blogspot.com%2F) | url | — | openphish | — | 70 |
-| [`hxxps://facebook-channel[.]blogspot[.]com/`](https://www.virustotal.com/gui/search/https%3A%2F%2Ffacebook-channel.blogspot.com%2F) | url | — | openphish | — | 70 |
-| [`hxxps://instagram-login-clone-three[.]vercel[.]app/`](https://www.virustotal.com/gui/search/https%3A%2F%2Finstagram-login-clone-three.vercel.app%2F) | url | — | openphish | — | 70 |
-| [`hxxps://www[.]instagram-login-clone-three[.]vercel[.]app/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.instagram-login-clone-three.vercel.app%2F) | url | — | openphish | — | 70 |
-| [`hxxp://faceb00kloginpage[.]blogspot[.]com/?m=1`](https://www.virustotal.com/gui/search/http%3A%2F%2Ffaceb00kloginpage.blogspot.com%2F%3Fm%3D1) | url | — | openphish | — | 70 |
-| [`hxxps://www[.]instagram-teal[.]vercel[.]app/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.instagram-teal.vercel.app%2F) | url | — | openphish | — | 70 |
-| [`hxxps://www[.]instagram-clone-amber[.]vercel[.]app/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.instagram-clone-amber.vercel.app%2F) | url | — | openphish | — | 70 |
-| [`hxxps://instagram-clone-amber[.]vercel[.]app/`](https://www.virustotal.com/gui/search/https%3A%2F%2Finstagram-clone-amber.vercel.app%2F) | url | — | openphish | — | 70 |
-| [`hxxps://rakuview[.]trade/`](https://www.virustotal.com/gui/search/https%3A%2F%2Frakuview.trade%2F) | url | — | openphish | — | 70 |
-| [`hxxps://m365[.]cloud[.]microsoft[.]go[.]fivestarpf[.]com/?trysignin=0`](https://www.virustotal.com/gui/search/https%3A%2F%2Fm365.cloud.microsoft.go.fivestarpf.com%2F%3Ftrysignin%3D0) | url | — | openphish | — | 70 |
-| [`hxxps://www[.]office[.]com[.]go[.]fivestarpf[.]com/landingv2`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.office.com.go.fivestarpf.com%2Flandingv2) | url | — | openphish | — | 70 |
-| [`hxxp://to[.]lk/TeuyOv`](https://www.virustotal.com/gui/search/http%3A%2F%2Fto.lk%2FTeuyOv) | url | — | openphish | — | 70 |
-| [`hxxps://www[.]roblox[.]com[.]ss/users/8053293013/profile`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.roblox.com.ss%2Fusers%2F8053293013%2Fprofile) | url | — | openphish | — | 70 |
-| [`hxxps://rbcroyalbank[.]vercel[.]app/client/login`](https://www.virustotal.com/gui/search/https%3A%2F%2Frbcroyalbank.vercel.app%2Fclient%2Flogin) | url | — | openphish | — | 70 |
-| [`hxxp://ba7gh-0qw-w1no-38d7a-12122026-aa[.]pages[.]dev/`](https://www.virustotal.com/gui/search/http%3A%2F%2Fba7gh-0qw-w1no-38d7a-12122026-aa.pages.dev%2F) | url | — | openphish | — | 70 |
+| [`hxxps://www[.]roblox[.]com[.]ss/users/7052906203/profile`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.roblox.com.ss%2Fusers%2F7052906203%2Fprofile) | url | — | openphish | — | 70 |
+| [`hxxps://support-wallet-ledger-live-login-cd-five[.]vercel[.]app/ledger%20form/index[.]html`](https://www.virustotal.com/gui/search/https%3A%2F%2Fsupport-wallet-ledger-live-login-cd-five.vercel.app%2Fledger%2520form%2Findex.html) | url | — | openphish | — | 70 |
+| [`hxxps://tetes-air[.]pages[.]dev/product-reviews/B0DG4WZZPV/ref=acr_dp_hist_5?ie=UTF8&filterByStar=five_star&reviewerType=all_reviews/`](https://www.virustotal.com/gui/search/https%3A%2F%2Ftetes-air.pages.dev%2Fproduct-reviews%2FB0DG4WZZPV%2Fref%3Dacr_dp_hist_5%3Fie%3DUTF8%26filterByStar%3Dfive_star%26reviewerType%3Dall_reviews%2F) | url | — | openphish | — | 70 |
+| [`hxxps://tetes-air[.]pages[.]dev/dp/B0CP31QS6R?ref=MarsFS_KINDLE_rs/`](https://www.virustotal.com/gui/search/https%3A%2F%2Ftetes-air.pages.dev%2Fdp%2FB0CP31QS6R%3Fref%3DMarsFS_KINDLE_rs%2F) | url | — | openphish | — | 70 |
+| [`hxxps://tetes-air[.]pages[.]dev/dp/B085Q2ZF1X?ref=MarsFS_eero_ccc/`](https://www.virustotal.com/gui/search/https%3A%2F%2Ftetes-air.pages.dev%2Fdp%2FB085Q2ZF1X%3Fref%3DMarsFS_eero_ccc%2F) | url | — | openphish | — | 70 |
+| [`hxxps://1561airway[.]com/~aplceukc`](https://www.virustotal.com/gui/search/https%3A%2F%2F1561airway.com%2F~aplceukc) | url | — | openphish | — | 70 |
+| [`hxxps://from[.]bride-whatsapp[.]com[.]cn/`](https://www.virustotal.com/gui/search/https%3A%2F%2Ffrom.bride-whatsapp.com.cn%2F) | url | — | openphish | — | 70 |
+| [`hxxps://www[.]roblox[.]com[.]ss/users/5169171171/profile`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.roblox.com.ss%2Fusers%2F5169171171%2Fprofile) | url | — | openphish | — | 70 |
+| [`hxxps://srv133457[.]seohost[.]com[.]pl/net/app/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fsrv133457.seohost.com.pl%2Fnet%2Fapp%2F) | url | — | openphish | — | 70 |
+| [`hxxps://s[.]team-kf[.]cc/p/sst-cgj/hweqtsbl`](https://www.virustotal.com/gui/search/https%3A%2F%2Fs.team-kf.cc%2Fp%2Fsst-cgj%2Fhweqtsbl) | url | — | openphish | — | 70 |
+| [`hxxp://bet365361[.]vip/`](https://www.virustotal.com/gui/search/http%3A%2F%2Fbet365361.vip%2F) | url | — | openphish | — | 70 |
+| [`hxxps://suivienlignech[.]info/lkco2e6xj9`](https://www.virustotal.com/gui/search/https%3A%2F%2Fsuivienlignech.info%2Flkco2e6xj9) | url | — | openphish | — | 70 |
+| [`hxxp://du4gsgbfjyzpa[.]cloudfront[.]net/`](https://www.virustotal.com/gui/search/http%3A%2F%2Fdu4gsgbfjyzpa.cloudfront.net%2F) | url | — | openphish | — | 70 |
+| [`hxxp://url4084[.]muncha[.]com/ls/click?upn=u001[.]kU0tSZc1CWFpvSz3XQgXTyVvfHDBYdg0tfISzOe2JhI-2F1CLNw6-2BSdDBS2mEhg4VU-VtB_qCGpc9Zk9Yvb0x6Swq3ez84EHCm94kdzS4-2FQQOkKtEDfK7dhx6uFDj0MIGbRXsKRBZ15iuyHoOpz00zpvR4ploIakLeyTIl5fJOwYzyZW0d8SOpthrLcE-2BwFhdAaumNzwRmKXBTss-2FeJLS0FB5FOzAQM3Auqr3kPzUtCFAYRcURcBChEaaUrEsobzeZG3sUvWhgkT-2BrAXpYEfAEw1Q3AJA-3D-3D`](https://www.virustotal.com/gui/search/http%3A%2F%2Furl4084.muncha.com%2Fls%2Fclick%3Fupn%3Du001.kU0tSZc1CWFpvSz3XQgXTyVvfHDBYdg0tfISzOe2JhI-2F1CLNw6-2BSdDBS2mEhg4VU-VtB_qCGpc9Zk9Yvb0x6Swq3ez84EHCm94kdzS4-2FQQOkKtEDfK7dhx6uFDj0MIGbRXsKRBZ15iuyHoOpz00zpvR4ploIakLeyTIl5fJOwYzyZW0d8SOpthrLcE-2BwFhdAaumNzwRmKXBTss-2FeJLS0FB5FOzAQM3Auqr3kPzUtCFAYRcURcBChEaaUrEsobzeZG3sUvWhgkT-2BrAXpYEfAEw1Q3AJA-3D-3D) | url | — | openphish | — | 70 |
+| [`hxxp://xfinity-signin-page-102500[.]weeblysite[.]com/`](https://www.virustotal.com/gui/search/http%3A%2F%2Fxfinity-signin-page-102500.weeblysite.com%2F) | url | — | openphish | — | 70 |
+| [`hxxp://www[.]pasffg[.]weebly[.]com/`](https://www.virustotal.com/gui/search/http%3A%2F%2Fwww.pasffg.weebly.com%2F) | url | — | openphish | — | 70 |
+| [`hxxps://www[.]register-facebook[.]blogspot[.]com/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.register-facebook.blogspot.com%2F) | url | — | openphish | — | 70 |
+| [`hxxps://www[.]roblox[.]com[.]pt/users/666301220246/profile`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.roblox.com.pt%2Fusers%2F666301220246%2Fprofile) | url | — | openphish | — | 70 |
+| [`hxxp://new-web-netcoins[.]square[.]site/`](https://www.virustotal.com/gui/search/http%3A%2F%2Fnew-web-netcoins.square.site%2F) | url | — | openphish | — | 70 |
+| [`hxxps://www[.]i-instagram[.]pl/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.i-instagram.pl%2F) | url | — | openphish | — | 70 |
+| [`hxxps://missiramshahzadi9-code[.]github[.]io/netflix-clone-/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fmissiramshahzadi9-code.github.io%2Fnetflix-clone-%2F) | url | — | openphish | — | 70 |
+| [`hxxps://facechatting[.]github[.]io/facebackv[.]com/`](https://www.virustotal.com/gui/search/https%3A%2F%2Ffacechatting.github.io%2Ffacebackv.com%2F) | url | — | openphish | — | 70 |
+| [`hxxps://program-26[.]my[.]id/pasti/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fprogram-26.my.id%2Fpasti%2F) | url | — | openphish | — | 70 |
+| [`hxxps://4t523efeo-szmzpvnihl-5db39txn-5507wdhv93[.]pages[.]dev/`](https://www.virustotal.com/gui/search/https%3A%2F%2F4t523efeo-szmzpvnihl-5db39txn-5507wdhv93.pages.dev%2F) | url | — | openphish | — | 70 |
+| [`hxxp://54454649-nx5c7elgux-hnigiutfz-3272315102[.]pages[.]dev/`](https://www.virustotal.com/gui/search/http%3A%2F%2F54454649-nx5c7elgux-hnigiutfz-3272315102.pages.dev%2F) | url | — | openphish | — | 70 |
 ---
 
 <sub>Generated by [threat-intel-pipeline](https://github.com/Enendugodwin/Threat-Intelligence-Platform) · Sources: URLhaus, Feodo Tracker, ThreatFox, Tor Project, AlienVault OTX · Indicators are defanged for safe display · Outputs: `dist/stix/bundle.json`, `dist/sigma/`, `dist/suricata/ti.rules`, `dist/iocs.csv`, `dist/tor/tor_nodes.txt` (published as the workflow artifact `threat-intel-output`).</sub>
