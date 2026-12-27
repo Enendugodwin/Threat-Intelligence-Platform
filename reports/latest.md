@@ -1,11 +1,11 @@
-# Threat Intel Pulse — 2026-12-26
+# Threat Intel Pulse — 2026-12-27
 
-**Window:** last 7 days · **Generated:** 2026-12-26T22:08:29Z UTC
+**Window:** last 7 days · **Generated:** 2026-12-27T06:06:33Z UTC
 
 | Metric | Value |
 | --- | --- |
-| Indicators tracked | 69718 |
-| New in window | 13453 |
+| Indicators tracked | 70373 |
+| New in window | 13291 |
 | Malware families (annotated) | 20 |
 | ATT&CK techniques (heuristic) | 23 |
 
@@ -14,38 +14,38 @@
 | Feed | Indicators this run | Status |
 | --- | --- | --- |
 | feodo | 5 | ok |
-| openphish | 300 | ok |
+| openphish | 284 | ok |
 | circl | 314 | ok |
-| tor | 10680 | ok |
+| tor | 10662 | ok |
 | blocklist_de | 3000 | ok |
 | binarydefense | 2000 | ok |
-| greensnow | 1822 | ok |
+| greensnow | 2000 | ok |
 | phishing_army | 3000 | ok |
 | et_compromised | 1000 | ok |
 | urlhaus_filter | 5000 | ok |
-| tweetfeed | 2493 | ok |
+| tweetfeed | 2238 | ok |
 
 ## Indicators by type
 
 | Type | Total | New |
 | --- | --- | --- |
-| ipv4 | 45130 | 7900 |
-| url | 12364 | 4067 |
-| domain | 7227 | 1110 |
-| ipv6 | 3845 | 122 |
-| sha256 | 926 | 200 |
+| ipv4 | 45569 | 7820 |
+| url | 12526 | 3970 |
+| domain | 7272 | 1125 |
+| ipv6 | 3847 | 120 |
+| sha256 | 933 | 202 |
 | md5 | 226 | 54 |
 
 ## Tor relay / exit nodes
 
 | Metric | Value |
 | --- | --- |
-| Nodes tracked | 13523 |
+| Nodes tracked | 13551 |
 | Exit nodes | 2799 |
-| Other relays | 10724 |
-| New in window | 769 |
+| Other relays | 10752 |
+| New in window | 758 |
 
-Sample (20 of 13523, source: Tor Project Onionoo):
+Sample (20 of 13551, source: Tor Project Onionoo):
 - `1[.]161[.]139[.]48`
 - `1[.]248[.]96[.]163`
 - `1[.]34[.]44[.]234`
@@ -72,7 +72,7 @@ Full list: `dist/tor/tor_nodes.txt` (in the `threat-intel-output` workflow artif
 
 | Family | Indicators | New | ATT&CK (heuristic) |
 | --- | --- | --- | --- |
-| ClickFix | 205 | 24 | — |
+| ClickFix | 205 | 22 | — |
 | ValleyRAT | 96 | 19 | — |
 | Magecart | 91 | 0 | — |
 | cryptoscam | 43 | 8 | — |
@@ -97,10 +97,10 @@ Full list: `dist/tor/tor_nodes.txt` (in the `threat-intel-output` workflow artif
 
 | Technique | Name | Tactics | Indicators |
 | --- | --- | --- | --- |
-| T1566 | Phishing | initial-access | 14756 |
-| T1566.002 | Spearphishing Link | initial-access | 14756 |
-| T1071.001 | Web Protocols | command-and-control | 53923 |
-| T1573 | Encrypted Channel | command-and-control | 5563 |
+| T1566 | Phishing | initial-access | 14929 |
+| T1566.002 | Spearphishing Link | initial-access | 14929 |
+| T1071.001 | Web Protocols | command-and-control | 54401 |
+| T1573 | Encrypted Channel | command-and-control | 5645 |
 | T1552.001 | Credentials In Files | credential-access | 206 |
 | T1555 | Credentials from Password Stores | credential-access | 206 |
 | T1567 | Exfiltration Over Web Service | exfiltration | 206 |
@@ -125,31 +125,31 @@ Full list: `dist/tor/tor_nodes.txt` (in the `threat-intel-output` workflow artif
 
 | Indicator (defanged) | Type | Family | Sources | First seen | Confidence |
 | --- | --- | --- | --- | --- | --- |
-| [`hxxps://binance[.]crn452t99[.]support/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fbinance.crn452t99.support%2F) | url | — | openphish | — | 70 |
-| [`hxxps://www[.]roblox[.]com[.]ss/communities/3086969899/GiveawayGroup`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.roblox.com.ss%2Fcommunities%2F3086969899%2FGiveawayGroup) | url | — | openphish | — | 70 |
-| [`hxxp://www[.]tailwind-facebook-project[.]vercel[.]app/`](https://www.virustotal.com/gui/search/http%3A%2F%2Fwww.tailwind-facebook-project.vercel.app%2F) | url | — | openphish | — | 70 |
-| [`hxxp://www[.]facebook-eight-orcin[.]vercel[.]app/`](https://www.virustotal.com/gui/search/http%3A%2F%2Fwww.facebook-eight-orcin.vercel.app%2F) | url | — | openphish | — | 70 |
-| [`hxxps://microsoft-customer-center[.]gitbook[.]io/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fmicrosoft-customer-center.gitbook.io%2F) | url | — | openphish | — | 70 |
-| [`hxxp://ripple-bank-ss[.]vercel[.]app/`](https://www.virustotal.com/gui/search/http%3A%2F%2Fripple-bank-ss.vercel.app%2F) | url | — | openphish | — | 70 |
-| [`hxxps://poshmark[.]3682941[.]shop/183250184`](https://www.virustotal.com/gui/search/https%3A%2F%2Fposhmark.3682941.shop%2F183250184) | url | — | openphish | — | 70 |
-| [`hxxps://www[.]rbcroyalbank[.]vercel[.]app/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.rbcroyalbank.vercel.app%2F) | url | — | openphish | — | 70 |
-| [`hxxps://facebooklogin19[.]blogspot[.]com/`](https://www.virustotal.com/gui/search/https%3A%2F%2Ffacebooklogin19.blogspot.com%2F) | url | — | openphish | — | 70 |
-| [`hxxps://www[.]facebooklogin19[.]blogspot[.]com/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.facebooklogin19.blogspot.com%2F) | url | — | openphish | — | 70 |
-| [`hxxp://ficohsahnseguro[.]vercel[.]app/home[.]html/`](https://www.virustotal.com/gui/search/http%3A%2F%2Fficohsahnseguro.vercel.app%2Fhome.html%2F) | url | — | openphish | — | 70 |
-| [`hxxp://www[.]infoshopee28[.]blogspot[.]com/`](https://www.virustotal.com/gui/search/http%3A%2F%2Fwww.infoshopee28.blogspot.com%2F) | url | — | openphish | — | 70 |
-| [`hxxp://www[.]ledgerlatestupdates[.]com/`](https://www.virustotal.com/gui/search/http%3A%2F%2Fwww.ledgerlatestupdates.com%2F) | url | — | openphish | — | 70 |
-| [`hxxp://www[.]bellmailupdateavailable[.]weebly[.]com/`](https://www.virustotal.com/gui/search/http%3A%2F%2Fwww.bellmailupdateavailable.weebly.com%2F) | url | — | openphish | — | 70 |
-| [`hxxps://apple-security[.]app/aU3V36/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fapple-security.app%2FaU3V36%2F) | url | — | openphish | — | 70 |
-| [`hxxps://www[.]facebook-sa[.]blogspot[.]com/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.facebook-sa.blogspot.com%2F) | url | — | openphish | — | 70 |
-| [`hxxps://goo[.]su/Rot8U`](https://www.virustotal.com/gui/search/https%3A%2F%2Fgoo.su%2FRot8U) | url | — | openphish | — | 70 |
-| [`hxxps://testwalid47-code[.]github[.]io/rbxo/`](https://www.virustotal.com/gui/search/https%3A%2F%2Ftestwalid47-code.github.io%2Frbxo%2F) | url | — | openphish | — | 70 |
-| [`hxxps://sanatxtripathi[.]github[.]io/Sem_1_Project_E-commerce/clone[.]html`](https://www.virustotal.com/gui/search/https%3A%2F%2Fsanatxtripathi.github.io%2FSem_1_Project_E-commerce%2Fclone.html) | url | — | openphish | — | 70 |
-| [`hxxps://qcc-v4o-q91w-o7m-397hs-lgy[.]pages[.]dev/send_appeal_request/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fqcc-v4o-q91w-o7m-397hs-lgy.pages.dev%2Fsend_appeal_request%2F) | url | — | openphish | — | 70 |
-| [`hxxps://member27[.]business-partner-center[.]com/meta[.]html`](https://www.virustotal.com/gui/search/https%3A%2F%2Fmember27.business-partner-center.com%2Fmeta.html) | url | — | openphish | — | 70 |
-| [`hxxps://ggbrosceip[.]github[.]io/Ig-pagesj/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fggbrosceip.github.io%2FIg-pagesj%2F) | url | — | openphish | — | 70 |
-| [`hxxps://pagina-facebook[.]vercel[.]app/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fpagina-facebook.vercel.app%2F) | url | — | openphish | — | 70 |
-| [`hxxps://www[.]kraken[.]plat-forme[.]com/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.kraken.plat-forme.com%2F) | url | — | openphish | — | 70 |
-| [`hxxp://juhipanday84-beep[.]github[.]io/Netflix-Clone`](https://www.virustotal.com/gui/search/http%3A%2F%2Fjuhipanday84-beep.github.io%2FNetflix-Clone) | url | — | openphish | — | 70 |
+| [`hxxps://balkavi-zurmelo-cu20[.]pages[.]dev/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fbalkavi-zurmelo-cu20.pages.dev%2F) | url | — | openphish | — | 70 |
+| [`hxxps://balkumo-ravzari-cu20[.]pages[.]dev/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fbalkumo-ravzari-cu20.pages.dev%2F) | url | — | openphish | — | 70 |
+| [`hxxps://balkori-vazdumi-cu19[.]pages[.]dev/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fbalkori-vazdumi-cu19.pages.dev%2F) | url | — | openphish | — | 70 |
+| [`hxxps://balkeri-zumvani-cu19[.]pages[.]dev/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fbalkeri-zumvani-cu19.pages.dev%2F) | url | — | openphish | — | 70 |
+| [`hxxps://balkumo-zernavi-cu19[.]pages[.]dev/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fbalkumo-zernavi-cu19.pages.dev%2F) | url | — | openphish | — | 70 |
+| [`hxxps://balkori-zendumo-cu20[.]pages[.]dev/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fbalkori-zendumo-cu20.pages.dev%2F) | url | — | openphish | — | 70 |
+| [`hxxp://www[.]shopee661[.]blogspot[.]com/`](https://www.virustotal.com/gui/search/http%3A%2F%2Fwww.shopee661.blogspot.com%2F) | url | — | openphish | — | 70 |
+| [`hxxp://roblox[.]com[.]ss/communities/3260715211/TelanthricTTD`](https://www.virustotal.com/gui/search/http%3A%2F%2Froblox.com.ss%2Fcommunities%2F3260715211%2FTelanthricTTD) | url | — | openphish | — | 70 |
+| [`hxxps://accounts-e58773c1[.]ghapsiingapore[.]workers[.]dev/`](https://www.virustotal.com/gui/search/https%3A%2F%2Faccounts-e58773c1.ghapsiingapore.workers.dev%2F) | url | — | openphish | — | 70 |
+| [`hxxps://undianshopeeramadhan2020[.]blogspot[.]com/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fundianshopeeramadhan2020.blogspot.com%2F) | url | — | openphish | — | 70 |
+| [`hxxp://pemenangshopee324[.]blogspot[.]com/`](https://www.virustotal.com/gui/search/http%3A%2F%2Fpemenangshopee324.blogspot.com%2F) | url | — | openphish | — | 70 |
+| [`hxxps://facebook-channel[.]blogspot[.]com/`](https://www.virustotal.com/gui/search/https%3A%2F%2Ffacebook-channel.blogspot.com%2F) | url | — | openphish | — | 70 |
+| [`hxxps://instagram-login-clone-three[.]vercel[.]app/`](https://www.virustotal.com/gui/search/https%3A%2F%2Finstagram-login-clone-three.vercel.app%2F) | url | — | openphish | — | 70 |
+| [`hxxps://www[.]instagram-login-clone-three[.]vercel[.]app/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.instagram-login-clone-three.vercel.app%2F) | url | — | openphish | — | 70 |
+| [`hxxp://faceb00kloginpage[.]blogspot[.]com/?m=1`](https://www.virustotal.com/gui/search/http%3A%2F%2Ffaceb00kloginpage.blogspot.com%2F%3Fm%3D1) | url | — | openphish | — | 70 |
+| [`hxxps://www[.]instagram-teal[.]vercel[.]app/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.instagram-teal.vercel.app%2F) | url | — | openphish | — | 70 |
+| [`hxxps://www[.]instagram-clone-amber[.]vercel[.]app/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.instagram-clone-amber.vercel.app%2F) | url | — | openphish | — | 70 |
+| [`hxxps://instagram-clone-amber[.]vercel[.]app/`](https://www.virustotal.com/gui/search/https%3A%2F%2Finstagram-clone-amber.vercel.app%2F) | url | — | openphish | — | 70 |
+| [`hxxps://rakuview[.]trade/`](https://www.virustotal.com/gui/search/https%3A%2F%2Frakuview.trade%2F) | url | — | openphish | — | 70 |
+| [`hxxps://m365[.]cloud[.]microsoft[.]go[.]fivestarpf[.]com/?trysignin=0`](https://www.virustotal.com/gui/search/https%3A%2F%2Fm365.cloud.microsoft.go.fivestarpf.com%2F%3Ftrysignin%3D0) | url | — | openphish | — | 70 |
+| [`hxxps://www[.]office[.]com[.]go[.]fivestarpf[.]com/landingv2`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.office.com.go.fivestarpf.com%2Flandingv2) | url | — | openphish | — | 70 |
+| [`hxxp://to[.]lk/TeuyOv`](https://www.virustotal.com/gui/search/http%3A%2F%2Fto.lk%2FTeuyOv) | url | — | openphish | — | 70 |
+| [`hxxps://www[.]roblox[.]com[.]ss/users/8053293013/profile`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.roblox.com.ss%2Fusers%2F8053293013%2Fprofile) | url | — | openphish | — | 70 |
+| [`hxxps://rbcroyalbank[.]vercel[.]app/client/login`](https://www.virustotal.com/gui/search/https%3A%2F%2Frbcroyalbank.vercel.app%2Fclient%2Flogin) | url | — | openphish | — | 70 |
+| [`hxxp://ba7gh-0qw-w1no-38d7a-12122026-aa[.]pages[.]dev/`](https://www.virustotal.com/gui/search/http%3A%2F%2Fba7gh-0qw-w1no-38d7a-12122026-aa.pages.dev%2F) | url | — | openphish | — | 70 |
 ---
 
 <sub>Generated by [threat-intel-pipeline](https://github.com/Enendugodwin/Threat-Intelligence-Platform) · Sources: URLhaus, Feodo Tracker, ThreatFox, Tor Project, AlienVault OTX · Indicators are defanged for safe display · Outputs: `dist/stix/bundle.json`, `dist/sigma/`, `dist/suricata/ti.rules`, `dist/iocs.csv`, `dist/tor/tor_nodes.txt` (published as the workflow artifact `threat-intel-output`).</sub>
