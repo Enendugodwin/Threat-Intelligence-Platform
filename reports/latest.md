@@ -1,11 +1,11 @@
 # Threat Intel Pulse — 2026-12-27
 
-**Window:** last 7 days · **Generated:** 2026-12-27T13:42:30Z UTC
+**Window:** last 7 days · **Generated:** 2026-12-27T22:30:48Z UTC
 
 | Metric | Value |
 | --- | --- |
-| Indicators tracked | 69657 |
-| New in window | 13081 |
+| Indicators tracked | 70169 |
+| New in window | 13060 |
 | Malware families (annotated) | 20 |
 | ATT&CK techniques (heuristic) | 23 |
 
@@ -16,36 +16,36 @@
 | feodo | 5 | ok |
 | openphish | 273 | ok |
 | circl | 314 | ok |
-| tor | 10666 | ok |
+| tor | 10673 | ok |
 | blocklist_de | 3000 | ok |
 | binarydefense | 2000 | ok |
-| greensnow | 2000 | ok |
+| greensnow | 1964 | ok |
 | phishing_army | 3000 | ok |
 | et_compromised | 1000 | ok |
 | urlhaus_filter | 5000 | ok |
-| tweetfeed | 2366 | ok |
+| tweetfeed | 2412 | ok |
 
 ## Indicators by type
 
 | Type | Total | New |
 | --- | --- | --- |
-| ipv4 | 45245 | 7667 |
-| url | 12264 | 3926 |
-| domain | 7175 | 1116 |
-| ipv6 | 3843 | 117 |
-| sha256 | 910 | 201 |
-| md5 | 220 | 54 |
+| ipv4 | 45603 | 7633 |
+| url | 12330 | 3950 |
+| domain | 7242 | 1113 |
+| ipv6 | 3848 | 119 |
+| sha256 | 921 | 190 |
+| md5 | 225 | 55 |
 
 ## Tor relay / exit nodes
 
 | Metric | Value |
 | --- | --- |
-| Nodes tracked | 13538 |
-| Exit nodes | 2796 |
-| Other relays | 10742 |
+| Nodes tracked | 13562 |
+| Exit nodes | 2798 |
+| Other relays | 10764 |
 | New in window | 750 |
 
-Sample (20 of 13538, source: Tor Project Onionoo):
+Sample (20 of 13562, source: Tor Project Onionoo):
 - `1[.]161[.]139[.]48`
 - `1[.]248[.]96[.]163`
 - `1[.]34[.]44[.]234`
@@ -72,12 +72,12 @@ Full list: `dist/tor/tor_nodes.txt` (in the `threat-intel-output` workflow artif
 
 | Family | Indicators | New | ATT&CK (heuristic) |
 | --- | --- | --- | --- |
-| ClickFix | 207 | 24 | — |
+| ClickFix | 207 | 19 | — |
 | ValleyRAT | 96 | 19 | — |
 | Magecart | 91 | 0 | — |
 | cryptoscam | 43 | 0 | — |
 | Kimsuky | 36 | 2 | — |
-| AiTM | 33 | 8 | — |
+| AiTM | 33 | 4 | — |
 | AsyncRAT | 15 | 0 | T1566.001, T1547.001, T1056.001, T1113, T1071.001 |
 | infostealer | 13 | 8 | — |
 | DPRK | 9 | 0 | — |
@@ -97,9 +97,9 @@ Full list: `dist/tor/tor_nodes.txt` (in the `threat-intel-output` workflow artif
 
 | Technique | Name | Tactics | Indicators |
 | --- | --- | --- | --- |
-| T1566 | Phishing | initial-access | 14747 |
-| T1566.002 | Spearphishing Link | initial-access | 14747 |
-| T1071.001 | Web Protocols | command-and-control | 53891 |
+| T1566 | Phishing | initial-access | 14772 |
+| T1566.002 | Spearphishing Link | initial-access | 14772 |
+| T1071.001 | Web Protocols | command-and-control | 54362 |
 | T1573 | Encrypted Channel | command-and-control | 5623 |
 | T1552.001 | Credentials In Files | credential-access | 184 |
 | T1555 | Credentials from Password Stores | credential-access | 184 |
