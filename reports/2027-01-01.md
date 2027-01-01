@@ -1,11 +1,11 @@
 # Threat Intel Pulse — 2027-01-01
 
-**Window:** last 7 days · **Generated:** 2027-01-01T07:19:29Z UTC
+**Window:** last 7 days · **Generated:** 2027-01-01T20:09:29Z UTC
 
 | Metric | Value |
 | --- | --- |
-| Indicators tracked | 70792 |
-| New in window | 12598 |
+| Indicators tracked | 70264 |
+| New in window | 12596 |
 | Malware families (annotated) | 20 |
 | ATT&CK techniques (heuristic) | 23 |
 
@@ -16,36 +16,36 @@
 | feodo | 5 | ok |
 | openphish | 300 | ok |
 | circl | 314 | ok |
-| tor | 10714 | ok |
+| tor | 10729 | ok |
 | blocklist_de | 3000 | ok |
 | binarydefense | 828 | ok |
-| greensnow | 2000 | ok |
+| greensnow | 1903 | ok |
 | phishing_army | 3000 | ok |
 | et_compromised | 1000 | ok |
 | urlhaus_filter | 5000 | ok |
-| tweetfeed | 1855 | ok |
+| tweetfeed | 1932 | ok |
 
 ## Indicators by type
 
 | Type | Total | New |
 | --- | --- | --- |
-| ipv4 | 46371 | 8000 |
-| url | 12307 | 3252 |
-| domain | 7114 | 922 |
-| ipv6 | 3877 | 175 |
-| sha256 | 872 | 182 |
-| md5 | 251 | 67 |
+| ipv4 | 46106 | 7995 |
+| url | 12087 | 3225 |
+| domain | 7058 | 934 |
+| ipv6 | 3885 | 186 |
+| sha256 | 871 | 184 |
+| md5 | 257 | 72 |
 
 ## Tor relay / exit nodes
 
 | Metric | Value |
 | --- | --- |
-| Nodes tracked | 13614 |
-| Exit nodes | 2806 |
-| Other relays | 10808 |
-| New in window | 880 |
+| Nodes tracked | 13409 |
+| Exit nodes | 2626 |
+| Other relays | 10783 |
+| New in window | 897 |
 
-Sample (20 of 13614, source: Tor Project Onionoo):
+Sample (20 of 13409, source: Tor Project Onionoo):
 - `1[.]248[.]96[.]163`
 - `1[.]34[.]44[.]234`
 - `100[.]1[.]74[.]22`
@@ -73,8 +73,8 @@ Full list: `dist/tor/tor_nodes.txt` (in the `threat-intel-output` workflow artif
 | Family | Indicators | New | ATT&CK (heuristic) |
 | --- | --- | --- | --- |
 | ClickFix | 245 | 60 | — |
-| ValleyRAT | 122 | 26 | — |
-| Magecart | 87 | 0 | — |
+| ValleyRAT | 120 | 26 | — |
+| Magecart | 85 | 0 | — |
 | Kimsuky | 36 | 0 | — |
 | AiTM | 33 | 0 | — |
 | cryptoscam | 18 | 0 | — |
@@ -97,17 +97,17 @@ Full list: `dist/tor/tor_nodes.txt` (in the `threat-intel-output` workflow artif
 
 | Technique | Name | Tactics | Indicators |
 | --- | --- | --- | --- |
-| T1566 | Phishing | initial-access | 14395 |
-| T1566.002 | Spearphishing Link | initial-access | 14395 |
-| T1071.001 | Web Protocols | command-and-control | 55403 |
-| T1573 | Encrypted Channel | command-and-control | 5613 |
+| T1566 | Phishing | initial-access | 14203 |
+| T1566.002 | Spearphishing Link | initial-access | 14203 |
+| T1071.001 | Web Protocols | command-and-control | 55064 |
+| T1573 | Encrypted Channel | command-and-control | 5611 |
 | T1056.001 | Keylogging | collection, credential-access | 178 |
-| T1552.001 | Credentials In Files | credential-access | 165 |
-| T1555 | Credentials from Password Stores | credential-access | 165 |
-| T1567 | Exfiltration Over Web Service | exfiltration | 165 |
-| T1486 | Data Encrypted for Impact | impact | 33 |
-| T1490 | Inhibit System Recovery | impact | 33 |
-| T1562.001 | Disable or Modify Tools | defense-evasion | 33 |
+| T1552.001 | Credentials In Files | credential-access | 164 |
+| T1555 | Credentials from Password Stores | credential-access | 164 |
+| T1567 | Exfiltration Over Web Service | exfiltration | 164 |
+| T1486 | Data Encrypted for Impact | impact | 29 |
+| T1490 | Inhibit System Recovery | impact | 29 |
+| T1562.001 | Disable or Modify Tools | defense-evasion | 29 |
 | T1566.001 | Spearphishing Attachment | initial-access | 21 |
 | T1547.001 | Registry Run Keys / Startup Folder | persistence, privilege-escalation | 16 |
 | T1113 | Screen Capture | collection | 15 |
@@ -128,28 +128,28 @@ Full list: `dist/tor/tor_nodes.txt` (in the `threat-intel-output` workflow artif
 | [`hxxps://hasanjamali[.]ir/invitee/download[.]html`](https://www.virustotal.com/gui/search/https%3A%2F%2Fhasanjamali.ir%2Finvitee%2Fdownload.html) | url | — | openphish, tweetfeed | 2026-12-31T06:00:58Z | 70 |
 | [`hxxps://hasanjamali[.]ir/invitee/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fhasanjamali.ir%2Finvitee%2F) | url | — | openphish, tweetfeed | 2026-12-31T02:57:35Z | 70 |
 | [`hxxps://onixone[.]com[.]co/UPDATE/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fonixone.com.co%2FUPDATE%2F) | url | — | openphish, tweetfeed | 2026-12-29T04:00:48Z | 70 |
-| [`hxxps://rpy2i-vz3-x5y9-qonss-01122026-hh[.]pages[.]dev/appeals/submit-appeal-form/return/appeals/submit-appeal-form/return/`](https://www.virustotal.com/gui/search/https%3A%2F%2Frpy2i-vz3-x5y9-qonss-01122026-hh.pages.dev%2Fappeals%2Fsubmit-appeal-form%2Freturn%2Fappeals%2Fsubmit-appeal-form%2Freturn%2F) | url | — | openphish | — | 70 |
-| [`hxxps://rulvuko-kavmari-zermelo[.]pages[.]dev/`](https://www.virustotal.com/gui/search/https%3A%2F%2Frulvuko-kavmari-zermelo.pages.dev%2F) | url | — | openphish | — | 70 |
-| [`hxxps://owa[.]inboxadmin[.]org/education_redirect_second?8c5781c2-7b1e-4035-b1d7-990e269e5380`](https://www.virustotal.com/gui/search/https%3A%2F%2Fowa.inboxadmin.org%2Feducation_redirect_second%3F8c5781c2-7b1e-4035-b1d7-990e269e5380) | url | — | openphish | — | 70 |
-| [`hxxps://owa[.]inboxadmin[.]org/secure/training/6422c2/8c5781c2-7b1e-4035-b1d7-990e269e5380/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fowa.inboxadmin.org%2Fsecure%2Ftraining%2F6422c2%2F8c5781c2-7b1e-4035-b1d7-990e269e5380%2F) | url | — | openphish | — | 70 |
-| [`hxxps://www[.]verification-portal-center[.]vercel[.]app/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.verification-portal-center.vercel.app%2F) | url | — | openphish | — | 70 |
-| [`hxxps://facebook-login-login[.]blogspot[.]com/`](https://www.virustotal.com/gui/search/https%3A%2F%2Ffacebook-login-login.blogspot.com%2F) | url | — | openphish | — | 70 |
-| [`hxxps://qwe-9zc[.]pages[.]dev/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fqwe-9zc.pages.dev%2F) | url | — | openphish | — | 70 |
-| [`hxxps://a[.]app-alrts[.]com/education_redirect_second?8c5781c2-7b1e-4035-b1d7-990e269e5380`](https://www.virustotal.com/gui/search/https%3A%2F%2Fa.app-alrts.com%2Feducation_redirect_second%3F8c5781c2-7b1e-4035-b1d7-990e269e5380) | url | — | openphish | — | 70 |
-| [`hxxps://a[.]app-alrts[.]com/education_redirect_second/8c5781c2-7b1e-4035-b1d7-990e269e5380`](https://www.virustotal.com/gui/search/https%3A%2F%2Fa.app-alrts.com%2Feducation_redirect_second%2F8c5781c2-7b1e-4035-b1d7-990e269e5380) | url | — | openphish | — | 70 |
-| [`hxxps://ebaymclaren-austin[.]eventshouse[.]app/?waid=6bc9fd8a3e4bb14e6204274b6d87e8ac7c9bf79f48669e8cc4a18c628c255b06994daab049299b4f3731e658f24e2ed0cb77601977abb84b7d3e262b59227596MTX6o%2FOTKSyB7cy%2FCWY3t5cyxPxaScFSYSdfCeXgjAo%3D`](https://www.virustotal.com/gui/search/https%3A%2F%2Febaymclaren-austin.eventshouse.app%2F%3Fwaid%3D6bc9fd8a3e4bb14e6204274b6d87e8ac7c9bf79f48669e8cc4a18c628c255b06994daab049299b4f3731e658f24e2ed0cb77601977abb84b7d3e262b59227596MTX6o%252FOTKSyB7cy%252FCWY3t5cyxPxaScFSYSdfCeXgjAo%253D) | url | — | openphish | — | 70 |
-| [`hxxps://prevaqf-6021318891-2d6dmpnn-3202855[.]pages[.]dev/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fprevaqf-6021318891-2d6dmpnn-3202855.pages.dev%2F) | url | — | openphish | — | 70 |
-| [`hxxps://netflix-clone-nine-ashy[.]vercel[.]app/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fnetflix-clone-nine-ashy.vercel.app%2F) | url | — | openphish | — | 70 |
-| [`hxxps://qdnsm-qhy-8cwf-1cw47-02-10-2026-hh[.]pages[.]dev/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fqdnsm-qhy-8cwf-1cw47-02-10-2026-hh.pages.dev%2F) | url | — | openphish | — | 70 |
-| [`hxxps://webmail[.]careerpostings[.]org/education_redirect_second?8c5781c2-7b1e-4035-b1d7-990e269e5380`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwebmail.careerpostings.org%2Feducation_redirect_second%3F8c5781c2-7b1e-4035-b1d7-990e269e5380) | url | — | openphish | — | 70 |
-| [`hxxps://sharepoint[.]securefiledrives[.]com/education_redirect_second?8c5781c2-7b1e-4035-b1d7-990e269e5380`](https://www.virustotal.com/gui/search/https%3A%2F%2Fsharepoint.securefiledrives.com%2Feducation_redirect_second%3F8c5781c2-7b1e-4035-b1d7-990e269e5380) | url | — | openphish | — | 70 |
-| [`hxxps://webmail[.]careerpostings[.]org/secure/training/6422c2/8c5781c2-7b1e-4035-b1d7-990e269e5380/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwebmail.careerpostings.org%2Fsecure%2Ftraining%2F6422c2%2F8c5781c2-7b1e-4035-b1d7-990e269e5380%2F) | url | — | openphish | — | 70 |
-| [`hxxps://sharepoint[.]securefiledrives[.]com/education_redirect_second/8c5781c2-7b1e-4035-b1d7-990e269e5380/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fsharepoint.securefiledrives.com%2Feducation_redirect_second%2F8c5781c2-7b1e-4035-b1d7-990e269e5380%2F) | url | — | openphish | — | 70 |
-| [`hxxps://trst-walet-en[.]pages[.]dev/`](https://www.virustotal.com/gui/search/https%3A%2F%2Ftrst-walet-en.pages.dev%2F) | url | — | openphish | — | 70 |
-| [`hxxps://newcfvl[.]pages[.]dev/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fnewcfvl.pages.dev%2F) | url | — | openphish | — | 70 |
-| [`hxxps://mzjias3ed[.]pages[.]dev/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fmzjias3ed.pages.dev%2F) | url | — | openphish | — | 70 |
-| [`hxxps://remaxresidential[.]pages[.]dev/AdobeEstate/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fremaxresidential.pages.dev%2FAdobeEstate%2F) | url | — | openphish | — | 70 |
-| [`hxxps://morzelo-kavdari-cu20[.]pages[.]dev/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fmorzelo-kavdari-cu20.pages.dev%2F) | url | — | openphish | — | 70 |
+| [`hxxp://kelmari-zovkelo-ravzani[.]pages[.]dev/`](https://www.virustotal.com/gui/search/http%3A%2F%2Fkelmari-zovkelo-ravzani.pages.dev%2F) | url | — | openphish | — | 70 |
+| [`hxxp://instagramfeed[.]pages[.]dev/`](https://www.virustotal.com/gui/search/http%3A%2F%2Finstagramfeed.pages.dev%2F) | url | — | openphish | — | 70 |
+| [`hxxps://7716dsboards-91123sttingsdvice[.]74-163-88-173[.]cpanel[.]site/?microcok`](https://www.virustotal.com/gui/search/https%3A%2F%2F7716dsboards-91123sttingsdvice.74-163-88-173.cpanel.site%2F%3Fmicrocok) | url | — | openphish | — | 70 |
+| [`hxxps://7716dsboards-91123sttingsdvice[.]74-163-88-173[.]cpanel[.]site/dash/microcoklogin[.]php?c_ds_na=FepdDMMLwLG9QFTeNyD27M6y5cqRS1XkzHuUpdtGGT&c_ds_no=%2A%2F%2A`](https://www.virustotal.com/gui/search/https%3A%2F%2F7716dsboards-91123sttingsdvice.74-163-88-173.cpanel.site%2Fdash%2Fmicrocoklogin.php%3Fc_ds_na%3DFepdDMMLwLG9QFTeNyD27M6y5cqRS1XkzHuUpdtGGT%26c_ds_no%3D%252A%252F%252A) | url | — | openphish | — | 70 |
+| [`hxxp://574839129[.]amplify[.]app/`](https://www.virustotal.com/gui/search/http%3A%2F%2F574839129.amplify.app%2F) | url | — | openphish | — | 70 |
+| [`hxxps://netflix[.]ativapp[.]us/login[.]php`](https://www.virustotal.com/gui/search/https%3A%2F%2Fnetflix.ativapp.us%2Flogin.php) | url | — | openphish | — | 70 |
+| [`hxxps://netflix[.]ativapp[.]us/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fnetflix.ativapp.us%2F) | url | — | openphish | — | 70 |
+| [`hxxps://www[.]activar-124-198-132-135[.]sslip[.]io/wps[.]portal`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.activar-124-198-132-135.sslip.io%2Fwps.portal) | url | — | openphish | — | 70 |
+| [`hxxps://www[.]activar-124-198-132-135[.]sslip[.]io/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.activar-124-198-132-135.sslip.io%2F) | url | — | openphish | — | 70 |
+| [`hxxps://www[.]facebookloginapp[.]blogspot[.]com/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.facebookloginapp.blogspot.com%2F) | url | — | openphish | — | 70 |
+| [`hxxps://melrox-sinter-biz-darvik-gelvon-sp7ct12[.]pages[.]dev/rtyu-iopj-qewr-thjm/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fmelrox-sinter-biz-darvik-gelvon-sp7ct12.pages.dev%2Frtyu-iopj-qewr-thjm%2F) | url | — | openphish | — | 70 |
+| [`hxxps://www[.]roblox[.]com[.]ss/users/2270432306/profile`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.roblox.com.ss%2Fusers%2F2270432306%2Fprofile) | url | — | openphish | — | 70 |
+| [`hxxps://hedoesnotcareaboutyou[.]com/login-check[.]html`](https://www.virustotal.com/gui/search/https%3A%2F%2Fhedoesnotcareaboutyou.com%2Flogin-check.html) | url | — | openphish | — | 70 |
+| [`hxxps://billing[.]verify-netflix[.]com/billing`](https://www.virustotal.com/gui/search/https%3A%2F%2Fbilling.verify-netflix.com%2Fbilling) | url | — | openphish | — | 70 |
+| [`hxxp://esl-org-msg-claim-verify[.]cfd/`](https://www.virustotal.com/gui/search/http%3A%2F%2Fesl-org-msg-claim-verify.cfd%2F) | url | — | openphish | — | 70 |
+| [`hxxps://webapps-suitestrezer[.]systeme[.]io/eng-start`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwebapps-suitestrezer.systeme.io%2Feng-start) | url | — | openphish | — | 70 |
+| [`hxxps://www[.]roblox[.]com[.]pt/users/736829475892/profile`](https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.roblox.com.pt%2Fusers%2F736829475892%2Fprofile) | url | — | openphish | — | 70 |
+| [`hxxp://rfp-docs[.]amplify[.]app/`](https://www.virustotal.com/gui/search/http%3A%2F%2Frfp-docs.amplify.app%2F) | url | — | openphish | — | 70 |
+| [`hxxps://chat-whatsapp-verif[.]vercel[.]app/`](https://www.virustotal.com/gui/search/https%3A%2F%2Fchat-whatsapp-verif.vercel.app%2F) | url | — | openphish | — | 70 |
+| [`hxxps://lty47-owx-wc9s-u03k1-29-09-2026-hh[.]pages[.]dev/appeal_form`](https://www.virustotal.com/gui/search/https%3A%2F%2Flty47-owx-wc9s-u03k1-29-09-2026-hh.pages.dev%2Fappeal_form) | url | — | openphish | — | 70 |
+| [`hxxps://lty47-owx-wc9s-u03k1-29-09-2026-hh[.]pages[.]dev/rtyu-iopj-qewr-thjm/`](https://www.virustotal.com/gui/search/https%3A%2F%2Flty47-owx-wc9s-u03k1-29-09-2026-hh.pages.dev%2Frtyu-iopj-qewr-thjm%2F) | url | — | openphish | — | 70 |
+| [`hxxps://51c015ee[.]adobesecureportal[.]pages[.]dev/`](https://www.virustotal.com/gui/search/https%3A%2F%2F51c015ee.adobesecureportal.pages.dev%2F) | url | — | openphish | — | 70 |
 ---
 
 <sub>Generated by [threat-intel-pipeline](https://github.com/Enendugodwin/Threat-Intelligence-Platform) · Sources: URLhaus, Feodo Tracker, ThreatFox, Tor Project, AlienVault OTX · Indicators are defanged for safe display · Outputs: `dist/stix/bundle.json`, `dist/sigma/`, `dist/suricata/ti.rules`, `dist/iocs.csv`, `dist/tor/tor_nodes.txt` (published as the workflow artifact `threat-intel-output`).</sub>
