@@ -16,7 +16,7 @@
 <meta name="description" content="Threat intelligence dashboard: aggregated indicators, ATT&CK coverage, Tor nodes and detection exports.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="favicon.svg">
-<title>Report 2027-01-01 &mdash; Threat Intel Pipeline</title>
+<title>Report 2027-01-02 &mdash; Threat Intel Pipeline</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Fira+Sans:wght@300;400;500;600;700&display=swap">
@@ -304,10 +304,10 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
       <span>THREAT<span class="accent">INTEL</span> // PIPELINE</span>
     </a>
     <span class="header-meta">
-      <span><span class="status-dot" aria-hidden="true"></span>70264 indicators</span>
-      <span>722 new / 26853 updated last run &middot; 12596 new / 7d</span>
+      <span><span class="status-dot" aria-hidden="true"></span>70073 indicators</span>
+      <span>622 new / 26467 updated last run &middot; 12585 new / 7d</span>
       <span>11/11 feeds &middot; 4 optional &middot; 20d retention</span>
-      <span>sync 2027-01-01T20:09:32Z</span>
+      <span>sync 2027-01-02T06:50:58Z</span>
     </span>
     <nav aria-label="Sections">
       <a href="index.html">Overview</a>
@@ -336,7 +336,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
 <div class="page-heading">
   <div>
     <h1 class="page-title">Threat Intel Pulse</h1>
-    <p class="muted">Window: last 7 days &middot; Generated: 2027-01-01T20:09:32Z UTC</p>
+    <p class="muted">Window: last 7 days &middot; Generated: 2027-01-02T06:50:58Z UTC</p>
   </div>
   <div class="page-actions no-print">
     <details class="export-menu">
@@ -357,18 +357,18 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
 <section class="cards" aria-label="Key metrics">
   <div class="card">
     <div class="card-head"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg>Indicators tracked</div>
-    <span class="num">70264</span>
+    <span class="num">70073</span>
     <span class="card-sub">15 at confidence &ge; 80</span>
   </div>
   <div class="card">
     <div class="card-head"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>New this run</div>
-    <span class="num">722</span>
-    <span class="card-sub">26853 updated &middot; 1250 purged &middot; 20d retention</span>
+    <span class="num">622</span>
+    <span class="card-sub">26467 updated &middot; 813 purged &middot; 20d retention</span>
   </div>
   <div class="card">
     <div class="card-head"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l2.5-6 4.5 12 2.5-6H21"/></svg>Last 7 days</div>
-    <span class="num">12596</span>
-    <span class="card-sub">446502 updated &middot; 16 sync run(s)</span>
+    <span class="num">12585</span>
+    <span class="card-sub">444358 updated &middot; 16 sync run(s)</span>
   </div>
   <div class="card">
     <div class="card-head"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l2.5-6 4.5 12 2.5-6H21"/></svg>Feeds healthy</div>
@@ -393,7 +393,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
   <div class="card">
     <div class="card-head"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/><path d="M4 4l16 16"/></svg>Tor nodes</div>
     <span class="num">13409</span>
-    <span class="card-sub">2626 exits / 10783 relays</span>
+    <span class="card-sub">2622 exits / 10787 relays</span>
   </div>
 </section>
 
@@ -415,8 +415,8 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
         </tr>
         <tr>
           <td><code>OpenPhish</code></td>
-          <td class="num-cell">300</td>
-          <td class="num-cell">0</td>
+          <td class="num-cell">251</td>
+          <td class="num-cell">-49</td>
           <td class="num-cell">0.0s</td>
           <td>
 <span class="pill ok">ok</span>          </td>
@@ -425,15 +425,15 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
           <td><code>CIRCL MISP</code></td>
           <td class="num-cell">314</td>
           <td class="num-cell">0</td>
-          <td class="num-cell">4.1s</td>
+          <td class="num-cell">4.5s</td>
           <td>
 <span class="pill ok">ok</span>          </td>
         </tr>
         <tr>
           <td><code>Tor Project</code></td>
-          <td class="num-cell">10729</td>
-          <td class="num-cell">+15</td>
-          <td class="num-cell">2.3s</td>
+          <td class="num-cell">10741</td>
+          <td class="num-cell">+12</td>
+          <td class="num-cell">2.2s</td>
           <td>
 <span class="pill ok">ok</span>          </td>
         </tr>
@@ -447,17 +447,17 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
         </tr>
         <tr>
           <td><code>Binary Defense</code></td>
-          <td class="num-cell">828</td>
-          <td class="num-cell">0</td>
+          <td class="num-cell">383</td>
+          <td class="num-cell">-445</td>
           <td class="num-cell">0.5s</td>
           <td>
 <span class="pill ok">ok</span>          </td>
         </tr>
         <tr>
           <td><code>GreenSnow</code></td>
-          <td class="num-cell">1903</td>
-          <td class="num-cell">-97</td>
-          <td class="num-cell">4.2s</td>
+          <td class="num-cell">2000</td>
+          <td class="num-cell">+97</td>
+          <td class="num-cell">0.9s</td>
           <td>
 <span class="pill ok">ok</span>          </td>
         </tr>
@@ -465,7 +465,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
           <td><code>Phishing Army</code></td>
           <td class="num-cell">3000</td>
           <td class="num-cell">0</td>
-          <td class="num-cell">0.3s</td>
+          <td class="num-cell">0.2s</td>
           <td>
 <span class="pill ok">ok</span>          </td>
         </tr>
@@ -487,8 +487,8 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
         </tr>
         <tr>
           <td><code>TweetFeed</code></td>
-          <td class="num-cell">1932</td>
-          <td class="num-cell">+77</td>
+          <td class="num-cell">1864</td>
+          <td class="num-cell">-68</td>
           <td class="num-cell">0.1s</td>
           <td>
 <span class="pill ok">ok</span>          </td>
@@ -496,7 +496,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
       </tbody>
     </table>
   </div>
-  <p class="muted">Last run 2027-01-01T20:09:21Z UTC &middot; &Delta; compares with the previous run &middot; indicators older than 20 days are purged (1250 in the last run).</p>
+  <p class="muted">Last run 2027-01-02T06:50:47Z UTC &middot; &Delta; compares with the previous run &middot; indicators older than 20 days are purged (813 in the last run).</p>
 <p class="muted">Optional keyed feeds not configured: URLhaus, ThreatFox, MalwareBazaar, AlienVault OTX. They are excluded from the health count; set the matching key in the repository secrets to include them.</p></section>
 
 <section>
@@ -505,32 +505,32 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
   <div class="bar-row">
     <span class="bar-label"><a href="iocs-ipv4.html">ipv4</a></span>
     <span class="bar-track" aria-hidden="true"><span class="bar-fill" style="width: 100.0%"></span></span>
-    <span class="bar-value">46106 <span class="new">+7995</span></span>
+    <span class="bar-value">45850 <span class="new">+8004</span></span>
   </div>
   <div class="bar-row">
     <span class="bar-label"><a href="iocs-url.html">url</a></span>
-    <span class="bar-track" aria-hidden="true"><span class="bar-fill" style="width: 26.2%"></span></span>
-    <span class="bar-value">12087 <span class="new">+3225</span></span>
+    <span class="bar-track" aria-hidden="true"><span class="bar-fill" style="width: 26.4%"></span></span>
+    <span class="bar-value">12124 <span class="new">+3208</span></span>
   </div>
   <div class="bar-row">
     <span class="bar-label"><a href="iocs-domain.html">domain</a></span>
-    <span class="bar-track" aria-hidden="true"><span class="bar-fill" style="width: 15.3%"></span></span>
-    <span class="bar-value">7058 <span class="new">+934</span></span>
+    <span class="bar-track" aria-hidden="true"><span class="bar-fill" style="width: 15.4%"></span></span>
+    <span class="bar-value">7075 <span class="new">+932</span></span>
   </div>
   <div class="bar-row">
     <span class="bar-label"><a href="iocs-ipv6.html">ipv6</a></span>
-    <span class="bar-track" aria-hidden="true"><span class="bar-fill" style="width: 8.4%"></span></span>
-    <span class="bar-value">3885 <span class="new">+186</span></span>
+    <span class="bar-track" aria-hidden="true"><span class="bar-fill" style="width: 8.5%"></span></span>
+    <span class="bar-value">3888 <span class="new">+184</span></span>
   </div>
   <div class="bar-row">
     <span class="bar-label"><a href="iocs-sha256.html">sha256</a></span>
     <span class="bar-track" aria-hidden="true"><span class="bar-fill" style="width: 1.9%"></span></span>
-    <span class="bar-value">871 <span class="new">+184</span></span>
+    <span class="bar-value">879 <span class="new">+186</span></span>
   </div>
   <div class="bar-row">
     <span class="bar-label"><a href="iocs-md5.html">md5</a></span>
     <span class="bar-track" aria-hidden="true"><span class="bar-fill" style="width: 0.6%"></span></span>
-    <span class="bar-value">257 <span class="new">+72</span></span>
+    <span class="bar-value">257 <span class="new">+71</span></span>
   </div>
 </div>
 
@@ -544,15 +544,15 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
         <tr><th scope="col">Source</th><th scope="col" class="num-col">Indicators</th></tr>
       </thead>
       <tbody>
-        <tr><td><code>blocklist_de</code></td><td class="num-cell">14408</td></tr>
+        <tr><td><code>blocklist_de</code></td><td class="num-cell">14220</td></tr>
         <tr><td><code>tor</code></td><td class="num-cell">13409</td></tr>
-        <tr><td><code>greensnow</code></td><td class="num-cell">11948</td></tr>
-        <tr><td><code>openphish</code></td><td class="num-cell">8568</td></tr>
-        <tr><td><code>tweetfeed</code></td><td class="num-cell">8224</td></tr>
-        <tr><td><code>urlhaus_filter</code></td><td class="num-cell">6244</td></tr>
-        <tr><td><code>binarydefense</code></td><td class="num-cell">5330</td></tr>
-        <tr><td><code>phishing_army</code></td><td class="num-cell">4252</td></tr>
-        <tr><td><code>et_compromised</code></td><td class="num-cell">1619</td></tr>
+        <tr><td><code>greensnow</code></td><td class="num-cell">11816</td></tr>
+        <tr><td><code>openphish</code></td><td class="num-cell">8580</td></tr>
+        <tr><td><code>tweetfeed</code></td><td class="num-cell">8281</td></tr>
+        <tr><td><code>urlhaus_filter</code></td><td class="num-cell">6243</td></tr>
+        <tr><td><code>binarydefense</code></td><td class="num-cell">5364</td></tr>
+        <tr><td><code>phishing_army</code></td><td class="num-cell">4249</td></tr>
+        <tr><td><code>et_compromised</code></td><td class="num-cell">1618</td></tr>
         <tr><td><code>circl</code></td><td class="num-cell">314</td></tr>
         <tr><td><code>threatfox</code></td><td class="num-cell">12</td></tr>
         <tr><td><code>feodo</code></td><td class="num-cell">5</td></tr>
@@ -707,25 +707,25 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
           <td><a href="technique-T1566.html"><code>T1566</code></a></td>
           <td>Phishing</td>
           <td>initial-access</td>
-          <td class="num-cell">14203</td>
+          <td class="num-cell">14230</td>
         </tr>
         <tr>
           <td><a href="technique-T1566.002.html"><code>T1566.002</code></a></td>
           <td>Spearphishing Link</td>
           <td>initial-access</td>
-          <td class="num-cell">14203</td>
+          <td class="num-cell">14230</td>
         </tr>
         <tr>
           <td><a href="technique-T1071.001.html"><code>T1071.001</code></a></td>
           <td>Web Protocols</td>
           <td>command-and-control</td>
-          <td class="num-cell">5624 <span class="muted">+49440 heuristic</span></td>
+          <td class="num-cell">5658 <span class="muted">+49183 heuristic</span></td>
         </tr>
         <tr>
           <td><a href="technique-T1573.html"><code>T1573</code></a></td>
           <td>Encrypted Channel</td>
           <td>command-and-control</td>
-          <td class="num-cell">5611</td>
+          <td class="num-cell">5645</td>
         </tr>
         <tr>
           <td><a href="technique-T1056.001.html"><code>T1056.001</code></a></td>
@@ -856,9 +856,9 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
       </thead>
       <tbody>
         <tr><td>Nodes tracked</td><td class="num-cell">13409</td></tr>
-        <tr><td>Exit nodes</td><td class="num-cell">2626</td></tr>
-        <tr><td>Other relays</td><td class="num-cell">10783</td></tr>
-        <tr><td>New in window</td><td class="num-cell">897</td></tr>
+        <tr><td>Exit nodes</td><td class="num-cell">2622</td></tr>
+        <tr><td>Other relays</td><td class="num-cell">10787</td></tr>
+        <tr><td>New in window</td><td class="num-cell">893</td></tr>
       </tbody>
     </table>
   </div>
@@ -908,7 +908,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
           <td class="num-cell">70</td>
         </tr>
         <tr>
-          <td><a href="https://www.virustotal.com/gui/search/http%3A%2F%2Fkelmari-zovkelo-ravzani.pages.dev%2F" target="_blank" rel="noopener"><code>hxxp://kelmari-zovkelo-ravzani[.]pages[.]dev/</code></a></td>
+          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Frewardsttkbrl.cc%2F" target="_blank" rel="noopener"><code>hxxps://rewardsttkbrl[.]cc/</code></a></td>
           <td>url</td>
           <td><span class="risk risk-medium">medium 60</span></td>
           <td class="num-cell">&mdash;</td>
@@ -918,7 +918,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
           <td class="num-cell">70</td>
         </tr>
         <tr>
-          <td><a href="https://www.virustotal.com/gui/search/http%3A%2F%2Finstagramfeed.pages.dev%2F" target="_blank" rel="noopener"><code>hxxp://instagramfeed[.]pages[.]dev/</code></a></td>
+          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Famit310720.github.io%2Fspotify-clone" target="_blank" rel="noopener"><code>hxxps://amit310720[.]github[.]io/spotify-clone</code></a></td>
           <td>url</td>
           <td><span class="risk risk-medium">medium 60</span></td>
           <td class="num-cell">&mdash;</td>
@@ -928,7 +928,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
           <td class="num-cell">70</td>
         </tr>
         <tr>
-          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2F7716dsboards-91123sttingsdvice.74-163-88-173.cpanel.site%2F%3Fmicrocok" target="_blank" rel="noopener"><code>hxxps://7716dsboards-91123sttingsdvice[.]74-163-88-173[.]cpanel[.]site/?microcok</code></a></td>
+          <td><a href="https://www.virustotal.com/gui/search/http%3A%2F%2Fverication-casefb281826.vercel.app%2F" target="_blank" rel="noopener"><code>hxxp://verication-casefb281826[.]vercel[.]app/</code></a></td>
           <td>url</td>
           <td><span class="risk risk-medium">medium 60</span></td>
           <td class="num-cell">&mdash;</td>
@@ -938,7 +938,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
           <td class="num-cell">70</td>
         </tr>
         <tr>
-          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2F7716dsboards-91123sttingsdvice.74-163-88-173.cpanel.site%2Fdash%2Fmicrocoklogin.php%3Fc_ds_na%3DFepdDMMLwLG9QFTeNyD27M6y5cqRS1XkzHuUpdtGGT%26c_ds_no%3D%252A%252F%252A" target="_blank" rel="noopener"><code>hxxps://7716dsboards-91123sttingsdvice[.]74-163-88-173[.]cpanel[.]site/dash/microcoklogin[.]php?c_ds_na=FepdDMMLwLG9QFTeNyD27M6y5cqRS1XkzHuUpdtGGT&amp;c_ds_no=%2A%2F%2A</code></a></td>
+          <td><a href="https://www.virustotal.com/gui/search/http%3A%2F%2Finvestigate-record-48de.s3348.workers.dev%2F" target="_blank" rel="noopener"><code>hxxp://investigate-record-48de[.]s3348[.]workers[.]dev/</code></a></td>
           <td>url</td>
           <td><span class="risk risk-medium">medium 60</span></td>
           <td class="num-cell">&mdash;</td>
@@ -948,7 +948,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
           <td class="num-cell">70</td>
         </tr>
         <tr>
-          <td><a href="https://www.virustotal.com/gui/search/http%3A%2F%2F574839129.amplify.app%2F" target="_blank" rel="noopener"><code>hxxp://574839129[.]amplify[.]app/</code></a></td>
+          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.roblox.com.pt%2Fgames%2F84818699017739%2FWeird-Neko-Game%3FprivateServerLinkCode%3D06713340521095578656367400665464" target="_blank" rel="noopener"><code>hxxps://www[.]roblox[.]com[.]pt/games/84818699017739/Weird-Neko-Game?privateServerLinkCode=06713340521095578656367400665464</code></a></td>
           <td>url</td>
           <td><span class="risk risk-medium">medium 60</span></td>
           <td class="num-cell">&mdash;</td>
@@ -958,7 +958,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
           <td class="num-cell">70</td>
         </tr>
         <tr>
-          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fnetflix.ativapp.us%2Flogin.php" target="_blank" rel="noopener"><code>hxxps://netflix[.]ativapp[.]us/login[.]php</code></a></td>
+          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.chat-whatsapp-verif.vercel.app%2F" target="_blank" rel="noopener"><code>hxxps://www[.]chat-whatsapp-verif[.]vercel[.]app/</code></a></td>
           <td>url</td>
           <td><span class="risk risk-medium">medium 60</span></td>
           <td class="num-cell">&mdash;</td>
@@ -968,7 +968,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
           <td class="num-cell">70</td>
         </tr>
         <tr>
-          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fnetflix.ativapp.us%2F" target="_blank" rel="noopener"><code>hxxps://netflix[.]ativapp[.]us/</code></a></td>
+          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fsites.google.com%2Fview%2Fagri-kvs%2Faccueil%2F" target="_blank" rel="noopener"><code>hxxps://sites[.]google[.]com/view/agri-kvs/accueil/</code></a></td>
           <td>url</td>
           <td><span class="risk risk-medium">medium 60</span></td>
           <td class="num-cell">&mdash;</td>
@@ -978,7 +978,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
           <td class="num-cell">70</td>
         </tr>
         <tr>
-          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.activar-124-198-132-135.sslip.io%2Fwps.portal" target="_blank" rel="noopener"><code>hxxps://www[.]activar-124-198-132-135[.]sslip[.]io/wps[.]portal</code></a></td>
+          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.roblox.ly%2Fusers%2F6367474818%2Fprofile" target="_blank" rel="noopener"><code>hxxps://www[.]roblox[.]ly/users/6367474818/profile</code></a></td>
           <td>url</td>
           <td><span class="risk risk-medium">medium 60</span></td>
           <td class="num-cell">&mdash;</td>
@@ -988,7 +988,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
           <td class="num-cell">70</td>
         </tr>
         <tr>
-          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.activar-124-198-132-135.sslip.io%2F" target="_blank" rel="noopener"><code>hxxps://www[.]activar-124-198-132-135[.]sslip[.]io/</code></a></td>
+          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fmlogenkucon.webflow.io%2F" target="_blank" rel="noopener"><code>hxxps://mlogenkucon[.]webflow[.]io/</code></a></td>
           <td>url</td>
           <td><span class="risk risk-medium">medium 60</span></td>
           <td class="num-cell">&mdash;</td>
@@ -998,7 +998,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
           <td class="num-cell">70</td>
         </tr>
         <tr>
-          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.facebookloginapp.blogspot.com%2F" target="_blank" rel="noopener"><code>hxxps://www[.]facebookloginapp[.]blogspot[.]com/</code></a></td>
+          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fdebank-hq.github.io%2F" target="_blank" rel="noopener"><code>hxxps://debank-hq[.]github[.]io/</code></a></td>
           <td>url</td>
           <td><span class="risk risk-medium">medium 60</span></td>
           <td class="num-cell">&mdash;</td>
@@ -1008,7 +1008,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
           <td class="num-cell">70</td>
         </tr>
         <tr>
-          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fmelrox-sinter-biz-darvik-gelvon-sp7ct12.pages.dev%2Frtyu-iopj-qewr-thjm%2F" target="_blank" rel="noopener"><code>hxxps://melrox-sinter-biz-darvik-gelvon-sp7ct12[.]pages[.]dev/rtyu-iopj-qewr-thjm/</code></a></td>
+          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fzulkelo-velkari-kervmari.pages.dev%2F" target="_blank" rel="noopener"><code>hxxps://zulkelo-velkari-kervmari[.]pages[.]dev/</code></a></td>
           <td>url</td>
           <td><span class="risk risk-medium">medium 60</span></td>
           <td class="num-cell">&mdash;</td>
@@ -1018,7 +1018,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
           <td class="num-cell">70</td>
         </tr>
         <tr>
-          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.roblox.com.ss%2Fusers%2F2270432306%2Fprofile" target="_blank" rel="noopener"><code>hxxps://www[.]roblox[.]com[.]ss/users/2270432306/profile</code></a></td>
+          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fyphvfegx-flcvwajn-nkmyxsm-es3j3y6gs2.pages.dev%2F" target="_blank" rel="noopener"><code>hxxps://yphvfegx-flcvwajn-nkmyxsm-es3j3y6gs2[.]pages[.]dev/</code></a></td>
           <td>url</td>
           <td><span class="risk risk-medium">medium 60</span></td>
           <td class="num-cell">&mdash;</td>
@@ -1028,7 +1028,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
           <td class="num-cell">70</td>
         </tr>
         <tr>
-          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fhedoesnotcareaboutyou.com%2Flogin-check.html" target="_blank" rel="noopener"><code>hxxps://hedoesnotcareaboutyou[.]com/login-check[.]html</code></a></td>
+          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fvybkej9n5x-5219309928-aiktbahzkq-fykukkvhpwyf-qkyksfqz.pages.dev%2F" target="_blank" rel="noopener"><code>hxxps://vybkej9n5x-5219309928-aiktbahzkq-fykukkvhpwyf-qkyksfqz[.]pages[.]dev/</code></a></td>
           <td>url</td>
           <td><span class="risk risk-medium">medium 60</span></td>
           <td class="num-cell">&mdash;</td>
@@ -1038,7 +1038,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
           <td class="num-cell">70</td>
         </tr>
         <tr>
-          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fbilling.verify-netflix.com%2Fbilling" target="_blank" rel="noopener"><code>hxxps://billing[.]verify-netflix[.]com/billing</code></a></td>
+          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fvjakqhbuouse-441289916-vwpituyl-gwvs92eqqz4.pages.dev%2F" target="_blank" rel="noopener"><code>hxxps://vjakqhbuouse-441289916-vwpituyl-gwvs92eqqz4[.]pages[.]dev/</code></a></td>
           <td>url</td>
           <td><span class="risk risk-medium">medium 60</span></td>
           <td class="num-cell">&mdash;</td>
@@ -1048,7 +1048,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
           <td class="num-cell">70</td>
         </tr>
         <tr>
-          <td><a href="https://www.virustotal.com/gui/search/http%3A%2F%2Fesl-org-msg-claim-verify.cfd%2F" target="_blank" rel="noopener"><code>hxxp://esl-org-msg-claim-verify[.]cfd/</code></a></td>
+          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fumlaxqpu-d4tqufoir4-14feoy2-qjboogfry.pages.dev%2F" target="_blank" rel="noopener"><code>hxxps://umlaxqpu-d4tqufoir4-14feoy2-qjboogfry[.]pages[.]dev/</code></a></td>
           <td>url</td>
           <td><span class="risk risk-medium">medium 60</span></td>
           <td class="num-cell">&mdash;</td>
@@ -1058,7 +1058,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
           <td class="num-cell">70</td>
         </tr>
         <tr>
-          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fwebapps-suitestrezer.systeme.io%2Feng-start" target="_blank" rel="noopener"><code>hxxps://webapps-suitestrezer[.]systeme[.]io/eng-start</code></a></td>
+          <td><a href="https://www.virustotal.com/gui/search/http%3A%2F%2Fwww.netflix-clone-ten-xi-99.vercel.app%2F" target="_blank" rel="noopener"><code>hxxp://www[.]netflix-clone-ten-xi-99[.]vercel[.]app/</code></a></td>
           <td>url</td>
           <td><span class="risk risk-medium">medium 60</span></td>
           <td class="num-cell">&mdash;</td>
@@ -1068,7 +1068,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
           <td class="num-cell">70</td>
         </tr>
         <tr>
-          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.roblox.com.pt%2Fusers%2F736829475892%2Fprofile" target="_blank" rel="noopener"><code>hxxps://www[.]roblox[.]com[.]pt/users/736829475892/profile</code></a></td>
+          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fr7vxn2hpt7-666811059-izxteoy7-wpvilphtkk.pages.dev%2F" target="_blank" rel="noopener"><code>hxxps://r7vxn2hpt7-666811059-izxteoy7-wpvilphtkk[.]pages[.]dev/</code></a></td>
           <td>url</td>
           <td><span class="risk risk-medium">medium 60</span></td>
           <td class="num-cell">&mdash;</td>
@@ -1078,7 +1078,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
           <td class="num-cell">70</td>
         </tr>
         <tr>
-          <td><a href="https://www.virustotal.com/gui/search/http%3A%2F%2Frfp-docs.amplify.app%2F" target="_blank" rel="noopener"><code>hxxp://rfp-docs[.]amplify[.]app/</code></a></td>
+          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fwww.roblox.com.pt%2Fgames%2F93404595203104%2FUrban-Education-V4%3FprivateServerLinkCode%3D06713340521095578656367400665464" target="_blank" rel="noopener"><code>hxxps://www[.]roblox[.]com[.]pt/games/93404595203104/Urban-Education-V4?privateServerLinkCode=06713340521095578656367400665464</code></a></td>
           <td>url</td>
           <td><span class="risk risk-medium">medium 60</span></td>
           <td class="num-cell">&mdash;</td>
@@ -1088,7 +1088,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
           <td class="num-cell">70</td>
         </tr>
         <tr>
-          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fchat-whatsapp-verif.vercel.app%2F" target="_blank" rel="noopener"><code>hxxps://chat-whatsapp-verif[.]vercel[.]app/</code></a></td>
+          <td><a href="https://www.virustotal.com/gui/search/http%3A%2F%2Faccount.asasbafsddsfa.pro%2F" target="_blank" rel="noopener"><code>hxxp://account[.]asasbafsddsfa[.]pro/</code></a></td>
           <td>url</td>
           <td><span class="risk risk-medium">medium 60</span></td>
           <td class="num-cell">&mdash;</td>
@@ -1098,7 +1098,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
           <td class="num-cell">70</td>
         </tr>
         <tr>
-          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Flty47-owx-wc9s-u03k1-29-09-2026-hh.pages.dev%2Fappeal_form" target="_blank" rel="noopener"><code>hxxps://lty47-owx-wc9s-u03k1-29-09-2026-hh[.]pages[.]dev/appeal_form</code></a></td>
+          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fkprlpj6elzpt-ce6appcy-66781531-xulfpjabzoqg.pages.dev%2F" target="_blank" rel="noopener"><code>hxxps://kprlpj6elzpt-ce6appcy-66781531-xulfpjabzoqg[.]pages[.]dev/</code></a></td>
           <td>url</td>
           <td><span class="risk risk-medium">medium 60</span></td>
           <td class="num-cell">&mdash;</td>
@@ -1108,7 +1108,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
           <td class="num-cell">70</td>
         </tr>
         <tr>
-          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Flty47-owx-wc9s-u03k1-29-09-2026-hh.pages.dev%2Frtyu-iopj-qewr-thjm%2F" target="_blank" rel="noopener"><code>hxxps://lty47-owx-wc9s-u03k1-29-09-2026-hh[.]pages[.]dev/rtyu-iopj-qewr-thjm/</code></a></td>
+          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fdorlavo-zumdoro-kavdumi.pages.dev%2F" target="_blank" rel="noopener"><code>hxxps://dorlavo-zumdoro-kavdumi[.]pages[.]dev/</code></a></td>
           <td>url</td>
           <td><span class="risk risk-medium">medium 60</span></td>
           <td class="num-cell">&mdash;</td>
@@ -1118,7 +1118,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
           <td class="num-cell">70</td>
         </tr>
         <tr>
-          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2F51c015ee.adobesecureportal.pages.dev%2F" target="_blank" rel="noopener"><code>hxxps://51c015ee[.]adobesecureportal[.]pages[.]dev/</code></a></td>
+          <td><a href="https://www.virustotal.com/gui/search/https%3A%2F%2Fmfacebook.vn%2Ftrangnguyen92%3FTkW%26XQ9" target="_blank" rel="noopener"><code>hxxps://mfacebook[.]vn/trangnguyen92?TkW&amp;XQ9</code></a></td>
           <td>url</td>
           <td><span class="risk risk-medium">medium 60</span></td>
           <td class="num-cell">&mdash;</td>
@@ -1135,7 +1135,7 @@ footer .mono{font-family:var(--font-heading);font-size:.72rem}
 </main>
 <footer>
   <p>Active sources: Feodo Tracker &middot; OpenPhish &middot; CIRCL MISP &middot; Tor Project &middot; blocklist.de &middot; Binary Defense &middot; GreenSnow &middot; Phishing Army &middot; ET Compromised Hosts &middot; URLhaus mirror &middot; TweetFeed &middot; Optional (no key): URLhaus, ThreatFox, MalwareBazaar, AlienVault OTX</p>
-  <p>Retention: indicators not re-seen for 20 days are purged on every sync (1250 in the last run) &middot; Vulnerability data: CISA KEV + FIRST EPSS &middot; Indicators are defanged; lookups open third-party services (VirusTotal/NVD) &middot; Generated by <a href="https://github.com/Enendugodwin/Threat-Intelligence-Platform" rel="noopener">threat-intel-pipeline</a> at <span class="mono">2027-01-01T20:09:32Z UTC</span></p>
+  <p>Retention: indicators not re-seen for 20 days are purged on every sync (813 in the last run) &middot; Vulnerability data: CISA KEV + FIRST EPSS &middot; Indicators are defanged; lookups open third-party services (VirusTotal/NVD) &middot; Generated by <a href="https://github.com/Enendugodwin/Threat-Intelligence-Platform" rel="noopener">threat-intel-pipeline</a> at <span class="mono">2027-01-02T06:50:58Z UTC</span></p>
 </footer>
 <script>
 (function () {
